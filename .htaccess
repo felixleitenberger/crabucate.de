@@ -20,7 +20,7 @@ RewriteRule ^platzwahl/support/?$ /platzwahl.html#support [R=301,NE,L]
 RewriteRule ^platzwahl/?$ /platzwahl.html [R=301,L]
 
 <IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css image/svg+xml application/javascript
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css image/svg+xml application/javascript text/javascript application/json application/xml image/x-icon
 </IfModule>
 
 <IfModule mod_expires.c>
@@ -28,10 +28,16 @@ RewriteRule ^platzwahl/?$ /platzwahl.html [R=301,L]
   ExpiresByType image/png "access plus 1 year"
   ExpiresByType image/jpeg "access plus 1 year"
   ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 month"
+  # Die Hero-Szenen werden unter demselben Namen neu gerendert, wenn sich eine App
+  # aendert. Ein Monat haelt sie im Cache, ohne dass ein neuer Screenshot ewig
+  # bei Besuchern haengen bleibt.
+  ExpiresByType image/webp "access plus 1 month"
   ExpiresByType text/html "access plus 10 minutes"
   # /assets/ hat keine Versionierung im Dateinamen, weil es keinen Build-Schritt
   # gibt. Eine Stunde haelt die Auslieferung schnell, ohne dass eine Korrektur
   # tagelang bei Besuchern haengen bleibt.
   ExpiresByType text/css "access plus 1 hour"
   ExpiresByType application/javascript "access plus 1 hour"
+  ExpiresByType text/javascript "access plus 1 hour"
 </IfModule>

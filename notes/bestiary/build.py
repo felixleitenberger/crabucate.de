@@ -267,6 +267,8 @@ def head(lang_code: str, hreflang: str, locale: str, title: str, description: st
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   {THEME_SNIPPET}
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#FBF6EF" media="(prefers-color-scheme: light)" />
@@ -344,7 +346,7 @@ def nav(up: str, back_href: str, back_label: str, menu: str) -> str:
     return f"""
   <nav>
     <a href="{up}" class="nav-logo">
-      <img src="{up}images/crabucateSquare.jpg" alt="" />
+      <img src="{up}images/crabucate-96.jpg" alt="" />
       crabucate
     </a>
     <div class="nav-right">
@@ -526,7 +528,7 @@ def render_index(data: dict, lang: str, hreflang: str, locale: str) -> str:
         "          </div>",
         "        </div>",
         '        <div class="stage-art">',
-        f'          <img src="{up}images/bestiary/hero/{lang}.webp" width="2560" height="1800" alt="{html.escape(d["shots"][2])}" />',
+        f'          <img src="{up}images/bestiary/hero/{lang}.webp" srcset="{up}images/bestiary/hero/{lang}-1280.webp 1280w, {up}images/bestiary/hero/{lang}.webp 2560w" sizes="(max-width: 860px) 100vw, 60vw" width="2560" height="1800" alt="{html.escape(d["shots"][2])}" />',
         "        </div>",
         "      </div>",
         "    </section>",

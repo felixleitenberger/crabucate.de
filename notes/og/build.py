@@ -35,7 +35,7 @@ def tz_names() -> dict[str, str]:
 
 
 def heroes(app: str) -> list[str]:
-    return sorted(p.stem for p in (ROOT / f"images/{app}/hero").glob("*.webp"))
+    return sorted(p.stem for p in (ROOT / f"images/{app}/hero").glob("*.webp") if not p.stem.endswith("-1280"))
 
 
 # App -> (Farbe, Icon, {Sprache: (Name, Hero)})

@@ -127,7 +127,7 @@ the older landscape captures the guides still show.
 Team Zufall splits its store screenshots by language too (`images/team-zufall/screenshots/<code>/`,
 all 19, `01.png`–`06.png`, the iPhone set from `~/Developer/Team Zufall/AppStore Screenshots Remake/`,
 552 px, `pngquant`); `screenshots/light/` only keeps what the guides still use.
-Assets all apps share — the crab logo, the two App Store badges — sit directly in `images/`. Only
+Assets all apps share — the crab logo, the two App Store badges — sit directly in `images/`. The nav shows `images/crabucate-96.jpg`; `crabucateSquare.jpg` (1024 px) is only the JSON-LD logo and the source for `favicon.ico` and `apple-touch-icon.png` in the root, which every page links in its `<head>` (absolute paths, like `404.html`). Only
 files the site actually references are kept; App Store deliverables and raw simulator captures were
 removed and are recoverable from git history if a submission needs them.
 
@@ -154,6 +154,10 @@ mode on purpose, the feature the page leads with. Outputs: `images/ruhe/hero/<co
 `images/team-zufall/hero/<code>.webp` (19) and `images/lehrer-arbeitszeit/hero/{light,dark}/hero.webp` — the
 last one sits in `light/`/`dark/` folders because `theme.js` recognises the dark source by that
 path segment.
+
+Every scene also exists as `<name>-1280.webp` (1280 px wide, written by the same script). Pages name
+both in `srcset` with `sizes="(max-width: 860px) 100vw, 60vw"`, so phones load the small one; the
+three generators write that markup themselves. `notes/og/build.py` ignores the `-1280` files.
 
 ### Link previews (og:image)
 

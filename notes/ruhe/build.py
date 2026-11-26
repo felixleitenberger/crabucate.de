@@ -198,6 +198,8 @@ def head(hl: str, title: str, description: str, code: str, page: str, up: str, c
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   {THEME_SNIPPET}
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#FBF6EF" media="(prefers-color-scheme: light)" />
@@ -221,7 +223,7 @@ def nav(d: dict, code: str, name: str, page: str, up: str, back_href: str, back_
     return f"""
   <nav>
     <a href="{up}" class="nav-logo">
-      <img src="{up}images/crabucateSquare.jpg" alt="" />
+      <img src="{up}images/crabucate-96.jpg" alt="" />
       crabucate
     </a>
     <div class="nav-right">
@@ -294,7 +296,7 @@ def render_index(d: dict, code: str, hl: str, name: str) -> str:
         </div>
       </div>
       <div class="stage-art">
-        <img src="{up}images/ruhe/hero/{code}.webp" width="2560" height="1800" alt="{a(d["shots"][1])}" />
+        <img src="{up}images/ruhe/hero/{code}.webp" srcset="{up}images/ruhe/hero/{code}-1280.webp 1280w, {up}images/ruhe/hero/{code}.webp 2560w" sizes="(max-width: 860px) 100vw, 60vw" width="2560" height="1800" alt="{a(d["shots"][1])}" />
       </div>
     </div>
   </section>

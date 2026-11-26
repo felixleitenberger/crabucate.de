@@ -209,6 +209,8 @@ def render(d: dict, code: str, hl: str, lang_name: str) -> str:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   {THEME_SNIPPET}
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#FBF6EF" media="(prefers-color-scheme: light)" />
@@ -227,7 +229,7 @@ def render(d: dict, code: str, hl: str, lang_name: str) -> str:
 
   <nav>
     <a href="{up}" class="nav-logo">
-      <img src="{up}images/crabucateSquare.jpg" alt="" />
+      <img src="{up}images/crabucate-96.jpg" alt="" />
       crabucate
     </a>
     <div class="nav-right">
@@ -256,7 +258,7 @@ def render(d: dict, code: str, hl: str, lang_name: str) -> str:
         </div>
       </div>
       <div class="stage-art">
-        <img src="{up}images/team-zufall/hero/{code}.webp" width="2400" height="1960" alt="{a(d["hero_alt"])}" />
+        <img src="{up}images/team-zufall/hero/{code}.webp" srcset="{up}images/team-zufall/hero/{code}-1280.webp 1280w, {up}images/team-zufall/hero/{code}.webp 2400w" sizes="(max-width: 860px) 100vw, 60vw" width="2400" height="1960" alt="{a(d["hero_alt"])}" />
       </div>
     </div>
   </section>

@@ -110,9 +110,16 @@ def render(body: str, out: pathlib.Path) -> None:
                         f"--window-size={W},{H}", "--virtual-time-budget=3000",
                         f"--screenshot={png}", page.as_uri()],
                        check=True, capture_output=True)
-        subprocess.run(["cwebp", "-quiet", "-q", "84", "-alpha_q", "90", "-m", "6",
-                        str(png), "-o", str(out)], check=True)
+        webp(png, out, "84")
     print(f"{out.relative_to(ROOT)}  {out.stat().st_size // 1024} KB")
+
+
+def webp(png: pathlib.Path, out: pathlib.Path, q: str) -> None:
+    """Schreibt die Szene in voller Breite und daneben <name>-1280.webp für Handys.
+    Die Seiten nennen beide im srcset."""
+    for extra, target in (([], out), (["-resize", "1280", "0"], out.with_name(out.stem + "-1280.webp"))):
+        subprocess.run(["cwebp", "-quiet", "-q", q, "-alpha_q", "90", "-m", "6", *extra,
+                        str(png), "-o", str(target)], check=True)
 
 
 # ── Szenen ──────────────────────────────────────────────────────────────────
@@ -171,8 +178,7 @@ def team_zufall() -> None:
         out.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.NamedTemporaryFile(suffix=".png") as tmp:
             img.save(tmp.name)
-            subprocess.run(["cwebp", "-quiet", "-q", "82", "-alpha_q", "90", "-m", "6",
-                            tmp.name, "-o", str(out)], check=True)
+            webp(pathlib.Path(tmp.name), out, "82")
 
 
 def tracker() -> None:
