@@ -18,6 +18,9 @@ RewriteRule ^(.*)$ https://crabucate.de/$1 [R=301,L]
 # der App-Seite. NE, damit das # nicht als %23 kodiert wird.
 RewriteRule ^platzwahl/support/?$ /platzwahl.html#support [R=301,NE,L]
 RewriteRule ^platzwahl/?$ /platzwahl.html [R=301,L]
+# App Store Connect fuehrt fuer Abfrage die Support-URL crabucate.de/abfrage/support
+RewriteRule ^abfrage/support/?$ /abfrage.html#support [R=301,NE,L]
+RewriteRule ^abfrage/?$ /abfrage.html [R=301,L]
 
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css image/svg+xml application/javascript text/javascript application/json application/xml image/x-icon
