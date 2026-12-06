@@ -20,7 +20,7 @@ PNGs are cached for a year. When an app icon is replaced under the same path, ap
 
 ## Structure
 
-German pages live at the root, English mirrors under `/en/`. SEO guide pages sit in `/guides/` (13) and `/en/guides/` (9). The three newest — `arbeitszeiterfassung-lehrer`, `jahresarbeitszeit-lehrer-berechnen`, `ueberstunden-lehrer` — belong to the Lehrer Arbeitszeit Tracker and are German-only like the app page itself. `classroom-management` ties Platzwahl, Team Zufall and Ruhe into one lesson workflow and is the one guide that exists in all nineteen Ruhe languages — see below.
+German pages live at the root, English mirrors under `/en/`. SEO guide pages sit in `/guides/` (14) and `/en/guides/` (9). The three newest — `arbeitszeiterfassung-lehrer`, `jahresarbeitszeit-lehrer-berechnen`, `ueberstunden-lehrer` — belong to the Lehrer Arbeitszeit Tracker and are German-only like the app page itself; so is `muendliche-pruefung-ki`, which belongs to Abfrage. `classroom-management` ties Platzwahl, Team Zufall and Ruhe into one lesson workflow and is the one guide that exists in all nineteen Ruhe languages — see below.
 
 ### `/bestiary/` — Daily Bestiary in ten languages
 
