@@ -111,6 +111,8 @@ script so its guides pick up the new name and link.
 
 `lehrer-arbeitszeit.html` and `lehrer-arbeitszeit-privacy.html` are **deliberately German-only** and have no `/en/` counterpart: the app ships the Ferien- and Feiertagstermine of the sixteen German states and is useless elsewhere. Their `hreflang` therefore names only `de`, and the English start page lists three apps where the German one lists four. Do not "fix" that asymmetry by machine-translating the pages.
 
+`abfrage.html`, `abfrage-privacy.html` and `abfrage-terms.html` are German-only for the same kind of reason: the app is sold only in Germany, Austria and Switzerland, speaks only German and grades by the KMK scale. App Store Connect stores `abfrage.html`, `abfrage-privacy.html` and `crabucate.de/abfrage/support` (`.htaccess` sends it to `abfrage.html#support`). The page carries two inline demos, the scoring card (`#ausprobieren`, KMK thresholds in its script, same rounding to half BE as the app) and the projector (`#beamer`, the sample cell figure as an SVG `<symbol>`, ported from `SampleContent.cellFigure()` in the app). The prices in `#preise` are copied from `AppStore/Metadata.md` in the app repo; change them there and here together.
+
 Images are grouped per app: `images/<app>/icons/{light,dark}/icon.png` and
 `images/<app>/screenshots/{light,dark}/`. App icons from Icon Composer are exported with
 `ictool <App>.icon --export-image --platform iOS --rendition Default|Dark --width 256 --height 256 --scale 2`
@@ -138,20 +140,20 @@ CSS-drawn iPad/iPhone frames, overlapping, on a transparent background. They are
 
 ```
 python3 notes/heroes/build.py            # alle Szenen
-python3 notes/heroes/build.py ruhe       # nur eine: ruhe, bestiary, platzwahl, team-zufall, tracker
+python3 notes/heroes/build.py ruhe       # nur eine: ruhe, bestiary, platzwahl, team-zufall, tracker, abfrage
 ```
 
 The script renders each scene with headless Chrome at 2× (2560×1800) and packs it as WebP with
 alpha, so the shadow lives in the alpha channel and the image works on light and dark grounds. The
 sources are **not** in this repo but in the app projects next to it (`~/Developer/Ruhe/…`,
 `~/Developer/Wildcards/fastlane/screenshots/…`, `~/Developer/Platzwahl/appstore_screenshots/v14/{ipad,iphone}/raw/`,
-`~/Developer/Lehrer Arbeitszeit/Screenshots/`). Team Zufall is the exception: its scene is the
+`~/Developer/Lehrer Arbeitszeit/Screenshots/`, `~/Developer/Abfrage/AppStore/Screenshots/raw/`). Team Zufall is the exception: its scene is the
 TV-plus-iPhone composite the app's own screenshot pipeline renders for the projector slide
 (`~/Developer/Team Zufall/ASO/screenshots-editor/public/screenshots/apple/ipad/<locale>/tv.png`,
 2400×1960), which the script only converts to WebP, one per language. It shows the live projector
 mode on purpose, the feature the page leads with. Outputs: `images/ruhe/hero/<code>.webp` (19),
 `images/bestiary/hero/<code>.webp` (10), `images/platzwahl/hero/{de,en}.webp`,
-`images/team-zufall/hero/<code>.webp` (19) and `images/lehrer-arbeitszeit/hero/{light,dark}/hero.webp` — the
+`images/team-zufall/hero/<code>.webp` (19), `images/abfrage/hero/de.webp` and `images/lehrer-arbeitszeit/hero/{light,dark}/hero.webp` — the
 last one sits in `light/`/`dark/` folders because `theme.js` recognises the dark source by that
 path segment.
 
@@ -264,6 +266,8 @@ All defined once in `assets/base.css`:
 | `--db-text`  | `#A8421A`              | `#F08A50`              | Daily Bestiary text    |
 | `--ru`       | `#FF9300`              | unchanged              | Ruhe accent            |
 | `--ru-text`  | `#9E5600`              | `#FFB04D`              | Ruhe text              |
+| `--abf`      | `#FF8A1F`              | unchanged              | Abfrage accent         |
+| `--abf-text` | `#A04E00`              | `#FFA552`              | Abfrage text           |
 
 `lehrer-arbeitszeit.html` declares five further tokens in its own inline `:root` — `--frame-a/-b/-c`
 and `--frame-rim` for the CSS iPhone mockup, plus `--soll`, `--ist` and `--over` for the

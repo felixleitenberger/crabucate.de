@@ -50,6 +50,8 @@ def apps() -> dict[str, tuple[str, str, dict[str, tuple[str, str]]]]:
                  {c: ("Ruhe", f"images/ruhe/hero/{c}.webp") for c in heroes("ruhe")}),
         "bestiary": ("#E8622C", "images/bestiary/icon.png",
                      {c: ("Daily Bestiary", f"images/bestiary/hero/{c}.webp") for c in heroes("bestiary")}),
+        "abfrage": ("#FF8A1F", "images/abfrage/icons/light/icon.png",
+                    {"de": ("Abfrage", "images/abfrage/hero/de.webp")}),
         "lehrer-arbeitszeit": ("#F79D39", "images/lehrer-arbeitszeit/icons/light/icon.png",
                                {"de": ("Lehrer Arbeitszeit Tracker", "images/lehrer-arbeitszeit/hero/light/hero.webp")}),
     }

@@ -32,6 +32,7 @@ RUHE_RAW = DEV / "Ruhe/screenshots/public/screenshots/apple"
 BESTIARY_RAW = DEV / "Wildcards/fastlane/screenshots"
 PLATZWAHL_RAW = DEV / "Platzwahl/appstore_screenshots/v14"   # ipad/raw, iphone/raw (Version 1.4)
 TRACKER_RAW = DEV / "Lehrer Arbeitszeit/Screenshots"
+ABFRAGE_RAW = DEV / "Abfrage/AppStore/Screenshots/raw"   # ipad_1…5, iphone_1…5 (compose.py)
 TZ_TV = DEV / "Team Zufall/ASO/screenshots-editor/public/screenshots/apple/ipad"
 
 # Seiten-Kennung -> Ordner der Rohaufnahmen
@@ -189,8 +190,16 @@ def tracker() -> None:
         render(body, ROOT / f"images/lehrer-arbeitszeit/hero/{mode}/hero.webp")
 
 
+def abfrage() -> None:
+    # iPad mit der laufenden Abfrage (Beamer-Vorschau rechts oben), davor das
+    # iPhone mit der Auswertung. Nur Deutsch, die App gibt es nur in DACH.
+    body = (ipad(ABFRAGE_RAW / "ipad_2.png", 195, 5, 630, 2064 / 2752, z=1)
+            + iphone(ABFRAGE_RAW / "iphone_3.png", 700, 200, 640, z=2))
+    render(body, ROOT / "images/abfrage/hero/de.webp")
+
+
 SCENES = {"ruhe": ruhe, "bestiary": bestiary, "platzwahl": platzwahl,
-          "team-zufall": team_zufall, "tracker": tracker}
+          "team-zufall": team_zufall, "tracker": tracker, "abfrage": abfrage}
 
 if __name__ == "__main__":
     for name in sys.argv[1:] or SCENES:

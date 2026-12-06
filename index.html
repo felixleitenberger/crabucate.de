@@ -15,7 +15,7 @@
   <meta name="theme-color" content="#FBF6EF" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#17120E" media="(prefers-color-scheme: dark)" />
   <title>crabucate — iOS-Apps für Schule &amp; Unterricht</title>
-  <meta name="description" content="Apps für Lehrkräfte: Team Zufall lost Gruppen aus, Ruhe zeigt den Lärm als Ampel, Platzwahl erstellt Sitzpläne, der Tracker erfasst die Arbeitszeit." />
+  <meta name="description" content="Apps für Lehrkräfte: Team Zufall lost Gruppen aus, Ruhe zeigt den Lärm als Ampel, Platzwahl erstellt Sitzpläne, Abfrage benotet mündliche Prüfungen, der Tracker erfasst die Arbeitszeit." />
   <link rel="canonical" href="https://crabucate.de/" />
   <link rel="alternate" hreflang="de" href="https://crabucate.de/" />
   <link rel="alternate" hreflang="en" href="https://crabucate.de/en/" />
@@ -26,7 +26,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://crabucate.de/" />
   <meta property="og:title" content="crabucate — iOS-Apps für Schule &amp; Unterricht" />
-  <meta property="og:description" content="iOS-Apps aus dem Schulalltag: Gruppen mit Team Zufall, Lärmampel mit Ruhe, Sitzpläne mit Platzwahl, Zeiterfassung mit dem Lehrer Arbeitszeit Tracker, Tierkarten mit Daily Bestiary. Für iPhone und iPad." />
+  <meta property="og:description" content="iOS-Apps aus dem Schulalltag: Gruppen mit Team Zufall, Lärmampel mit Ruhe, Sitzpläne mit Platzwahl, mündliche Noten mit Abfrage, Zeiterfassung mit dem Lehrer Arbeitszeit Tracker, Tierkarten mit Daily Bestiary. Für iPhone und iPad." />
   <meta property="og:image" content="https://crabucate.de/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -144,6 +144,7 @@
     .app-tile--db { --tile: var(--db); --tile-dim: var(--db-dim); --tile-text: var(--db-text); }
     .app-tile--tz { --tile: var(--tz); --tile-dim: var(--tz-dim); --tile-text: var(--tz-text); }
     .app-tile--pw { --tile: var(--pw); --tile-dim: var(--pw-dim); --tile-text: var(--pw-text); }
+    .app-tile--abf { --tile: var(--abf); --tile-dim: var(--abf-dim); --tile-text: var(--abf-text); }
 
     /* Breite Kacheln: Text links, Szene rechts */
     .app-tile--wide { grid-column: 1 / -1; flex-direction: row; align-items: stretch; }
@@ -342,6 +343,20 @@
         </div>
       </a>
 
+      <a href="abfrage.html" class="app-tile app-tile--abf app-tile--wide">
+        <div class="tile-content">
+          <picture>
+            <source srcset="images/abfrage/icons/dark/icon.png?v=2" media="(prefers-color-scheme: dark)" />
+            <img src="images/abfrage/icons/light/icon.png?v=2" alt="Abfrage App Icon" class="tile-icon" />
+          </picture>
+          <h2 class="tile-name">Abfrage</h2>
+          <p class="tile-tagline">Mündliche Prüfungen bepunkten und benoten. Am Beamer sieht die Klasse nur die Frage.</p>
+          <span class="tile-cta">Im App Store</span>
+        </div>
+        <div class="tile-preview">
+          <img src="images/abfrage/hero/de.webp" srcset="images/abfrage/hero/de-1280.webp 1280w, images/abfrage/hero/de.webp 2560w" sizes="(max-width: 860px) 100vw, 60vw" width="2560" height="1800" alt="Abfrage auf iPad und iPhone: laufende Prüfung und Auswertung mit Note" loading="lazy" />
+        </div>
+      </a>
       <a href="lehrer-arbeitszeit.html" class="app-tile app-tile--la">
         <div class="tile-content">
           <picture>
