@@ -13,6 +13,11 @@
   'use strict';
 
   var root = document.documentElement;
+
+  /* Vom 1. Dezember bis 6. Januar: Schnee und Mütze, siehe base.css. */
+  var now = new Date();
+  if (now.getMonth() === 11 || (now.getMonth() === 0 && now.getDate() <= 6)) root.classList.add('xmas');
+
   var btn = document.querySelector('.theme-toggle');
   if (!btn) return;
 

@@ -213,3 +213,57 @@ html.js .theme-toggle { display: inline-flex; }
 }
 :root[data-theme="dark"] .theme-toggle .ico-light { display: none; }
 :root[data-theme="dark"] .theme-toggle .ico-dark { display: block; }
+
+/* ── Weihnachten: leiser Schnee und eine Mütze auf dem Logo ──
+   Nur, wenn theme.js zwischen 1. Dezember und 6. Januar die Klasse "xmas" an
+   <html> setzt; danach verschwindet beides von selbst. Der Schnee liegt auf
+   Ebene 0 wie die Rauschtextur, also hinter allen Abschnitten (z-index 1),
+   und fällt nur durch die Lücken. Zwei Ebenen mit verschiedenem Tempo; jede
+   ist eine Kachel höher als der Bildschirm und wandert genau eine Kachel weit,
+   damit die Schleife nahtlos ist. */
+:root { --snow: rgba(150, 165, 190, 0.45); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --snow: rgba(255, 255, 255, 0.4); } }
+:root[data-theme="dark"] { --snow: rgba(255, 255, 255, 0.4); }
+
+html.xmas body::after, html.xmas::after {
+  content: '';
+  position: fixed;
+  left: 0; right: 0;
+  pointer-events: none;
+  z-index: 0;
+  background: var(--snow);
+  -webkit-mask-repeat: repeat; mask-repeat: repeat;
+  animation: snow-fall 30s linear infinite, snow-in 2.5s ease-out both;
+  will-change: transform;
+}
+html.xmas body::after {
+  top: -420px; height: calc(100vh + 420px);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cg fill='%23000'%3E%3Ccircle cx='30' cy='40' r='1.6'/%3E%3Ccircle cx='160' cy='110' r='1.2'/%3E%3Ccircle cx='300' cy='30' r='1.8'/%3E%3Ccircle cx='390' cy='200' r='1.3'/%3E%3Ccircle cx='90' cy='250' r='1.5'/%3E%3Ccircle cx='230' cy='320' r='1.1'/%3E%3Ccircle cx='340' cy='380' r='1.6'/%3E%3C/g%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cg fill='%23000'%3E%3Ccircle cx='30' cy='40' r='1.6'/%3E%3Ccircle cx='160' cy='110' r='1.2'/%3E%3Ccircle cx='300' cy='30' r='1.8'/%3E%3Ccircle cx='390' cy='200' r='1.3'/%3E%3Ccircle cx='90' cy='250' r='1.5'/%3E%3Ccircle cx='230' cy='320' r='1.1'/%3E%3Ccircle cx='340' cy='380' r='1.6'/%3E%3C/g%3E%3C/svg%3E");
+  --tile: 420px;
+}
+html.xmas::after {
+  top: -640px; height: calc(100vh + 640px);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640'%3E%3Cg fill='%23000'%3E%3Ccircle cx='80' cy='120' r='2.6'/%3E%3Ccircle cx='420' cy='60' r='2.2'/%3E%3Ccircle cx='560' cy='380' r='2.8'/%3E%3Ccircle cx='250' cy='470' r='2.4'/%3E%3C/g%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640'%3E%3Cg fill='%23000'%3E%3Ccircle cx='80' cy='120' r='2.6'/%3E%3Ccircle cx='420' cy='60' r='2.2'/%3E%3Ccircle cx='560' cy='380' r='2.8'/%3E%3Ccircle cx='250' cy='470' r='2.4'/%3E%3C/g%3E%3C/svg%3E");
+  --tile: 640px;
+  animation-duration: 26s, 2.5s;
+  opacity: 0.8;
+}
+@keyframes snow-fall { to { transform: translateY(var(--tile)); } }
+@keyframes snow-in { from { opacity: 0; } }
+
+html.xmas .nav-logo { position: relative; }
+html.xmas .nav-logo::before {
+  content: '';
+  position: absolute;
+  left: -8px; top: -10px;
+  width: 21px; height: 18px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 29'%3E%3Cpath d='M5 21C9 10 17 3 27 5.5 23 9.5 22 14.5 24 21Z' fill='%23D6332B'/%3E%3Cpath d='M15 8C18 6 22 5 27 5.5 25 7 23.5 9 23 11.5 21 9.5 18 8.5 15 8Z' fill='%23B0241E'/%3E%3Crect x='2.5' y='19' width='25' height='7.5' rx='3.75' fill='%23fff' stroke='%23E2DAD0' stroke-width='1'/%3E%3Ccircle cx='28' cy='6' r='3.8' fill='%23fff' stroke='%23E2DAD0' stroke-width='1'/%3E%3C/svg%3E") no-repeat center / contain;
+  transform: rotate(-24deg);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.xmas body::after, html.xmas::after { display: none; }
+}

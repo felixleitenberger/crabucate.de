@@ -330,6 +330,8 @@ metas are media-query driven — so the toggle script rewrites their `media` att
 `all` / `not all` when a manual choice is active. A new `<picture>` or `theme-color` needs no
 extra wiring; the script finds them by selector.
 
+From 1 December to 6 January `theme.js` puts the class `xmas` on `<html>`; `base.css` then lets snow fall behind the content (`body::after`, `html::after`, colour `--snow`, off with reduced motion) and puts a hat on the nav logo. Nothing has to be removed after the holidays.
+
 Box-shadows keep their light values on purpose — at 5–16 % alpha they simply fade out on dark,
 where `--card-bg` and `--line` carry the elevation instead.
 
