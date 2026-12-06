@@ -173,7 +173,7 @@
             "p": "Esse banco de dados pertence à sua conta Apple. Tecnicamente o desenvolvedor não consegue vê-lo: ele não tem acesso aos bancos CloudKit privados das pessoas usuárias, e não existe servidor dele para o qual esses dados sejam enviados."
           },
           {
-            "p": "A sincronização é controlada pelo iCloud nos ajustes de sistema do seu aparelho. O tratamento dentro do seu iCloud segue, no mais, a <a href=\"https://www.apple.com/legal/privacy/pt-br/\" target=\"_blank\" rel=\"noopener\">política de privacidade da Apple</a>."
+            "p": "A sincronização é controlada pelo iCloud nos ajustes de sistema do seu aparelho. O tratamento dentro do seu iCloud segue, no mais, a <a href=\"https://www.apple.com/br/legal/privacy/\" target=\"_blank\" rel=\"noopener\">política de privacidade da Apple</a>."
           },
           {
             "h3": "Em nenhum servidor do desenvolvedor"
@@ -265,7 +265,7 @@
             ]
           },
           {
-            "p": "Aplica-se a <a href=\"https://www.apple.com/legal/privacy/pt-br/\" target=\"_blank\" rel=\"noopener\">política de privacidade da Apple</a>."
+            "p": "Aplica-se a <a href=\"https://www.apple.com/br/legal/privacy/\" target=\"_blank\" rel=\"noopener\">política de privacidade da Apple</a>."
           }
         ]
       },

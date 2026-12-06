@@ -173,7 +173,7 @@
             "p": "このデータベースはあなたのApple アカウントに属します。開発者は技術的にその中を見ることができません。利用者の非公開CloudKitデータベースへのアクセス手段はなく、これらの情報が送られる開発者のサーバーも存在しません。"
           },
           {
-            "p": "同期は端末の設定のiCloudから管理できます。iCloud内での取り扱いについては、<a href=\"https://www.apple.com/legal/privacy/ja/\" target=\"_blank\" rel=\"noopener\">Appleのプライバシーポリシー</a>が適用されます。"
+            "p": "同期は端末の設定のiCloudから管理できます。iCloud内での取り扱いについては、<a href=\"https://www.apple.com/jp/legal/privacy/\" target=\"_blank\" rel=\"noopener\">Appleのプライバシーポリシー</a>が適用されます。"
           },
           {
             "h3": "開発者のサーバーには保存されません"
@@ -265,7 +265,7 @@
             ]
           },
           {
-            "p": "<a href=\"https://www.apple.com/legal/privacy/ja/\" target=\"_blank\" rel=\"noopener\">Appleのプライバシーポリシー</a>が適用されます。"
+            "p": "<a href=\"https://www.apple.com/jp/legal/privacy/\" target=\"_blank\" rel=\"noopener\">Appleのプライバシーポリシー</a>が適用されます。"
           }
         ]
       },

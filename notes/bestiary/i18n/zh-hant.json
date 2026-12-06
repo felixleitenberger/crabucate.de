@@ -173,7 +173,7 @@
             "p": "該資料庫屬於你的 Apple 帳號。開發者在技術上無法查看：他沒有存取使用者私人 CloudKit 資料庫的途徑，也不存在會接收這些資料的開發者伺服器。"
           },
           {
-            "p": "同步可在裝置系統設定的 iCloud 中管理。iCloud 內部的處理另適用 <a href=\"https://www.apple.com/legal/privacy/zh-tw/\" target=\"_blank\" rel=\"noopener\">Apple 的隱私權政策</a>。"
+            "p": "同步可在裝置系統設定的 iCloud 中管理。iCloud 內部的處理另適用 <a href=\"https://www.apple.com/tw/legal/privacy/\" target=\"_blank\" rel=\"noopener\">Apple 的隱私權政策</a>。"
           },
           {
             "h3": "不在開發者的伺服器上"
@@ -265,7 +265,7 @@
             ]
           },
           {
-            "p": "適用 <a href=\"https://www.apple.com/legal/privacy/zh-tw/\" target=\"_blank\" rel=\"noopener\">Apple 的隱私權政策</a>。"
+            "p": "適用 <a href=\"https://www.apple.com/tw/legal/privacy/\" target=\"_blank\" rel=\"noopener\">Apple 的隱私權政策</a>。"
           }
         ]
       },
