@@ -49,6 +49,21 @@
   <link rel="stylesheet" href="assets/app.css" />
   <style>
     :root { --app: var(--ru); --app-text: var(--ru-text); --app-dim: var(--ru-dim); }
+    .stage-free { margin-top: 1rem; font-size: 1rem; font-weight: 650; color: var(--app-text); }
+    .stage-free a { color: inherit; }
+    .shots video { flex: 0 0 auto; width: clamp(200px, 22vw, 250px); height: auto; border-radius: 22px; scroll-snap-align: center; background: #000; box-shadow: 0 18px 40px -16px rgba(36,31,26,0.35); }
+    .prices { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.9rem; }
+    .price { position: relative; padding: 1.5rem 1.3rem 1.4rem; border-radius: 22px; background: var(--card-bg); border: 1px solid var(--line); display: flex; flex-direction: column; }
+    .price h3 { font-size: 0.95rem; font-weight: 650; }
+    .price .amount { margin-top: 0.75rem; font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1; }
+    .price .amount small { font-size: 0.85rem; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+    .price p { margin-top: 0.75rem; font-size: 0.86rem; line-height: 1.55; color: var(--muted); }
+    .price .trial { margin-top: auto; padding-top: 1rem; font-size: 0.82rem; font-weight: 650; color: var(--app-text); }
+    .price--best { border: 2px solid var(--app); background: linear-gradient(180deg, var(--app-dim), var(--card-bg) 60%); }
+    .price--best .badge { position: absolute; top: -0.75rem; left: 1.2rem; font-size: 0.72rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 999px; background: var(--app); color: #fff; }
+    .prices-note { margin-top: 1.1rem; font-size: 0.8rem; color: var(--muted); }
+    @media (max-width: 900px) { .prices { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 480px) { .prices { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -103,6 +118,7 @@
         </picture>
         <h1>Ruhe</h1>
         <p class="tagline">Die Lärmampel, die ruhige Phasen belohnt.</p>
+        <p class="stage-free">Timer immer gratis, Lärmampel 3 Stunden gratis. <a href="#preise">Preise</a></p>
         <div class="stage-cta">
           <a class="app-store-badge" href="https://apps.apple.com/app/id6817002986" target="_blank" rel="noopener">
             <img src="images/Download_on_the_App_Store_Badge_DE_RGB_blk_092917.svg" alt="Im App Store herunterladen" />
@@ -122,6 +138,7 @@
 
   <!-- SCREENSHOTS -->
   <div class="shots" aria-label="App-Screenshots">
+    <video src="images/ruhe/preview/de.mp4" poster="images/ruhe/preview/de.jpg" width="540" height="1170" controls muted playsinline preload="none" aria-label="Vorschauvideo: Pip sammelt Flammen, wird gelb und rot, dann Timer und Beamer-Ansicht (ohne Ton)"></video>
     <img src="images/ruhe/screenshots/de/01_belohnt.png" width="552" height="1200" alt="Ruhe wird belohnt: das Maskottchen Pip mit vollem Flammenkranz" />
     <img src="images/ruhe/screenshots/de/02_ampel.png" width="552" height="1200" loading="lazy" alt="Pip zeigt, wie laut es ist: Gelb bei „Etwas leiser“, Rot bei „Zu laut“" />
     <img src="images/ruhe/screenshots/de/03_timer.png" width="552" height="1200" loading="lazy" alt="Stillarbeit im Blick: Timer mit Ringanzeige um das Maskottchen" />
@@ -176,6 +193,37 @@
     </ol>
   </section>
 
+  <!-- PREISE -->
+  <section class="sec" id="preise">
+    <h2 class="sec-title">Was Ruhe kostet</h2>
+    <div class="prices">
+      <div class="price">
+        <h3>Kostenlos</h3>
+        <div class="amount">0 €</div>
+        <p>Der Timer ist immer gratis. Die Lärmampel kannst du 3 Unterrichtsstunden lang ohne Abo nutzen.</p>
+      </div>
+      <div class="price">
+        <h3>Pro Monat</h3>
+        <div class="amount">1,99 € <small>/ Monat</small></div>
+        <p>Die Lärmampel ohne Zeitgrenze, monatlich kündbar.</p>
+        <div class="trial">3 Tage gratis testen</div>
+      </div>
+      <div class="price price--best">
+        <span class="badge">Empfohlen</span>
+        <h3>Pro Jahr</h3>
+        <div class="amount">9,99 € <small>/ Jahr</small></div>
+        <p>Alles aus Pro für 0,83 € im Monat, ein ganzes Schuljahr lang.</p>
+        <div class="trial">7 Tage gratis testen</div>
+      </div>
+      <div class="price">
+        <h3>Pro dauerhaft</h3>
+        <div class="amount">24,99 €</div>
+        <p>Einmal bezahlen, für immer Pro. Kein Abo.</p>
+      </div>
+    </div>
+    <p class="prices-note">Preise in Deutschland, abgerechnet über Apple. Abos kannst du jederzeit in den Einstellungen deines Apple-Accounts kündigen.</p>
+  </section>
+
   <!-- RATGEBER -->
   <section class="sec">
     <h2 class="sec-title">Zum Weiterlesen</h2>
@@ -195,6 +243,8 @@
       <p>Verbinde das iPad per Kabel oder AirPlay mit dem Beamer. Ruhe zeigt dort automatisch die Lärmampel im Vollbild, auf dem iPad bleibt die Bedienung.</p></details>
     <details class="qa"><summary><h3>Wie setze ich die Flammen zurück?</h3></summary>
       <p>Tippe oben links auf den Flammenzähler. Dort kannst du Flammen korrigieren oder alle auf 0 setzen. War Ruhe länger als 10 Minuten im Hintergrund, beginnt die nächste Stunde ohnehin bei 0.</p></details>
+    <details class="qa"><summary><h3>Was kostet Ruhe?</h3></summary>
+      <p>Der Timer ist immer gratis, die Lärmampel 3 Unterrichtsstunden lang. Danach gibt es Ruhe Pro im Jahresabo für 9,99 € mit 7 Tagen kostenlosem Test, im Monatsabo oder als Einmalkauf ohne Abo. Alle <a href="#preise">Preise</a> stehen oben und in der App.</p></details>
     <details class="qa"><summary><h3>Wird etwas aufgenommen?</h3></summary>
       <p>Nein. Ruhe misst nur die Lautstärke, nichts wird aufgenommen, gespeichert oder gesendet. Details stehen in der <a href="ruhe-privacy.html">Datenschutzerklärung</a>.</p></details>
     <details class="qa"><summary><h3>Eine Frage ist nicht dabei?</h3></summary>
