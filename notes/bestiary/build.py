@@ -466,7 +466,7 @@ def render_index(data: dict, lang: str, hreflang: str, locale: str) -> str:
         "@context": "https://schema.org",
         "@type": "MobileApplication",
         "name": "Daily Bestiary",
-        "operatingSystem": "iOS",
+        "operatingSystem": "iOS 26, iPadOS 26",
         "applicationCategory": "EducationApplication",
         "description": d["description"],
         "inLanguage": hreflang,
