@@ -65,6 +65,113 @@
     @media (max-width: 900px) { .prices { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 480px) { .prices { grid-template-columns: 1fr; } }
   </style>
+  <!-- JSON-LD: App -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Ruhe",
+    "operatingSystem": "iOS 17 or later, iPadOS 17 or later",
+    "applicationCategory": "EducationApplication",
+    "description": "Noise light and timer for the classroom: Ruhe shows the class on iPad or iPhone how loud it is right now and rewards quiet stretches with flames. With a projector view. Nothing is recorded.",
+    "inLanguage": "en",
+    "image": "https://crabucate.de/images/ruhe/icons/light/icon.png",
+    "url": "https://crabucate.de/en/ruhe.html",
+    "installUrl": "https://apps.apple.com/app/id6817002986",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Timer always free, noise light free for 3 lessons; then Ruhe Pro as a subscription or one-time purchase"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "crabucate",
+      "url": "https://crabucate.de"
+    }
+  }
+  </script>
+  <!-- JSON-LD: FAQ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Who is Ruhe for?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For teachers who want to show their class how loud it is without punishing noise. Ruhe fits any year group: you set the thresholds for yellow and red yourself or let the app calibrate them in 5 seconds."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which devices does Ruhe run on?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "On iPad and iPhone with iOS 17 or later. You don’t need an account."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Ruhe doesn’t measure anything – what now?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ruhe needs microphone access. Allow it in iOS Settings under Privacy & Security → Microphone → Ruhe."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "The light turns red too early or too late.",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tap the slider icon in the toolbar and move the yellow and red thresholds – or use “Set Automatically” while the class works normally."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I show Ruhe on a projector?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Connect your iPad to the projector by cable or AirPlay. Ruhe automatically shows the noise light full screen there and keeps the controls on the iPad."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I reset the flames?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tap the flame counter at the top left. You can adjust the flames there or reset them to 0. If Ruhe was in the background for more than 10 minutes, the next lesson starts at 0 anyway."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does Ruhe cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The timer is always free, and the noise light is free for 3 lessons. After that, Ruhe Pro is available as a yearly subscription for $8.99 with a 7-day free trial, as a monthly subscription or as a one-time purchase. All prices are listed above and in the app."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is anything recorded?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Ruhe only measures the volume – nothing is recorded, stored or sent. Details are in the privacy policy."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Question not answered?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Write to info@crabucate.de – I usually reply within a day or two."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
@@ -118,6 +225,7 @@
         </picture>
         <h1>Ruhe</h1>
         <p class="tagline">The noise light that rewards quiet work.</p>
+        <p class="lead">Ruhe shows the class on iPad or iPhone how loud it is right now and rewards quiet stretches with flames. For teachers who want a friendly noise light and a timer for their lessons.</p>
         <p class="stage-free">Timer always free, noise light free for 3 lessons. <a href="#pricing">Pricing</a></p>
         <div class="stage-cta">
           <a class="app-store-badge" href="https://apps.apple.com/app/id6817002986" target="_blank" rel="noopener">
@@ -235,6 +343,10 @@
   <!-- SUPPORT -->
   <section class="sec faq" id="support">
     <h2 class="sec-title">Help &amp; Support</h2>
+    <details class="qa"><summary><h3>Who is Ruhe for?</h3></summary>
+      <p>For teachers who want to show their class how loud it is without punishing noise. Ruhe fits any year group: you set the thresholds for yellow and red yourself or let the app calibrate them in 5 seconds.</p></details>
+    <details class="qa"><summary><h3>Which devices does Ruhe run on?</h3></summary>
+      <p>On iPad and iPhone with iOS 17 or later. You don’t need an account.</p></details>
     <details class="qa"><summary><h3>Ruhe doesn’t measure anything – what now?</h3></summary>
       <p>Ruhe needs microphone access. Allow it in iOS Settings under Privacy &amp; Security → Microphone → Ruhe.</p></details>
     <details class="qa"><summary><h3>The light turns red too early or too late.</h3></summary>

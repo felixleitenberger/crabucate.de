@@ -65,6 +65,114 @@
     @media (max-width: 900px) { .prices { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 480px) { .prices { grid-template-columns: 1fr; } }
   </style>
+  <!-- JSON-LD: App -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Ruhe",
+    "alternateName": "Lärmampel für Schulen – Ruhe",
+    "operatingSystem": "iOS 17 oder neuer, iPadOS 17 oder neuer",
+    "applicationCategory": "EducationApplication",
+    "description": "Lärmampel und Timer fürs Klassenzimmer: Ruhe zeigt der Klasse auf iPad oder iPhone, wie laut es gerade ist, und belohnt ruhige Phasen mit Flammen. Mit Beamer-Ansicht. Nichts wird aufgenommen.",
+    "inLanguage": "de",
+    "image": "https://crabucate.de/images/ruhe/icons/light/icon.png",
+    "url": "https://crabucate.de/ruhe.html",
+    "installUrl": "https://apps.apple.com/app/id6817002986",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR",
+      "description": "Timer immer gratis, Lärmampel 3 Unterrichtsstunden gratis; danach Ruhe Pro im Abo oder als Einmalkauf"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "crabucate",
+      "url": "https://crabucate.de"
+    }
+  }
+  </script>
+  <!-- JSON-LD: FAQ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Für wen ist Ruhe gedacht?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Für Lehrkräfte, die ihrer Klasse zeigen möchten, wie laut es gerade ist, ohne Lärm zu bestrafen. Ruhe passt zu jeder Klassenstufe: Die Schwellen für Gelb und Rot stellst du selbst ein oder lässt sie in 5 Sekunden kalibrieren."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Auf welchen Geräten läuft Ruhe?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Auf iPad und iPhone ab iOS 17. Ein Konto brauchst du nicht."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Ruhe misst nichts – was tun?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ruhe braucht Zugriff aufs Mikrofon. Erlaube ihn in den iOS-Einstellungen unter Datenschutz & Sicherheit → Mikrofon → Ruhe."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Die Ampel springt zu schnell oder zu spät auf Rot.",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tippe in der Leiste auf das Regler-Symbol und verschiebe die Schwellen für Gelb und Rot – oder nutze „Automatisch einstellen“, während die Klasse normal arbeitet."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wie zeige ich Ruhe am Beamer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Verbinde das iPad per Kabel oder AirPlay mit dem Beamer. Ruhe zeigt dort automatisch die Lärmampel im Vollbild, auf dem iPad bleibt die Bedienung."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wie setze ich die Flammen zurück?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tippe oben links auf den Flammenzähler. Dort kannst du Flammen korrigieren oder alle auf 0 setzen. War Ruhe länger als 10 Minuten im Hintergrund, beginnt die nächste Stunde ohnehin bei 0."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Was kostet Ruhe?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Der Timer ist immer gratis, die Lärmampel 3 Unterrichtsstunden lang. Danach gibt es Ruhe Pro im Jahresabo für 9,99 € mit 7 Tagen kostenlosem Test, im Monatsabo oder als Einmalkauf ohne Abo. Alle Preise stehen oben und in der App."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wird etwas aufgenommen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nein. Ruhe misst nur die Lautstärke, nichts wird aufgenommen, gespeichert oder gesendet. Details stehen in der Datenschutzerklärung."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Eine Frage ist nicht dabei?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Schreib an info@crabucate.de – ich antworte in der Regel innerhalb von ein, zwei Tagen."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
@@ -118,6 +226,7 @@
         </picture>
         <h1>Ruhe</h1>
         <p class="tagline">Die Lärmampel, die ruhige Phasen belohnt.</p>
+        <p class="lead">Ruhe zeigt der Klasse auf iPad oder iPhone, wie laut es gerade ist, und belohnt ruhige Phasen mit Flammen. Für Lehrkräfte, die eine freundliche Lärmampel und einen Timer für den Unterricht suchen.</p>
         <p class="stage-free">Timer immer gratis, Lärmampel 3 Stunden gratis. <a href="#preise">Preise</a></p>
         <div class="stage-cta">
           <a class="app-store-badge" href="https://apps.apple.com/app/id6817002986" target="_blank" rel="noopener">
@@ -235,6 +344,10 @@
   <!-- SUPPORT -->
   <section class="sec faq" id="support">
     <h2 class="sec-title">Hilfe &amp; Support</h2>
+    <details class="qa"><summary><h3>Für wen ist Ruhe gedacht?</h3></summary>
+      <p>Für Lehrkräfte, die ihrer Klasse zeigen möchten, wie laut es gerade ist, ohne Lärm zu bestrafen. Ruhe passt zu jeder Klassenstufe: Die Schwellen für Gelb und Rot stellst du selbst ein oder lässt sie in 5 Sekunden kalibrieren.</p></details>
+    <details class="qa"><summary><h3>Auf welchen Geräten läuft Ruhe?</h3></summary>
+      <p>Auf iPad und iPhone ab iOS 17. Ein Konto brauchst du nicht.</p></details>
     <details class="qa"><summary><h3>Ruhe misst nichts – was tun?</h3></summary>
       <p>Ruhe braucht Zugriff aufs Mikrofon. Erlaube ihn in den iOS-Einstellungen unter Datenschutz &amp; Sicherheit → Mikrofon → Ruhe.</p></details>
     <details class="qa"><summary><h3>Die Ampel springt zu schnell oder zu spät auf Rot.</h3></summary>

@@ -522,6 +522,7 @@ def render_index(data: dict, lang: str, hreflang: str, locale: str) -> str:
         f'          <img class="stage-icon" src="{up}images/bestiary/icon.png" width="108" height="108" alt="Daily Bestiary" />',
         "          <h1>Daily Bestiary</h1>",
         f'          <p class="tagline">{e(d["tagline"])}</p>',
+        f'          <p class="lead">{e(d["intro"])}</p>',
         '          <div class="stage-cta">',
         f'            {badge_link}',
         f'            <ul class="hero-meta"><li>{e(d["eyebrow"])}</li></ul>',

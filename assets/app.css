@@ -87,6 +87,15 @@ nav {
   text-wrap: pretty;
 }
 
+.stage .lead {
+  margin-top: 0.8rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 44ch;
+  text-wrap: pretty;
+}
+
 .stage-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 2rem; }
 .stage-cta .app-store-badge img { height: 50px; width: auto; display: block; }
 
@@ -114,6 +123,7 @@ nav {
   .stage-copy { padding: 2.75rem 1.5rem 0; }
   .stage-icon { margin: 0 auto 1.25rem; width: 64px; height: 64px; border-radius: 15px; }
   .stage .tagline { margin-left: auto; margin-right: auto; }
+  .stage .lead { margin-left: auto; margin-right: auto; }
   .stage-cta { justify-content: center; flex-direction: column; }
   .stage .hero-meta { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 0.3rem 1rem; }
   .stage-art img { width: 108%; margin: 0.5rem -4% -1.5rem; }
