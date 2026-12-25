@@ -8,13 +8,15 @@
   "icon_alt": "Ícone do app {n}",
   "hero_alt": "{n} ao vivo numa TV: times sorteados, com o iPhone na frente",
   "tagline": "Times justos. Em segundos.",
+  "intro": "O {n} divide turmas, grupos e times em equipes aleatórias no iPhone e no iPad, para professores, treinadores, instrutores e qualquer pessoa que divida grupos com frequência. Download grátis, Pro opcional.",
+  "offer": "Download grátis, Pro opcional",
   "new_label": "NOVIDADE",
   "new_text": "Ao vivo na tela grande",
   "badge_alt": "Baixar na App Store",
   "meta": [
     "Primeiro sorteio grátis",
     "Sem cadastro",
-    "Os dados ficam no aparelho"
+    "Os grupos ficam no aparelho"
   ],
   "shots": [
     "Times justos. Em segundos.",
@@ -91,7 +93,7 @@
     ],
     [
       "Meus dados são salvos ou enviados?",
-      "Todos os grupos e nomes ficam apenas no seu aparelho. Nenhum dado é enviado a servidor algum."
+      "Os grupos e os nomes dos participantes ficam no seu aparelho e nunca são transmitidos. O app se comunica apenas com o prestador de serviços RevenueCat, para as compras e para saber se um download veio de uma campanha do Apple Ads. A política de privacidade detalha exatamente o que é enviado."
     ],
     [
       "Posso importar listas de nomes do Excel?",
@@ -103,7 +105,7 @@
     ],
     [
       "Quanto custa o {n}?",
-      "O download e o primeiro sorteio são grátis. Para os sorteios seguintes você precisa da assinatura Pro, mensal ou anual, que pode testar grátis antes. O {n} funciona no iPhone e no iPad com iOS 17 ou posterior."
+      "O download e o primeiro sorteio são grátis, o Pro é opcional. Para os sorteios seguintes você precisa do Pro; o app mostra as opções e os preços disponíveis antes da compra. O {n} funciona no iPhone e no iPad com iOS 17 ou posterior."
     ]
   ],
   "final_title": "A próxima divisão de times leva um segundo.",

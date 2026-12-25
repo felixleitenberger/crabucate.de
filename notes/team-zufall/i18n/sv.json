@@ -8,13 +8,15 @@
   "icon_alt": "Appikon för {n}",
   "hero_alt": "{n} live på en tv: lottade lag, med iPhone framför",
   "tagline": "Rättvisa lag. På sekunder.",
+  "intro": "{n} delar slumpmässigt in klasser, grupper och lag i team på iPhone och iPad, för lärare, tränare, kursledare och alla som ofta delar upp en grupp. Gratis att ladda ned, Pro är valfritt.",
+  "offer": "Gratis att ladda ned, Pro är valfritt",
   "new_label": "NYTT",
   "new_text": "Live på storskärmen",
   "badge_alt": "Hämta i App Store",
   "meta": [
     "Första lottningen gratis",
     "Inget konto",
-    "Data stannar på enheten"
+    "Grupperna stannar på enheten"
   ],
   "shots": [
     "Rättvisa lag. På sekunder.",
@@ -91,7 +93,7 @@
     ],
     [
       "Sparas eller skickas mina data?",
-      "Alla grupper och namn stannar bara på din enhet. Inga data skickas till någon server."
+      "Grupper och deltagarnamn stannar på din enhet och skickas aldrig vidare. Appen kommunicerar bara med tjänsteleverantören RevenueCat, vid köp och för att se om en nedladdning kom från en Apple Ads-kampanj. Integritetspolicyn visar exakt vad som skickas."
     ],
     [
       "Kan jag importera namnlistor från Excel?",
@@ -103,7 +105,7 @@
     ],
     [
       "Vad kostar {n}?",
-      "Nedladdningen och den första lottningen är gratis. För fler lottningar behöver du Pro-prenumerationen, månadsvis eller årsvis, som du först kan prova gratis. {n} fungerar på iPhone och iPad med iOS 17 eller senare."
+      "Nedladdningen och den första lottningen är gratis, Pro är valfritt. För fler lottningar behöver du Pro; appen visar tillgängliga alternativ och priser innan du köper. {n} fungerar på iPhone och iPad med iOS 17 eller senare."
     ]
   ],
   "final_title": "Din nästa lagindelning tar en sekund.",

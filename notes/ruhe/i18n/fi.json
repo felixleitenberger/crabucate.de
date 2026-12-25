@@ -5,6 +5,8 @@
   "description": "Ystävällinen meluvalo luokkahuoneeseen: hiljaisuudesta palkitaan liekeillä, melusta ei koskaan rangaista. Ajastin ja projektorinäkymä iPadille ja iPhonelle.",
   "icon_alt": "Ruhe-sovelluksen kuvake",
   "tagline": "Ystävällinen meluvalo luokkahuoneeseen: hiljainen työskentely tuo liekkejä – melusta ei koskaan rangaista.",
+  "intro": "Ruhe näyttää luokalle iPadilla tai iPhonella, kuinka kovaa juuri nyt on, ja palkitsee hiljaiset hetket liekeillä. Opettajille, jotka haluavat ystävällisen meluvalon ja ajastimen oppitunneille.",
+  "offer": "Ajastin aina ilmainen, meluvalo ilmainen 3 oppitunnin ajan; sen jälkeen Ruhe Pro tilauksena tai kertaostona",
   "badge_alt": "Lataa App Storesta",
   "meta": ["Ei tiliä", "Mitään ei tallenneta"],
   "shots": [
@@ -35,7 +37,7 @@
     ["Valo muuttuu punaiseksi liian aikaisin tai liian myöhään.", "Napauta työkalupalkin liukusäädinkuvaketta ja siirrä keltaisen ja punaisen rajoja – tai käytä toimintoa ”Säädä automaattisesti”, kun luokka työskentelee normaalisti."],
     ["Miten näytän Ruhen projektorilla?", "Yhdistä iPad projektoriin kaapelilla tai AirPlaylla. Ruhe näyttää siellä automaattisesti meluvalon koko näytöllä, ja säätimet pysyvät iPadilla."],
     ["Miten nollaan liekit?", "Napauta vasemmassa yläkulmassa olevaa liekkilaskuria. Siellä voit korjata liekkien määrän tai nollata kaikki. Jos Ruhe on ollut taustalla yli 10 minuuttia, seuraava tunti alkaa joka tapauksessa nollasta."],
-    ["Tallennetaanko mitään?", "Ei. Ruhe mittaa vain äänenvoimakkuutta – mitään ei tallenneta, säilytetä eikä lähetetä. Tarkemmat tiedot löytyvät [[privacy:tietosuojaselosteesta]]."],
+    ["Tallennetaanko mitään?", "Ei. Ruhe mittaa vain äänenvoimakkuutta, eikä ääntä tallenneta, säilytetä tai lähetetä. Ostoja ja Apple Ads ‑attribuutiota varten sovellus on yhteydessä RevenueCatiin. Tarkemmat tiedot löytyvät [[privacy:tietosuojaselosteesta]]."],
     ["Eikö kysymystäsi löydy?", "Kirjoita osoitteeseen {mail} – vastaan yleensä päivän tai kahden sisällä."]
   ],
   "final_title": "Hiljaisuutta, joka tuntuu hyvältä.",
@@ -50,7 +52,7 @@
     "sections": [
       ["Yleiskatsaus", [
         "Ruhe ei käytä seurantaa eikä analytiikkaa, eikä se vaadi tiliä. Vain yhdessä kohdassa jotain lähtee laitteeltasi: palveluntarjoaja (RevenueCat) tarkistaa ostot ja tilaukset ja kirjaa, ladattiinko sovellus Apple Ads -mainoksen jälkeen. Mitään sinut tunnistavaa ei siirretä – ei nimeä, ei sähköpostiosoitetta, ei mainostunnistetta. Osio ”Ostot ja tilaukset” kertoo tarkasti, mitä sinne päätyy.",
-        "Ei mainoksia, ei seurantaa muiden yritysten sovelluksissa ja verkkosivustoilla eikä tietojen luovuttamista datavälittäjille."
+        "Ei kolmansien osapuolten mainoksia, ei seurantaa muiden yritysten sovelluksissa ja verkkosivustoilla eikä tietojen luovuttamista datavälittäjille."
       ]],
       ["Mikrofoni", [
         "Ruhe käyttää mikrofonia ainoastaan huoneen nykyisen äänenvoimakkuuden määrittämiseen. Äänisignaali muunnetaan hetkeksi muistissa yhdeksi äänenvoimakkuusarvoksi ja hylätään välittömästi.",
@@ -68,7 +70,7 @@
           "**laite- ja järjestelmätiedot**, kuten laitemalli, käyttöjärjestelmän versio, sovelluksen versio, kieli ja aikavyöhyke",
           "pyynnön **IP-osoite**, jota RevenueCat käyttää maan määrittämiseen ja väärinkäytösten estämiseen", "Applen **attribuutiotunnus** (AdServices); katso ”Apple Ads -attribuutio” alempana"
         ],
-        "**Ei mainoksia, ei seurantaa muiden yritysten sovelluksissa.** RevenueCat ei saa mainostunnistetta (IDFA), eikä tietoja luovuteta mainosverkostoille. Mikrofonin tietoja ei koskaan siirretä.", "**Yhteinen crabucate-tunniste (Ruhe 1.4.3:sta alkaen):** käynnistyessään sovellus lukee tunnisteen iOS-avainnipun jaetulta alueelta, johon vain crabucaten sovelluksilla on pääsy, tai luo sen sinne. Merkintä on sallittu synkronoitavaksi: jos iCloud-avainnippu on käytössä, Apple synkronoi sen laitteidesi välillä, joilla on sama Apple ID. Sovellus tallentaa sinne myös, mitkä crabucate-sovellukset käyttävät tunnistetta. Sovellus kirjautuu RevenueCatiin tällä tunnisteella; aiempi anonyymi tunniste liitetään siihen, ja ostot säilyvät. Sovellusluettelo siirretään attribuuttina ”crabucate_apps”. Näin RevenueCat kokoaa kaikkien tunnistetta käyttävien crabucate-sovellusten ja kaikkien samaa avainnippua käyttävien laitteidesi tiedot yhden tunnisteen alle. Jos avainnippu ei ole käytettävissä, sovellus käyttää kuten ennenkin omaa anonyymiä tunnistettaan.", "**Apple Ads -attribuutio:** sovellus antaa RevenueCatille attribuutiotunnuksen, jonka iOS luo Applen AdServices-rajapinnan kautta. Sen avulla RevenueCat kysyy Applelta, ladattiinko sovellus App Storessa näkyneen Apple Ads -mainoksen jälkeen, ja tallentaa siinä tapauksessa tunnisteen yhteyteen tietoja kuten kampanjan, mainosryhmän ja hakusanan. Tunnus ei sisällä mainostunnistetta (IDFA).",
+        "**Ei kolmansien osapuolten mainoksia, ei seurantaa muiden yritysten sovelluksissa.** RevenueCat ei saa mainostunnistetta (IDFA), eikä tietoja luovuteta mainosverkostoille. Mikrofonin tietoja ei koskaan siirretä.", "**Yhteinen crabucate-tunniste (Ruhe 1.4.3:sta alkaen):** käynnistyessään sovellus lukee tunnisteen iOS-avainnipun jaetulta alueelta, johon vain crabucaten sovelluksilla on pääsy, tai luo sen sinne. Merkintä on sallittu synkronoitavaksi: jos iCloud-avainnippu on käytössä, Apple synkronoi sen laitteidesi välillä, joilla on sama Apple ID. Sovellus tallentaa sinne myös, mitkä crabucate-sovellukset käyttävät tunnistetta. Sovellus kirjautuu RevenueCatiin tällä tunnisteella; aiempi anonyymi tunniste liitetään siihen, ja ostot säilyvät. Sovellusluettelo siirretään attribuuttina ”crabucate_apps”. Näin RevenueCat kokoaa kaikkien tunnistetta käyttävien crabucate-sovellusten ja kaikkien samaa avainnippua käyttävien laitteidesi tiedot yhden tunnisteen alle. Jos avainnippu ei ole käytettävissä, sovellus käyttää kuten ennenkin omaa anonyymiä tunnistettaan.", "**Apple Ads -attribuutio:** sovellus antaa RevenueCatille attribuutiotunnuksen, jonka iOS luo Applen AdServices-rajapinnan kautta. Sen avulla RevenueCat kysyy Applelta, ladattiinko sovellus App Storessa näkyneen Apple Ads -mainoksen jälkeen, ja tallentaa siinä tapauksessa tunnisteen yhteyteen tietoja kuten kampanjan, mainosryhmän ja hakusanan. Tunnus ei sisällä mainostunnistetta (IDFA).",
         "**Oikeusperuste** ostojen tarkistukselle on tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta: ilman tätä tarkistusta ostoa ei voisi toimittaa eikä tilausta avata.",
         "**Siirto Yhdysvaltoihin:** RevenueCat käsittelee tiedot Yhdysvalloissa. RevenueCatin kanssa on tehty tietojenkäsittelysopimus, joka sisältää Euroopan komission vakiosopimuslausekkeet. Lisätietoja on [[revenuecat:RevenueCatin tietosuojaselosteessa]].",
         "**Säilytysaika:** ostohistoriaa säilytetään niin kauan kuin sitä tarvitaan ostojesi avaamiseen. Yhteinen tunniste jää avainnippuun, vaikka poistaisit sovelluksen."

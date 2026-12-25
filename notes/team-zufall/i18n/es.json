@@ -8,13 +8,15 @@
   "icon_alt": "Icono de la app {n}",
   "hero_alt": "{n} en directo en un televisor: equipos sorteados, con el iPhone delante",
   "tagline": "Equipos justos. En segundos.",
+  "intro": "{n} reparte clases, grupos y plantillas en equipos al azar en iPhone y iPad, para docentes, entrenadores, responsables de talleres y cualquiera que divida grupos con frecuencia. Descarga gratuita, Pro es opcional.",
+  "offer": "Descarga gratuita, Pro opcional",
   "new_label": "NOVEDAD",
   "new_text": "En directo en pantalla grande",
   "badge_alt": "Descargar en el App Store",
   "meta": [
     "Primer sorteo gratis",
     "Sin registro",
-    "Los datos se quedan en el dispositivo"
+    "Los grupos se quedan en el dispositivo"
   ],
   "shots": [
     "Equipos justos. En segundos.",
@@ -91,7 +93,7 @@
     ],
     [
       "¿Se guardan o envían mis datos?",
-      "Todos los grupos y nombres se quedan solo en tu dispositivo. No se envía ningún dato a ningún servidor."
+      "Los grupos y los nombres de los participantes se quedan en tu dispositivo y nunca se transmiten. La app solo se comunica con el proveedor de servicios RevenueCat, para las compras y para saber si una descarga vino de una campaña de Apple Ads. La política de privacidad detalla exactamente qué se envía."
     ],
     [
       "¿Puedo importar listas de nombres desde Excel?",
@@ -103,7 +105,7 @@
     ],
     [
       "¿Cuánto cuesta {n}?",
-      "La descarga y el primer sorteo son gratis. Para más sorteos necesitas la suscripción Pro, mensual o anual, que puedes probar gratis antes. {n} funciona en iPhone y iPad con iOS 17 o posterior."
+      "La descarga y el primer sorteo son gratis, Pro es opcional. Para más sorteos necesitas Pro; la app te muestra las opciones y los precios disponibles antes de comprar. {n} funciona en iPhone y iPad con iOS 17 o posterior."
     ]
   ],
   "final_title": "Tu próximo reparto de equipos dura un segundo.",

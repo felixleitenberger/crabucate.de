@@ -5,6 +5,8 @@
   "description": "Przyjazny sygnalizator hałasu do klasy: cisza jest nagradzana płomieniami, hałas nigdy nie jest karany. Z minutnikiem i widokiem na projektor dla iPada i iPhone’a.",
   "icon_alt": "Ikona aplikacji Ruhe",
   "tagline": "Przyjazny sygnalizator hałasu do klasy: cicha praca daje płomienie – hałas nigdy nie jest karany.",
+  "intro": "Ruhe pokazuje klasie na iPadzie lub iPhonie, jak głośno jest w tej chwili, i nagradza spokojne chwile płomieniami. Dla nauczycieli, którzy chcą przyjaznego sygnalizatora hałasu i minutnika na lekcje.",
+  "offer": "Minutnik zawsze bezpłatny, sygnalizator hałasu bezpłatny przez 3 lekcje; potem Ruhe Pro w subskrypcji lub jednorazowym zakupie",
   "badge_alt": "Pobierz z App Store",
   "meta": ["Bez konta", "Nic nie jest nagrywane"],
   "shots": [
@@ -35,7 +37,7 @@
     ["Sygnalizator za wcześnie lub za późno zmienia się na czerwony.", "Stuknij ikonę suwaków na pasku narzędzi i przesuń progi dla żółtego i czerwonego – albo użyj „Ustaw automatycznie”, gdy klasa normalnie pracuje."],
     ["Jak pokazać Ruhe na projektorze?", "Połącz iPada z projektorem kablem lub przez AirPlay. Ruhe automatycznie wyświetli tam sygnalizator na pełnym ekranie, a sterowanie zostanie na iPadzie."],
     ["Jak wyzerować płomienie?", "Stuknij licznik płomieni w lewym górnym rogu. Możesz tam poprawić liczbę płomieni albo ustawić wszystkie na 0. Jeśli Ruhe był w tle dłużej niż 10 minut, następna lekcja i tak zaczyna się od 0."],
-    ["Czy coś jest nagrywane?", "Nie. Ruhe mierzy tylko głośność – nic nie jest nagrywane, zapisywane ani wysyłane. Szczegóły znajdziesz w [[privacy:polityce prywatności]]."],
+    ["Czy coś jest nagrywane?", "Nie. Ruhe mierzy tylko głośność, dźwięk nie jest nagrywany, zapisywany ani wysyłany. W związku z zakupami i atrybucją Apple Ads aplikacja łączy się z RevenueCat. Szczegóły znajdziesz w [[privacy:polityce prywatności]]."],
     ["Nie ma tu Twojego pytania?", "Napisz na {mail} – zwykle odpowiadam w ciągu dnia lub dwóch."]
   ],
   "final_title": "Cisza, która dobrze robi.",
@@ -50,7 +52,7 @@
     "sections": [
       ["Przegląd", [
         "Ruhe nie stosuje śledzenia ani narzędzi analitycznych i nie wymaga konta. Tylko w jednym miejscu coś opuszcza Twoje urządzenie: usługodawca (RevenueCat) sprawdza zakupy i subskrypcje oraz zapisuje, czy aplikację pobrano po reklamie Apple Ads. Nie jest przesyłane nic, co Cię identyfikuje – ani imię i nazwisko, ani adres e-mail, ani identyfikator reklamowy. Sekcja „Zakupy i subskrypcje” opisuje dokładnie, co tam trafia.",
-        "Nie ma reklam, śledzenia w aplikacjach i witrynach innych firm ani przekazywania danych brokerom danych."
+        "Nie ma reklam podmiotów trzecich, śledzenia w aplikacjach i witrynach innych firm ani przekazywania danych brokerom danych."
       ]],
       ["Mikrofon", [
         "Ruhe używa mikrofonu wyłącznie do określenia aktualnej głośności w pomieszczeniu. Sygnał audio jest na krótko przeliczany w pamięci na jedną wartość głośności i natychmiast odrzucany.",
@@ -68,7 +70,7 @@
           "**dane urządzenia i systemu**, takie jak model urządzenia, wersja systemu, wersja aplikacji, język i strefa czasowa",
           "**adres IP** zapytania, którego RevenueCat używa do określenia kraju i zapobiegania nadużyciom", "**token atrybucji od Apple** (AdServices); zob. „Atrybucja Apple Ads” poniżej"
         ],
-        "**Bez reklam, bez śledzenia w aplikacjach innych firm.** RevenueCat nie otrzymuje identyfikatora reklamowego (IDFA), a dane nie są przekazywane sieciom reklamowym. Dane z mikrofonu nigdy nie są przesyłane.", "**Wspólny identyfikator crabucate (od Ruhe 1.4.3):** przy uruchomieniu aplikacja odczytuje identyfikator ze wspólnego obszaru pęku kluczy iOS, do którego dostęp mają tylko aplikacje crabucate, albo go tam tworzy. Wpis jest dopuszczony do synchronizacji: jeśli pęk kluczy iCloud jest włączony, Apple synchronizuje go między Twoimi urządzeniami z tym samym Apple ID. Aplikacja zapisuje tam też, które aplikacje crabucate używają identyfikatora. Aplikacja loguje się w RevenueCat tym identyfikatorem; dotychczasowy anonimowy identyfikator zostaje z nim powiązany, a zakupy pozostają zachowane. Lista aplikacji jest przesyłana jako atrybut „crabucate_apps”. W ten sposób RevenueCat łączy pod jednym identyfikatorem dane wszystkich aplikacji crabucate, które go używają, oraz wszystkich Twoich urządzeń z tym samym pękiem kluczy. Jeśli pęk kluczy jest niedostępny, aplikacja jak dotąd używa własnego anonimowego identyfikatora.", "**Atrybucja Apple Ads:** aplikacja przekazuje RevenueCat token atrybucji, który iOS generuje przez interfejs AdServices firmy Apple. Za jego pomocą RevenueCat pyta Apple, czy aplikację pobrano po reklamie Apple Ads w App Store, i w takim przypadku zapisuje przy identyfikatorze dane takie jak kampania, grupa reklam i słowo kluczowe. Token nie zawiera identyfikatora reklamowego (IDFA).",
+        "**Bez reklam podmiotów trzecich, bez śledzenia w aplikacjach innych firm.** RevenueCat nie otrzymuje identyfikatora reklamowego (IDFA), a dane nie są przekazywane sieciom reklamowym. Dane z mikrofonu nigdy nie są przesyłane.", "**Wspólny identyfikator crabucate (od Ruhe 1.4.3):** przy uruchomieniu aplikacja odczytuje identyfikator ze wspólnego obszaru pęku kluczy iOS, do którego dostęp mają tylko aplikacje crabucate, albo go tam tworzy. Wpis jest dopuszczony do synchronizacji: jeśli pęk kluczy iCloud jest włączony, Apple synchronizuje go między Twoimi urządzeniami z tym samym Apple ID. Aplikacja zapisuje tam też, które aplikacje crabucate używają identyfikatora. Aplikacja loguje się w RevenueCat tym identyfikatorem; dotychczasowy anonimowy identyfikator zostaje z nim powiązany, a zakupy pozostają zachowane. Lista aplikacji jest przesyłana jako atrybut „crabucate_apps”. W ten sposób RevenueCat łączy pod jednym identyfikatorem dane wszystkich aplikacji crabucate, które go używają, oraz wszystkich Twoich urządzeń z tym samym pękiem kluczy. Jeśli pęk kluczy jest niedostępny, aplikacja jak dotąd używa własnego anonimowego identyfikatora.", "**Atrybucja Apple Ads:** aplikacja przekazuje RevenueCat token atrybucji, który iOS generuje przez interfejs AdServices firmy Apple. Za jego pomocą RevenueCat pyta Apple, czy aplikację pobrano po reklamie Apple Ads w App Store, i w takim przypadku zapisuje przy identyfikatorze dane takie jak kampania, grupa reklam i słowo kluczowe. Token nie zawiera identyfikatora reklamowego (IDFA).",
         "**Podstawą prawną** sprawdzania zakupów jest art. 6 ust. 1 lit. b RODO: bez tego sprawdzenia nie dałoby się dostarczyć zakupu ani odblokować subskrypcji.",
         "**Przekazywanie do USA:** RevenueCat przetwarza dane w Stanach Zjednoczonych. Z RevenueCat zawarto umowę powierzenia przetwarzania danych, która obejmuje standardowe klauzule umowne Komisji Europejskiej. Więcej informacji w [[revenuecat:polityce prywatności RevenueCat]].",
         "**Okres przechowywania:** historia zakupów jest przechowywana tak długo, jak jest potrzebna do odblokowania Twoich zakupów. Wspólny identyfikator pozostaje w pęku kluczy, nawet jeśli usuniesz aplikację."

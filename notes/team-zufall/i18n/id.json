@@ -8,13 +8,15 @@
   "icon_alt": "Ikon aplikasi {n}",
   "hero_alt": "{n} langsung di TV: tim hasil undian, dengan iPhone di depan",
   "tagline": "Tim yang adil. Dalam detik.",
+  "intro": "{n} membagi kelas, kelompok, dan tim olahraga menjadi tim acak di iPhone dan iPad, untuk guru, pelatih, pemandu pelatihan, dan siapa saja yang rutin membagi kelompok. Gratis diunduh, Pro bersifat opsional.",
+  "offer": "Gratis diunduh, Pro opsional",
   "new_label": "BARU",
   "new_text": "Langsung di layar besar",
   "badge_alt": "Unduh di App Store",
   "meta": [
     "Undian pertama gratis",
     "Tanpa akun",
-    "Data tetap di perangkat"
+    "Grup tetap di perangkat"
   ],
   "shots": [
     "Tim yang adil. Dalam detik.",
@@ -86,7 +88,7 @@
     ],
     [
       "Apakah data saya disimpan atau dikirim?",
-      "Semua grup dan nama hanya tersimpan di perangkat Anda. Tidak ada data yang dikirim ke server mana pun."
+      "Grup dan nama peserta tetap di perangkat Anda dan tidak pernah dikirim. Aplikasi hanya berkomunikasi dengan penyedia layanan RevenueCat, untuk pembelian dan untuk mengetahui apakah unduhan berasal dari kampanye Apple Ads. Kebijakan privasi menjelaskan secara rinci apa saja yang dikirim."
     ],
     [
       "Bisakah saya mengimpor daftar nama dari Excel?",
@@ -98,7 +100,7 @@
     ],
     [
       "Berapa harga {n}?",
-      "Mengunduh dan undian pertama gratis. Untuk undian berikutnya Anda memerlukan langganan Pro, bulanan atau tahunan, yang bisa dicoba gratis lebih dulu. {n} berjalan di iPhone dan iPad dengan iOS 17 atau lebih baru."
+      "Mengunduh dan undian pertama gratis, Pro bersifat opsional. Untuk undian berikutnya Anda memerlukan Pro; aplikasi menampilkan pilihan dan harga yang tersedia sebelum Anda membeli. {n} berjalan di iPhone dan iPad dengan iOS 17 atau lebih baru."
     ]
   ],
   "final_title": "Pembagian tim berikutnya hanya butuh satu detik.",

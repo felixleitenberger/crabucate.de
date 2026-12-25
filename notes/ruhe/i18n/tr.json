@@ -5,6 +5,8 @@
   "description": "Sınıf için sevimli gürültü ışığı: sessizlik alevlerle ödüllendirilir, gürültü asla cezalandırılmaz. iPad ve iPhone için zamanlayıcı ve projeksiyon görünümüyle.",
   "icon_alt": "Ruhe uygulama simgesi",
   "tagline": "Sınıf için sevimli gürültü ışığı: sessiz çalışmak alev kazandırır – gürültü asla cezalandırılmaz.",
+  "intro": "Ruhe, sınıfa iPad veya iPhone’da şu anki ses düzeyini gösterir ve sessiz geçen anları alevlerle ödüllendirir. Derslerinde güler yüzlü bir gürültü ışığı ve zamanlayıcı isteyen öğretmenler için.",
+  "offer": "Zamanlayıcı her zaman ücretsiz, gürültü ışığı 3 ders boyunca ücretsiz; sonrasında abonelik veya tek seferlik satın almayla Ruhe Pro",
   "badge_alt": "App Store’dan indirin",
   "meta": ["Hesap yok", "Hiçbir şey kaydedilmez"],
   "shots": [
@@ -35,7 +37,7 @@
     ["Işık çok erken ya da çok geç kırmızıya dönüyor.", "Araç çubuğundaki sürgü simgesine dokun ve sarı ile kırmızı eşiklerini kaydır – ya da sınıf normal çalışırken “Otomatik ayarla”yı kullan."],
     ["Ruhe’yi projeksiyonda nasıl gösteririm?", "iPad’i kabloyla veya AirPlay ile projeksiyona bağla. Ruhe orada gürültü ışığını otomatik olarak tam ekran gösterir, kontroller iPad’de kalır."],
     ["Alevleri nasıl sıfırlarım?", "Sol üstteki alev sayacına dokun. Orada alevleri düzeltebilir ya da hepsini 0’a ayarlayabilirsin. Ruhe 10 dakikadan uzun süre arka planda kaldıysa sonraki ders zaten 0’dan başlar."],
-    ["Bir şey kaydediliyor mu?", "Hayır. Ruhe yalnızca ses düzeyini ölçer – hiçbir şey kaydedilmez, saklanmaz veya gönderilmez. Ayrıntılar [[privacy:gizlilik politikasında]]."],
+    ["Bir şey kaydediliyor mu?", "Hayır. Ruhe yalnızca ses düzeyini ölçer; hiçbir ses kaydedilmez, saklanmaz veya gönderilmez. Satın almalar ve Apple Ads atfı için uygulama RevenueCat ile iletişim kurar. Ayrıntılar [[privacy:gizlilik politikasında]]."],
     ["Sorun burada yok mu?", "{mail} adresine yaz – genellikle bir iki gün içinde yanıt veririm."]
   ],
   "final_title": "İyi hissettiren sessizlik.",
@@ -50,7 +52,7 @@
     "sections": [
       ["Genel bakış", [
         "Ruhe izleme ya da analiz aracı kullanmaz ve hesap gerektirmez. Cihazından yalnızca tek bir noktada bir şey çıkar: bir hizmet sağlayıcı (RevenueCat) satın almaları ve abonelikleri doğrular ve uygulamanın bir Apple Ads reklamından sonra indirilip indirilmediğini kaydeder. Seni tanımlayan hiçbir şey aktarılmaz – ad, e-posta adresi ya da reklam tanımlayıcısı yok. “Satın almalar ve abonelikler” bölümü oraya tam olarak neyin ulaştığını anlatır.",
-        "Reklam yok, başka şirketlerin uygulama ve web sitelerinde izleme yok, veri simsarlarına aktarım yok."
+        "Üçüncü taraf reklamı yok, başka şirketlerin uygulama ve web sitelerinde izleme yok, veri simsarlarına aktarım yok."
       ]],
       ["Mikrofon", [
         "Ruhe mikrofonu yalnızca odadaki anlık ses düzeyini belirlemek için kullanır. Ses sinyali bellekte kısa süreliğine tek bir ses düzeyi değerine dönüştürülür ve hemen silinir.",
@@ -68,7 +70,7 @@
           "cihaz modeli, işletim sistemi sürümü, uygulama sürümü, dil ve saat dilimi gibi **cihaz ve sistem bilgileri**",
           "RevenueCat’in ülkeyi belirlemek ve kötüye kullanımı önlemek için kullandığı isteğin **IP adresi**", "Apple’dan bir **atıf belirteci** (AdServices); aşağıdaki “Apple Ads atfı” bölümüne bak"
         ],
-        "**Reklam yok, başka şirketlerin uygulamalarında izleme yok.** RevenueCat reklam tanımlayıcısı (IDFA) almaz ve veriler reklam ağlarına aktarılmaz. Mikrofon verileri asla aktarılmaz.", "**Ortak crabucate tanımlayıcısı (Ruhe 1.4.3’ten beri):** uygulama açılışta tanımlayıcıyı iOS anahtar zincirinin yalnızca crabucate uygulamalarının erişebildiği ortak bir alanından okur ya da orada oluşturur. Kayıt eşzamanlamaya açıktır: iCloud Anahtar Zinciri açıksa Apple onu aynı Apple Kimliği’ne sahip cihazların arasında eşzamanlar. Uygulama oraya hangi crabucate uygulamalarının tanımlayıcıyı kullandığını da kaydeder. Uygulama bu tanımlayıcıyla RevenueCat’e giriş yapar; önceki anonim tanımlayıcı buna bağlanır ve satın almalar korunur. Uygulama listesi “crabucate_apps” özniteliği olarak aktarılır. Böylece RevenueCat, bu tanımlayıcıyı kullanan tüm crabucate uygulamalarının ve aynı anahtar zincirini paylaşan tüm cihazlarının verilerini tek bir tanımlayıcı altında birleştirir. Anahtar zincirine erişilemezse uygulama eskisi gibi kendine ait anonim bir tanımlayıcı kullanır.", "**Apple Ads atfı:** uygulama, iOS’un Apple’ın AdServices arayüzü üzerinden oluşturduğu bir atıf belirtecini RevenueCat’e verir. RevenueCat bununla Apple’a, uygulamanın App Store’daki bir Apple Ads reklamından sonra indirilip indirilmediğini sorar ve öyleyse kampanya, reklam grubu ve anahtar kelime gibi bilgileri tanımlayıcıyla birlikte saklar. Belirteç reklam tanımlayıcısı (IDFA) içermez.",
+        "**Üçüncü taraf reklamı yok, başka şirketlerin uygulamalarında izleme yok.** RevenueCat reklam tanımlayıcısı (IDFA) almaz ve veriler reklam ağlarına aktarılmaz. Mikrofon verileri asla aktarılmaz.", "**Ortak crabucate tanımlayıcısı (Ruhe 1.4.3’ten beri):** uygulama açılışta tanımlayıcıyı iOS anahtar zincirinin yalnızca crabucate uygulamalarının erişebildiği ortak bir alanından okur ya da orada oluşturur. Kayıt eşzamanlamaya açıktır: iCloud Anahtar Zinciri açıksa Apple onu aynı Apple Kimliği’ne sahip cihazların arasında eşzamanlar. Uygulama oraya hangi crabucate uygulamalarının tanımlayıcıyı kullandığını da kaydeder. Uygulama bu tanımlayıcıyla RevenueCat’e giriş yapar; önceki anonim tanımlayıcı buna bağlanır ve satın almalar korunur. Uygulama listesi “crabucate_apps” özniteliği olarak aktarılır. Böylece RevenueCat, bu tanımlayıcıyı kullanan tüm crabucate uygulamalarının ve aynı anahtar zincirini paylaşan tüm cihazlarının verilerini tek bir tanımlayıcı altında birleştirir. Anahtar zincirine erişilemezse uygulama eskisi gibi kendine ait anonim bir tanımlayıcı kullanır.", "**Apple Ads atfı:** uygulama, iOS’un Apple’ın AdServices arayüzü üzerinden oluşturduğu bir atıf belirtecini RevenueCat’e verir. RevenueCat bununla Apple’a, uygulamanın App Store’daki bir Apple Ads reklamından sonra indirilip indirilmediğini sorar ve öyleyse kampanya, reklam grubu ve anahtar kelime gibi bilgileri tanımlayıcıyla birlikte saklar. Belirteç reklam tanımlayıcısı (IDFA) içermez.",
         "Satın almaların doğrulanması için **hukuki dayanak** GDPR md. 6/1-b’dir: bu doğrulama olmadan bir satın alma teslim edilemez ve bir abonelik açılamazdı.",
         "**ABD’ye aktarım:** RevenueCat verileri Amerika Birleşik Devletleri’nde işler. RevenueCat ile Avrupa Komisyonu’nun standart sözleşme maddelerini içeren bir veri işleme sözleşmesi bulunmaktadır. Ayrıntılar [[revenuecat:RevenueCat gizlilik politikasında]].",
         "**Saklama süresi:** satın alma geçmişi, satın almalarının kilidini açmak için gerektiği sürece saklanır. Ortak tanımlayıcı, uygulamayı silsen bile anahtar zincirinde kalır."

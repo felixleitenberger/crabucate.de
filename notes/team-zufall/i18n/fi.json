@@ -8,13 +8,15 @@
   "icon_alt": "Sovelluksen {n} kuvake",
   "hero_alt": "{n} livenä televisiossa: arvotut joukkueet, edessä iPhone",
   "tagline": "Reilut joukkueet. Sekunneissa.",
+  "intro": "{n} jakaa luokat, ryhmät ja joukkueet satunnaisiin tiimeihin iPhonessa ja iPadissa. Se on tehty opettajille, valmentajille, kurssien vetäjille ja kaikille, jotka jakavat ryhmiä usein. Lataus on ilmainen, Pro on vapaaehtoinen.",
+  "offer": "Ilmainen lataus, Pro vapaaehtoinen",
   "new_label": "UUTTA",
   "new_text": "Livenä isolla näytöllä",
   "badge_alt": "Lataa App Storesta",
   "meta": [
     "Ensimmäinen arvonta ilmainen",
     "Ei tiliä",
-    "Tiedot pysyvät laitteella"
+    "Ryhmät pysyvät laitteella"
   ],
   "shots": [
     "Reilut joukkueet. Sekunneissa.",
@@ -91,7 +93,7 @@
     ],
     [
       "Tallennetaanko tai lähetetäänkö tietojani?",
-      "Kaikki ryhmät ja nimet pysyvät vain laitteellasi. Mitään tietoja ei lähetetä palvelimelle."
+      "Ryhmät ja osallistujien nimet pysyvät laitteellasi, eikä niitä lähetetä minnekään. Sovellus on yhteydessä vain palveluntarjoaja RevenueCatiin: ostoja varten ja jotta nähdään, tuliko lataus Apple Ads ‑kampanjasta. Tietosuojakäytäntö kertoo tarkasti, mitä lähetetään."
     ],
     [
       "Voinko tuoda nimilistoja Excelistä?",
@@ -103,7 +105,7 @@
     ],
     [
       "Mitä {n} maksaa?",
-      "Lataus ja ensimmäinen arvonta ovat ilmaisia. Seuraaviin arvontoihin tarvitset Pro-tilauksen, kuukausittain tai vuosittain, jota voit ensin kokeilla ilmaiseksi. {n} toimii iPhonessa ja iPadissa, joissa on iOS 17 tai uudempi."
+      "Lataus ja ensimmäinen arvonta ovat ilmaisia, Pro on vapaaehtoinen. Seuraaviin arvontoihin tarvitset Pron; sovellus näyttää vaihtoehdot ja hinnat ennen ostoa. {n} toimii iPhonessa ja iPadissa, joissa on iOS 17 tai uudempi."
     ]
   ],
   "final_title": "Seuraava joukkuejakosi vie sekunnin.",

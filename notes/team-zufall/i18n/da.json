@@ -8,13 +8,15 @@
   "icon_alt": "Appikon for {n}",
   "hero_alt": "{n} live på et tv: udtrukne hold, med iPhone foran",
   "tagline": "Retfærdige hold. På sekunder.",
+  "intro": "{n} deler klasser, grupper og hold tilfældigt op i teams på iPhone og iPad, for lærere, trænere, kursusledere og alle, der jævnligt skal dele en gruppe. Gratis at downloade, Pro er valgfrit.",
+  "offer": "Gratis at downloade, Pro er valgfrit",
   "new_label": "NYT",
   "new_text": "Live på storskærmen",
   "badge_alt": "Hent i App Store",
   "meta": [
     "Første lodtrækning gratis",
     "Ingen konto",
-    "Data bliver på enheden"
+    "Grupper bliver på enheden"
   ],
   "shots": [
     "Retfærdige hold. På sekunder.",
@@ -91,7 +93,7 @@
     ],
     [
       "Bliver mine data gemt eller sendt videre?",
-      "Alle grupper og navne bliver kun på din enhed. Der sendes ingen data til nogen server."
+      "Grupper og deltagernavne bliver på din enhed og sendes aldrig videre. Appen kommunikerer kun med tjenesteudbyderen RevenueCat: ved køb og for at se, om en download kom fra en Apple Ads-kampagne. Privatlivspolitikken viser præcis, hvad der sendes."
     ],
     [
       "Kan jeg importere navnelister fra Excel?",
@@ -103,7 +105,7 @@
     ],
     [
       "Hvad koster {n}?",
-      "Download og første lodtrækning er gratis. Til flere lodtrækninger skal du bruge Pro-abonnementet, månedligt eller årligt, som du først kan prøve gratis. {n} kører på iPhone og iPad med iOS 17 eller nyere."
+      "Download og første lodtrækning er gratis, Pro er valgfrit. Til flere lodtrækninger skal du bruge Pro; appen viser dig de tilgængelige muligheder og priser, før du køber. {n} kører på iPhone og iPad med iOS 17 eller nyere."
     ]
   ],
   "final_title": "Din næste holdinddeling tager ét sekund.",

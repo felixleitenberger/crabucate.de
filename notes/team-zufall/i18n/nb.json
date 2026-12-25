@@ -8,13 +8,15 @@
   "icon_alt": "Appikon for {n}",
   "hero_alt": "{n} direkte på en TV: trukne lag, med iPhone foran",
   "tagline": "Rettferdige lag. På sekunder.",
+  "intro": "{n} deler klasser, grupper og lag tilfeldig inn i team på iPhone og iPad, for lærere, trenere, kursledere og alle som ofte deler en gruppe. Gratis å laste ned, Pro er valgfritt.",
+  "offer": "Gratis å laste ned, Pro er valgfritt",
   "new_label": "NYTT",
   "new_text": "Direkte på storskjermen",
   "badge_alt": "Last ned fra App Store",
   "meta": [
     "Første trekning gratis",
     "Ingen konto",
-    "Data blir på enheten"
+    "Gruppene blir på enheten"
   ],
   "shots": [
     "Rettferdige lag. På sekunder.",
@@ -91,7 +93,7 @@
     ],
     [
       "Blir dataene mine lagret eller sendt videre?",
-      "Alle grupper og navn blir bare på enheten din. Ingen data sendes til noen server."
+      "Grupper og deltakernavn blir på enheten din og sendes aldri videre. Appen kommuniserer bare med tjenesteleverandøren RevenueCat, ved kjøp og for å se om en nedlasting kom fra en Apple Ads-kampanje. Personvernerklæringen viser nøyaktig hva som sendes."
     ],
     [
       "Kan jeg importere navnelister fra Excel?",
@@ -103,7 +105,7 @@
     ],
     [
       "Hva koster {n}?",
-      "Nedlasting og første trekning er gratis. For flere trekninger trenger du Pro-abonnementet, månedlig eller årlig, som du kan prøve gratis først. {n} fungerer på iPhone og iPad med iOS 17 eller nyere."
+      "Nedlasting og første trekning er gratis, Pro er valgfritt. For flere trekninger trenger du Pro; appen viser deg tilgjengelige alternativer og priser før du kjøper. {n} fungerer på iPhone og iPad med iOS 17 eller nyere."
     ]
   ],
   "final_title": "Den neste laginndelingen din tar ett sekund.",

@@ -8,13 +8,15 @@
   "icon_alt": "{n} uygulama simgesi",
   "hero_alt": "{n} televizyonda canlı: kurayla belirlenen takımlar, önde iPhone",
   "tagline": "Adil takımlar. Saniyeler içinde.",
+  "intro": "{n}, sınıfları, grupları ve takımları iPhone ve iPad’de rastgele ekiplere ayırır. Öğretmenler, antrenörler, eğitmenler ve sık sık grup bölen herkes için. İndirmesi ücretsiz, Pro isteğe bağlı.",
+  "offer": "Ücretsiz indirme, Pro isteğe bağlı",
   "new_label": "YENİ",
   "new_text": "Büyük ekranda canlı",
   "badge_alt": "App Store’dan indirin",
   "meta": [
     "İlk kura ücretsiz",
     "Hesap gerekmez",
-    "Veriler cihazda kalır"
+    "Gruplar cihazda kalır"
   ],
   "shots": [
     "Adil takımlar. Saniyeler içinde.",
@@ -91,7 +93,7 @@
     ],
     [
       "Verilerim kaydediliyor ya da gönderiliyor mu?",
-      "Tüm gruplar ve isimler yalnızca cihazında kalır. Hiçbir veri bir sunucuya gönderilmez."
+      "Gruplar ve katılımcı adları cihazında kalır, hiçbir zaman aktarılmaz. Uygulama yalnızca hizmet sağlayıcı RevenueCat ile iletişim kurar: satın almalar için ve bir indirmenin Apple Ads kampanyasından gelip gelmediğini anlamak için. Neyin gönderildiğini gizlilik politikası ayrıntılı olarak açıklar."
     ],
     [
       "İsim listelerini Excel’den aktarabilir miyim?",
@@ -103,7 +105,7 @@
     ],
     [
       "{n} ne kadar?",
-      "İndirmek ve ilk kura ücretsizdir. Sonraki kuralar için aylık ya da yıllık Pro aboneliği gerekir; aboneliği önce ücretsiz deneyebilirsin. {n}, iOS 17 veya sonrası yüklü iPhone ve iPad’de çalışır."
+      "İndirmek ve ilk kura ücretsizdir, Pro isteğe bağlıdır. Sonraki kuralar için Pro gerekir; uygulama satın almadan önce mevcut seçenekleri ve fiyatları gösterir. {n}, iOS 17 veya sonrası yüklü iPhone ve iPad’de çalışır."
     ]
   ],
   "final_title": "Bir sonraki takım ayrımın bir saniye sürer.",

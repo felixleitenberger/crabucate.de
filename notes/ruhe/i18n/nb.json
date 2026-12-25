@@ -5,6 +5,8 @@
   "description": "Det vennlige støylyset for klasserommet: ro belønnes med flammer, bråk straffes aldri. Med tidtaker og projektorvisning for iPad og iPhone.",
   "icon_alt": "Ruhe-appikon",
   "tagline": "Det vennlige støylyset for klasserommet: stille arbeid gir flammer – bråk blir aldri straffet.",
+  "intro": "Ruhe viser klassen på iPad eller iPhone hvor høyt det er akkurat nå, og belønner rolige perioder med flammer. For lærere som vil ha et vennlig støylys og en tidtaker til undervisningen.",
+  "offer": "Tidtakeren alltid gratis, støylyset gratis i 3 skoletimer; deretter Ruhe Pro som abonnement eller engangskjøp",
   "badge_alt": "Last ned fra App Store",
   "meta": ["Ingen konto", "Ingenting tas opp"],
   "shots": [
@@ -35,7 +37,7 @@
     ["Lyset blir rødt for tidlig eller for sent.", "Trykk på glidebryter-symbolet i verktøylinjen og flytt grensene for gult og rødt – eller bruk «Still inn automatisk» mens klassen jobber som vanlig."],
     ["Hvordan viser jeg Ruhe på projektoren?", "Koble iPaden til projektoren med kabel eller AirPlay. Ruhe viser da automatisk støylyset i fullskjerm der, og kontrollene blir på iPaden."],
     ["Hvordan nullstiller jeg flammene?", "Trykk på flammetelleren øverst til venstre. Der kan du justere flammene eller sette alle til 0. Har Ruhe vært i bakgrunnen i mer enn 10 minutter, starter neste time uansett på 0."],
-    ["Blir noe tatt opp?", "Nei. Ruhe måler bare lydnivået – ingenting tas opp, lagres eller sendes. Detaljene står i [[privacy:personvernerklæringen]]."],
+    ["Blir noe tatt opp?", "Nei. Ruhe måler bare lydnivået; ingen lyd tas opp, lagres eller sendes. For kjøp og Apple Ads-attribusjon kommuniserer appen med RevenueCat. Detaljene står i [[privacy:personvernerklæringen]]."],
     ["Finner du ikke spørsmålet ditt?", "Skriv til {mail} – jeg svarer som regel innen en dag eller to."]
   ],
   "final_title": "Ro som kjennes godt.",
@@ -50,7 +52,7 @@
     "sections": [
       ["Oversikt", [
         "Ruhe bruker ingen sporing eller analyse og krever ingen konto. Bare ett sted forlater noe enheten din: en tjenesteleverandør (RevenueCat) kontrollerer kjøp og abonnementer og registrerer om appen ble lastet ned etter en annonse fra Apple Ads. Ingenting som identifiserer deg, overføres – ikke navn, ikke e-postadresse, ikke annonse-ID. Avsnittet «Kjøp og abonnementer» beskriver nøyaktig hva som kommer fram dit.",
-        "Det er ingen reklame, ingen sporing på tvers av andre selskapers apper og nettsteder og ingen videreformidling til datameglere."
+        "Det er ingen reklame fra tredjeparter, ingen sporing på tvers av andre selskapers apper og nettsteder og ingen videreformidling til datameglere."
       ]],
       ["Mikrofon", [
         "Ruhe bruker mikrofonen utelukkende til å finne det aktuelle lydnivået i rommet. Lydsignalet regnes kort om i minnet til én enkelt lydverdi og forkastes umiddelbart.",
@@ -68,7 +70,7 @@
           "**enhets- og systemopplysninger** som enhetstype, operativsystemversjon, appversjon, språk og tidssone",
           "**IP-adressen** for forespørselen, som RevenueCat bruker til å fastslå landet og hindre misbruk", "et **attribusjonstoken fra Apple** (AdServices); se «Apple Ads-attribusjon» nedenfor"
         ],
-        "**Ingen reklame, ingen sporing på tvers av andre selskapers apper.** RevenueCat mottar ingen annonse-ID (IDFA), og dataene gis ikke videre til annonsenettverk. Mikrofondata overføres aldri.", "**Felles crabucate-ID (siden Ruhe 1.4.3):** ved oppstart leser appen ID-en fra et delt område i iOS-nøkkelringen som bare crabucates apper har tilgang til, eller oppretter den der. Oppføringen er åpnet for synkronisering: hvis iCloud-nøkkelring er slått på, synkroniserer Apple den mellom enhetene dine med samme Apple-ID. Appen lagrer også der hvilke crabucate-apper som bruker ID-en. Appen logger på RevenueCat med denne ID-en; den tidligere anonyme ID-en knyttes til den, og kjøp beholdes. App-listen overføres som attributtet «crabucate_apps». Slik samler RevenueCat dataene fra alle crabucate-apper som bruker ID-en, og fra alle enhetene dine med samme nøkkelring, under én ID. Er nøkkelringen utilgjengelig, bruker appen som før sin egen anonyme ID.", "**Apple Ads-attribusjon:** appen gir RevenueCat et attribusjonstoken som iOS lager via Apples AdServices-grensesnitt. Med det spør RevenueCat Apple om appen ble lastet ned etter en annonse fra Apple Ads i App Store, og lagrer i så fall opplysninger som kampanje, annonsegruppe og søkeord sammen med ID-en. Tokenet inneholder ingen annonse-ID (IDFA).",
+        "**Ingen reklame fra tredjeparter, ingen sporing på tvers av andre selskapers apper.** RevenueCat mottar ingen annonse-ID (IDFA), og dataene gis ikke videre til annonsenettverk. Mikrofondata overføres aldri.", "**Felles crabucate-ID (siden Ruhe 1.4.3):** ved oppstart leser appen ID-en fra et delt område i iOS-nøkkelringen som bare crabucates apper har tilgang til, eller oppretter den der. Oppføringen er åpnet for synkronisering: hvis iCloud-nøkkelring er slått på, synkroniserer Apple den mellom enhetene dine med samme Apple-ID. Appen lagrer også der hvilke crabucate-apper som bruker ID-en. Appen logger på RevenueCat med denne ID-en; den tidligere anonyme ID-en knyttes til den, og kjøp beholdes. App-listen overføres som attributtet «crabucate_apps». Slik samler RevenueCat dataene fra alle crabucate-apper som bruker ID-en, og fra alle enhetene dine med samme nøkkelring, under én ID. Er nøkkelringen utilgjengelig, bruker appen som før sin egen anonyme ID.", "**Apple Ads-attribusjon:** appen gir RevenueCat et attribusjonstoken som iOS lager via Apples AdServices-grensesnitt. Med det spør RevenueCat Apple om appen ble lastet ned etter en annonse fra Apple Ads i App Store, og lagrer i så fall opplysninger som kampanje, annonsegruppe og søkeord sammen med ID-en. Tokenet inneholder ingen annonse-ID (IDFA).",
         "**Rettslig grunnlag** for kontrollen av kjøp er art. 6 nr. 1 bokstav b i GDPR: uten denne kontrollen kunne et kjøp ikke leveres og et abonnement ikke låses opp.",
         "**Overføring til USA:** RevenueCat behandler opplysningene i USA. Det er inngått en databehandleravtale med RevenueCat som omfatter EU-kommisjonens standard personvernbestemmelser. Mer står i [[revenuecat:RevenueCats personvernerklæring]].",
         "**Lagringstid:** kjøpshistorikken lagres så lenge den trengs for å låse opp kjøpene dine. Den felles ID-en blir værende i nøkkelringen selv om du sletter appen."

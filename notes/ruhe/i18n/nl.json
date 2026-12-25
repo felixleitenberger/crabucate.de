@@ -5,6 +5,8 @@
   "description": "Het vriendelijke geluidsstoplicht voor de klas: stilte wordt beloond met vlammen, lawaai wordt nooit bestraft. Met timer en beamerweergave voor iPad en iPhone.",
   "icon_alt": "App-icoon van Ruhe",
   "tagline": "Het vriendelijke geluidsstoplicht voor de klas: stil werken levert vlammen op – lawaai wordt nooit bestraft.",
+  "intro": "Ruhe laat de klas op iPad of iPhone zien hoe luid het nu is en beloont rustige momenten met vlammen. Voor leraren die een vriendelijk geluidsstoplicht en een timer voor hun lessen willen.",
+  "offer": "Timer altijd gratis, geluidsstoplicht 3 lessen gratis; daarna Ruhe Pro als abonnement of eenmalige aankoop",
   "badge_alt": "Download in de App Store",
   "meta": ["Geen account", "Er wordt niets opgenomen"],
   "shots": [
@@ -35,7 +37,7 @@
     ["Het licht springt te snel of te laat op rood.", "Tik in de balk op het schuifregelaar-symbool en verschuif de drempels voor geel en rood – of gebruik ‘Automatisch instellen’ terwijl de klas normaal werkt."],
     ["Hoe laat ik Ruhe op de beamer zien?", "Verbind de iPad via een kabel of AirPlay met de beamer. Ruhe toont daar automatisch het geluidsstoplicht op volledig scherm; de bediening blijft op de iPad."],
     ["Hoe zet ik de vlammen terug op nul?", "Tik linksboven op de vlammenteller. Daar kun je vlammen corrigeren of alles op 0 zetten. Was Ruhe langer dan 10 minuten op de achtergrond, dan begint de volgende les sowieso bij 0."],
-    ["Wordt er iets opgenomen?", "Nee. Ruhe meet alleen het geluidsniveau – er wordt niets opgenomen, opgeslagen of verstuurd. Details staan in de [[privacy:privacyverklaring]]."],
+    ["Wordt er iets opgenomen?", "Nee. Ruhe meet alleen het geluidsniveau; er wordt geen geluid opgenomen, opgeslagen of verstuurd. Voor aankopen en Apple Ads-attributie communiceert de app met RevenueCat. Details staan in de [[privacy:privacyverklaring]]."],
     ["Staat je vraag er niet bij?", "Mail naar {mail} – ik antwoord meestal binnen een of twee dagen."]
   ],
   "final_title": "Rust die goed voelt.",
@@ -50,7 +52,7 @@
     "sections": [
       ["Overzicht", [
         "Ruhe gebruikt geen tracking of analysediensten en heeft geen account nodig. Maar op één plek verlaat iets je apparaat: een dienstverlener (RevenueCat) controleert aankopen en abonnementen en legt vast of de app is gedownload na een advertentie van Apple Ads. Er wordt niets doorgegeven dat jou identificeert: geen naam, geen e-mailadres, geen advertentie-ID. Het onderdeel ‘Aankopen en abonnementen’ beschrijft precies wat daar aankomt.",
-        "Er is geen reclame, geen tracking via apps en websites van andere bedrijven en geen doorgifte aan datahandelaren."
+        "Er is geen reclame van derden, geen tracking via apps en websites van andere bedrijven en geen doorgifte aan datahandelaren."
       ]],
       ["Microfoon", [
         "Ruhe gebruikt de microfoon uitsluitend om het huidige geluidsniveau in de ruimte te bepalen. Het audiosignaal wordt kort in het werkgeheugen omgerekend naar één geluidswaarde en direct weggegooid.",
@@ -68,7 +70,7 @@
           "**apparaat- en systeemgegevens** zoals apparaattype, versie van het besturingssysteem, appversie, taal en tijdzone",
           "het **IP-adres** van het verzoek, dat RevenueCat gebruikt om het land te bepalen en misbruik te voorkomen", "een **attributietoken van Apple** (AdServices); zie ‘Apple Ads-attributie’ hieronder"
         ],
-        "**Geen reclame, geen tracking via apps van andere bedrijven.** RevenueCat ontvangt geen advertentie-ID (IDFA) en de gegevens gaan niet naar advertentienetwerken. Microfoongegevens worden nooit verzonden.", "**Gemeenschappelijke crabucate-ID (sinds Ruhe 1.4.3):** bij het starten leest de app de ID uit een gedeeld deel van de iOS-sleutelhanger waar alleen apps van crabucate bij kunnen, of maakt hem daar aan. Het item is vrijgegeven voor synchronisatie: als de iCloud-sleutelhanger aanstaat, synchroniseert Apple het tussen je apparaten met dezelfde Apple ID. Daarnaast bewaart de app daar welke crabucate-apps de ID gebruiken. Met deze ID meldt de app zich aan bij RevenueCat; de eerdere anonieme ID wordt eraan gekoppeld en aankopen blijven behouden. De lijst met apps wordt verzonden als attribuut ‘crabucate_apps’. Zo brengt RevenueCat de gegevens van alle crabucate-apps die deze ID gebruiken, en van al je apparaten met dezelfde sleutelhanger, onder één ID samen. Is de sleutelhanger niet beschikbaar, dan gebruikt de app zoals voorheen een eigen anonieme ID.", "**Apple Ads-attributie:** de app geeft RevenueCat een attributietoken dat iOS aanmaakt via de AdServices-interface van Apple. Daarmee vraagt RevenueCat bij Apple na of de app is gedownload na een advertentie van Apple Ads in de App Store, en slaat in dat geval gegevens zoals campagne, advertentiegroep en zoekwoord bij de ID op. Het token bevat geen advertentie-ID (IDFA).",
+        "**Geen reclame van derden, geen tracking via apps van andere bedrijven.** RevenueCat ontvangt geen advertentie-ID (IDFA) en de gegevens gaan niet naar advertentienetwerken. Microfoongegevens worden nooit verzonden.", "**Gemeenschappelijke crabucate-ID (sinds Ruhe 1.4.3):** bij het starten leest de app de ID uit een gedeeld deel van de iOS-sleutelhanger waar alleen apps van crabucate bij kunnen, of maakt hem daar aan. Het item is vrijgegeven voor synchronisatie: als de iCloud-sleutelhanger aanstaat, synchroniseert Apple het tussen je apparaten met dezelfde Apple ID. Daarnaast bewaart de app daar welke crabucate-apps de ID gebruiken. Met deze ID meldt de app zich aan bij RevenueCat; de eerdere anonieme ID wordt eraan gekoppeld en aankopen blijven behouden. De lijst met apps wordt verzonden als attribuut ‘crabucate_apps’. Zo brengt RevenueCat de gegevens van alle crabucate-apps die deze ID gebruiken, en van al je apparaten met dezelfde sleutelhanger, onder één ID samen. Is de sleutelhanger niet beschikbaar, dan gebruikt de app zoals voorheen een eigen anonieme ID.", "**Apple Ads-attributie:** de app geeft RevenueCat een attributietoken dat iOS aanmaakt via de AdServices-interface van Apple. Daarmee vraagt RevenueCat bij Apple na of de app is gedownload na een advertentie van Apple Ads in de App Store, en slaat in dat geval gegevens zoals campagne, advertentiegroep en zoekwoord bij de ID op. Het token bevat geen advertentie-ID (IDFA).",
         "**Rechtsgrond** voor het controleren van aankopen is art. 6, lid 1, onder b AVG: zonder deze controle kan een aankoop niet worden geleverd en een abonnement niet worden ontgrendeld.",
         "**Doorgifte naar de VS:** RevenueCat verwerkt de gegevens in de Verenigde Staten. Met RevenueCat is een verwerkersovereenkomst gesloten die de standaardcontractbepalingen van de Europese Commissie omvat. Meer staat in de [[revenuecat:privacyverklaring van RevenueCat]].",
         "**Bewaartermijn:** de aankoopgeschiedenis blijft bewaard zolang die nodig is om je aankopen te ontgrendelen. De gemeenschappelijke ID blijft in de sleutelhanger staan, ook als je de app verwijdert."

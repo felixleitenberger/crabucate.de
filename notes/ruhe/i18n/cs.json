@@ -5,6 +5,8 @@
   "description": "Přátelský hlukový semafor do třídy: ticho se odměňuje plameny, hluk se nikdy netrestá. S časovačem a zobrazením na projektoru pro iPad a iPhone.",
   "icon_alt": "Ikona aplikace Ruhe",
   "tagline": "Přátelský hlukový semafor do třídy: tichá práce přináší plameny – hluk se nikdy netrestá.",
+  "intro": "Ruhe ukazuje třídě na iPadu nebo iPhonu, jak je právě hlučno, a odměňuje klidné chvíle plameny. Pro učitele, kteří chtějí vlídný hlukový semafor a časovač do hodin.",
+  "offer": "Časovač vždy zdarma, hlukový semafor zdarma na 3 vyučovací hodiny; potom Ruhe Pro jako předplatné nebo jednorázový nákup",
   "badge_alt": "Stáhnout v App Storu",
   "meta": ["Bez účtu", "Nic se nenahrává"],
   "shots": [
@@ -35,7 +37,7 @@
     ["Semafor přeskočí na červenou příliš brzy nebo příliš pozdě.", "Klepněte v liště na ikonu posuvníků a posuňte prahy pro žlutou a červenou – nebo použijte „Nastavit automaticky“, zatímco třída normálně pracuje."],
     ["Jak zobrazím Ruhe na projektoru?", "Připojte iPad k projektoru kabelem nebo přes AirPlay. Ruhe tam automaticky zobrazí semafor přes celou obrazovku a ovládání zůstane na iPadu."],
     ["Jak vynuluji plameny?", "Klepněte na počítadlo plamenů vlevo nahoře. Tam můžete plameny opravit nebo všechny nastavit na 0. Pokud byl Ruhe déle než 10 minut na pozadí, další hodina začíná stejně od 0."],
-    ["Nahrává se něco?", "Ne. Ruhe měří jen hlasitost – nic se nenahrává, neukládá ani neodesílá. Podrobnosti najdete v [[privacy:zásadách ochrany osobních údajů]]."],
+    ["Nahrává se něco?", "Ne. Ruhe měří jen hlasitost, zvuk se nenahrává, neukládá ani neodesílá. Kvůli nákupům a přiřazení kampaní Apple Ads komunikuje aplikace se službou RevenueCat. Podrobnosti najdete v [[privacy:zásadách ochrany osobních údajů]]."],
     ["Vaše otázka tu není?", "Napište na {mail} – obvykle odpovídám do jednoho až dvou dnů."]
   ],
   "final_title": "Ticho, které dělá dobře.",
@@ -50,7 +52,7 @@
     "sections": [
       ["Přehled", [
         "Ruhe nepoužívá sledování ani analytické nástroje a nevyžaduje účet. Jen na jednom místě něco opouští vaše zařízení: poskytovatel služeb (RevenueCat) ověřuje nákupy a předplatná a zaznamenává, zda byla aplikace stažena po reklamě Apple Ads. Nepřenáší se nic, co by vás identifikovalo – žádné jméno, žádná e-mailová adresa, žádný reklamní identifikátor. Oddíl „Nákupy a předplatná“ přesně popisuje, co tam přichází.",
-        "Žádná reklama, žádné sledování napříč aplikacemi a weby jiných firem a žádné předávání obchodníkům s daty."
+        "Žádná reklama třetích stran, žádné sledování napříč aplikacemi a weby jiných firem a žádné předávání obchodníkům s daty."
       ]],
       ["Mikrofon", [
         "Ruhe používá mikrofon výhradně k určení aktuální hlasitosti v místnosti. Zvukový signál se v paměti krátce převede na jedinou hodnotu hlasitosti a okamžitě se zahodí.",
@@ -68,7 +70,7 @@
           "**údaje o zařízení a systému**, jako je model zařízení, verze operačního systému, verze aplikace, jazyk a časové pásmo",
           "**IP adresa** požadavku, kterou RevenueCat používá k určení země a k prevenci zneužití", "**atribuční token od Applu** (AdServices); viz „Atribuce Apple Ads“ níže"
         ],
-        "**Žádná reklama, žádné sledování napříč aplikacemi jiných firem.** RevenueCat nedostává žádný reklamní identifikátor (IDFA) a data se nepředávají reklamním sítím. Data z mikrofonu se nikdy nepřenášejí.", "**Společný identifikátor crabucate (od Ruhe 1.4.3):** při spuštění aplikace načte identifikátor ze sdílené oblasti klíčenky iOS, ke které mají přístup jen aplikace crabucate, nebo ho tam vytvoří. Položka je povolena k synchronizaci: je-li zapnutá klíčenka na iCloudu, Apple ji synchronizuje mezi vašimi zařízeními se stejným Apple ID. Aplikace tam také ukládá, které aplikace crabucate identifikátor používají. S tímto identifikátorem se aplikace přihlásí k RevenueCat; dosavadní anonymní identifikátor se s ním propojí a nákupy zůstanou zachovány. Seznam aplikací se přenáší jako atribut „crabucate_apps“. RevenueCat tak pod jedním identifikátorem slučuje data všech aplikací crabucate, které ho používají, a všech vašich zařízení se stejnou klíčenkou. Není-li klíčenka dostupná, aplikace stejně jako dosud používá vlastní anonymní identifikátor.", "**Atribuce Apple Ads:** aplikace předá RevenueCat atribuční token, který iOS vytvoří přes rozhraní AdServices od Applu. RevenueCat se pomocí něj zeptá Applu, zda byla aplikace stažena po reklamě Apple Ads v App Storu, a pokud ano, uloží k identifikátoru údaje jako kampaň, reklamní skupinu a klíčové slovo. Token neobsahuje žádný reklamní identifikátor (IDFA).",
+        "**Žádná reklama třetích stran, žádné sledování napříč aplikacemi jiných firem.** RevenueCat nedostává žádný reklamní identifikátor (IDFA) a data se nepředávají reklamním sítím. Data z mikrofonu se nikdy nepřenášejí.", "**Společný identifikátor crabucate (od Ruhe 1.4.3):** při spuštění aplikace načte identifikátor ze sdílené oblasti klíčenky iOS, ke které mají přístup jen aplikace crabucate, nebo ho tam vytvoří. Položka je povolena k synchronizaci: je-li zapnutá klíčenka na iCloudu, Apple ji synchronizuje mezi vašimi zařízeními se stejným Apple ID. Aplikace tam také ukládá, které aplikace crabucate identifikátor používají. S tímto identifikátorem se aplikace přihlásí k RevenueCat; dosavadní anonymní identifikátor se s ním propojí a nákupy zůstanou zachovány. Seznam aplikací se přenáší jako atribut „crabucate_apps“. RevenueCat tak pod jedním identifikátorem slučuje data všech aplikací crabucate, které ho používají, a všech vašich zařízení se stejnou klíčenkou. Není-li klíčenka dostupná, aplikace stejně jako dosud používá vlastní anonymní identifikátor.", "**Atribuce Apple Ads:** aplikace předá RevenueCat atribuční token, který iOS vytvoří přes rozhraní AdServices od Applu. RevenueCat se pomocí něj zeptá Applu, zda byla aplikace stažena po reklamě Apple Ads v App Storu, a pokud ano, uloží k identifikátoru údaje jako kampaň, reklamní skupinu a klíčové slovo. Token neobsahuje žádný reklamní identifikátor (IDFA).",
         "**Právním základem** ověřování nákupů je čl. 6 odst. 1 písm. b GDPR: bez tohoto ověření by nešlo nákup doručit ani předplatné odemknout.",
         "**Předání do USA:** RevenueCat zpracovává údaje ve Spojených státech. S RevenueCat je uzavřena smlouva o zpracování osobních údajů, která zahrnuje standardní smluvní doložky Evropské komise. Více najdete v [[revenuecat:zásadách ochrany osobních údajů RevenueCat]].",
         "**Doba uložení:** historie nákupů zůstává uložena, dokud je potřeba k odemknutí vašich nákupů. Společný identifikátor zůstane v klíčence, i když aplikaci smažete."

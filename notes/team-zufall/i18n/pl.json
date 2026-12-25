@@ -8,13 +8,15 @@
   "icon_alt": "Ikona aplikacji {n}",
   "hero_alt": "{n} na żywo na telewizorze: wylosowane zespoły, z przodu iPhone",
   "tagline": "Sprawiedliwe zespoły. W sekundę.",
+  "intro": "{n} dzieli klasy, grupy i drużyny na losowe zespoły na iPhonie i iPadzie. Dla nauczycieli, trenerów, prowadzących warsztaty i wszystkich, którzy często dzielą grupy. Pobranie jest bezpłatne, Pro jest opcjonalne.",
+  "offer": "Bezpłatne pobranie, Pro opcjonalne",
   "new_label": "NOWOŚĆ",
   "new_text": "Na żywo na dużym ekranie",
   "badge_alt": "Pobierz z App Store",
   "meta": [
     "Pierwsze losowanie za darmo",
     "Bez konta",
-    "Dane zostają na urządzeniu"
+    "Grupy zostają na urządzeniu"
   ],
   "shots": [
     "Sprawiedliwe zespoły. W sekundę.",
@@ -91,7 +93,7 @@
     ],
     [
       "Czy moje dane są zapisywane lub przesyłane?",
-      "Wszystkie grupy i imiona zostają wyłącznie na Twoim urządzeniu. Żadne dane nie trafiają na serwer."
+      "Grupy i imiona uczestników zostają na Twoim urządzeniu i nigdy nie są przesyłane. Aplikacja łączy się tylko z usługodawcą RevenueCat, przy zakupach i aby sprawdzić, czy pobranie pochodzi z kampanii Apple Ads. Polityka prywatności dokładnie opisuje, co jest przesyłane."
     ],
     [
       "Czy mogę zaimportować listy imion z Excela?",
@@ -103,7 +105,7 @@
     ],
     [
       "Ile kosztuje {n}?",
-      "Pobranie i pierwsze losowanie są bezpłatne. Do kolejnych losowań potrzebna jest subskrypcja Pro, miesięczna lub roczna, którą możesz najpierw wypróbować za darmo. {n} działa na iPhonie i iPadzie z iOS 17 lub nowszym."
+      "Pobranie i pierwsze losowanie są bezpłatne, Pro jest opcjonalne. Do kolejnych losowań potrzebne jest Pro; przed zakupem aplikacja pokazuje dostępne opcje i ceny. {n} działa na iPhonie i iPadzie z iOS 17 lub nowszym."
     ]
   ],
   "final_title": "Następny podział na zespoły zajmie sekundę.",

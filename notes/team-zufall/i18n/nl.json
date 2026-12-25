@@ -8,13 +8,15 @@
   "icon_alt": "Appicoon van {n}",
   "hero_alt": "{n} live op een tv: gelote teams, met de iPhone ervoor",
   "tagline": "Eerlijke teams. In seconden.",
+  "intro": "{n} verdeelt klassen, groepen en clubs willekeurig in teams op iPhone en iPad, voor leraren, trainers, cursusleiders en iedereen die regelmatig een groep verdeelt. Gratis te downloaden, Pro is optioneel.",
+  "offer": "Gratis te downloaden, Pro optioneel",
   "new_label": "NIEUW",
   "new_text": "Live op het grote scherm",
   "badge_alt": "Download in de App Store",
   "meta": [
     "Eerste loting gratis",
     "Geen account",
-    "Gegevens blijven op het apparaat"
+    "Groepen blijven op het apparaat"
   ],
   "shots": [
     "Eerlijke teams. In seconden.",
@@ -91,7 +93,7 @@
     ],
     [
       "Worden mijn gegevens opgeslagen of verstuurd?",
-      "Alle groepen en namen blijven alleen op je apparaat. Er gaan geen gegevens naar een server."
+      "Groepen en namen van deelnemers blijven op je apparaat en worden nooit verstuurd. De app communiceert alleen met dienstverlener RevenueCat, voor aankopen en om te zien of een download uit een Apple Ads-campagne kwam. In het privacybeleid staat precies wat er wordt verstuurd."
     ],
     [
       "Kan ik namenlijsten uit Excel importeren?",
@@ -103,7 +105,7 @@
     ],
     [
       "Wat kost {n}?",
-      "Downloaden en de eerste loting zijn gratis. Voor volgende lotingen heb je het Pro-abonnement nodig, per maand of per jaar, dat je eerst gratis kunt uitproberen. {n} werkt op iPhone en iPad vanaf iOS 17."
+      "Downloaden en de eerste loting zijn gratis, Pro is optioneel. Voor volgende lotingen heb je Pro nodig; de app toont je vóór de aankoop welke opties en prijzen er zijn. {n} werkt op iPhone en iPad vanaf iOS 17."
     ]
   ],
   "final_title": "Je volgende teamindeling duurt één seconde.",

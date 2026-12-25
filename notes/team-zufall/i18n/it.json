@@ -8,13 +8,15 @@
   "icon_alt": "Icona dell’app {n}",
   "hero_alt": "{n} in diretta su un televisore: squadre sorteggiate, davanti l’iPhone",
   "tagline": "Squadre giuste. In un attimo.",
+  "intro": "{n} divide classi, gruppi e squadre in team casuali su iPhone e iPad, per insegnanti, allenatori, formatori e chiunque debba dividere spesso un gruppo. Download gratuito, Pro facoltativo.",
+  "offer": "Download gratuito, Pro facoltativo",
   "new_label": "NOVITÀ",
   "new_text": "Dal vivo sul grande schermo",
   "badge_alt": "Scarica su App Store",
   "meta": [
     "Primo sorteggio gratis",
     "Nessun account",
-    "I dati restano sul dispositivo"
+    "I gruppi restano sul dispositivo"
   ],
   "shots": [
     "Squadre giuste. In un attimo.",
@@ -91,7 +93,7 @@
     ],
     [
       "I miei dati vengono salvati o trasmessi?",
-      "Tutti i gruppi e i nomi restano solo sul tuo dispositivo. Nessun dato viene inviato a un server."
+      "I gruppi e i nomi dei partecipanti restano sul tuo dispositivo e non vengono mai trasmessi. L’app comunica solo con il fornitore di servizi RevenueCat, per gli acquisti e per capire se un download proviene da una campagna Apple Ads. L’informativa sulla privacy elenca esattamente cosa viene inviato."
     ],
     [
       "Posso importare elenchi di nomi da Excel?",
@@ -103,7 +105,7 @@
     ],
     [
       "Quanto costa {n}?",
-      "Il download e il primo sorteggio sono gratuiti. Per i sorteggi successivi serve l’abbonamento Pro, mensile o annuale, che puoi provare prima gratuitamente. {n} funziona su iPhone e iPad con iOS 17 o successivo."
+      "Il download e il primo sorteggio sono gratuiti, Pro è facoltativo. Per i sorteggi successivi serve Pro; l’app ti mostra le opzioni e i prezzi disponibili prima dell’acquisto. {n} funziona su iPhone e iPad con iOS 17 o successivo."
     ]
   ],
   "final_title": "La prossima divisione in squadre dura un secondo.",

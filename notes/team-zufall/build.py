@@ -197,8 +197,12 @@ def render(d: dict, code: str, hl: str, lang_name: str) -> str:
     org = {"@type": "Organization", "name": "crabucate", "url": SITE}
     extra = (
         ld({"@context": "https://schema.org", "@type": "MobileApplication", "name": name,
-            "operatingSystem": "iOS", "applicationCategory": "EducationApplication",
-            "description": d["description"], "inLanguage": hl, "url": APPSTORE, "author": org})
+            "operatingSystem": "iOS 17, iPadOS 17", "applicationCategory": "EducationApplication",
+            "description": d["description"], "inLanguage": hl,
+            "image": f"{SITE}/images/team-zufall/icons/light/icon.png",
+            "url": url(code), "installUrl": APPSTORE,
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": d["offer"]},
+            "author": org})
         + ld({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}}
             for q, ans in d["faq"]]})
@@ -251,6 +255,7 @@ def render(d: dict, code: str, hl: str, lang_name: str) -> str:
         <p class="stage-new"><b>{e(d["new_label"])}</b>{e(d["new_text"])}</p>
         <h1>{e(name)}</h1>
         <p class="tagline">{e(d["tagline"])}</p>
+        <p class="lead">{e(d["intro"])}</p>
         <div class="stage-cta">
           {badge}
           <ul class="hero-meta">{meta}

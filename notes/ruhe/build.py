@@ -149,6 +149,13 @@ def inline(text: str, links: dict = LINKS) -> str:
     return text.replace("{mail}", '<a href="mailto:info@crabucate.de">info@crabucate.de</a>')
 
 
+def plain(text: str) -> str:
+    """Dieselbe Auszeichnung wie inline(), aber als reiner Text für JSON-LD."""
+    text = re.sub(r"\*\*(.+?)\*\*", r"\1", text)
+    text = re.sub(r"\[\[(\w+):(.+?)\]\]", r"\2", text)
+    return text.replace("{mail}", "info@crabucate.de")
+
+
 # ──────────────────────────────────────────────────── aus der Vorlage lesen ──
 
 def style_of(path: pathlib.Path) -> str:
@@ -277,8 +284,21 @@ def render_index(d: dict, code: str, hl: str, name: str) -> str:
     badge = f"""<a class="app-store-badge" href="{APPSTORE}" target="_blank" rel="noopener">
             <img src="{up}images/Download_on_the_App_Store_Badge_US_RGB_blk_092917.svg" alt="{a(d["badge_alt"])}" />
           </a>"""
+    org = {"@type": "Organization", "name": "crabucate", "url": SITE}
+    extra = (
+        ld({"@context": "https://schema.org", "@type": "MobileApplication", "name": "Ruhe",
+            "operatingSystem": "iOS 17, iPadOS 17", "applicationCategory": "EducationApplication",
+            "description": d["description"], "inLanguage": hl,
+            "image": f"{SITE}/images/ruhe/icons/light/icon.png",
+            "url": url(code, ""), "installUrl": APPSTORE,
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": d["offer"]},
+            "author": org})
+        + ld({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plain(ans)}}
+            for q, ans in d["faq"]]})
+    )
     return (
-        head(hl, d["title"], d["description"], code, "", up, INDEX_CSS, app_css=True)
+        head(hl, d["title"], d["description"], code, "", up, INDEX_CSS, extra, app_css=True)
         + nav(d, code, name, "", up, up, "nav-link", d["all_apps"])
         + f"""
   <main>
@@ -289,6 +309,7 @@ def render_index(d: dict, code: str, hl: str, name: str) -> str:
         {icon}
         <h1>Ruhe</h1>
         <p class="tagline">{e(d["tagline"])}</p>
+        <p class="lead">{e(d["intro"])}</p>
         <div class="stage-cta">
           {badge}
           <ul class="hero-meta">{meta}

@@ -104,7 +104,7 @@
 
     <h2>概述</h2>
     <p>Ruhe 不使用跟踪或分析工具，也无需账户。只有一处会有数据离开你的设备：服务商（RevenueCat）核验购买和订阅，并记录 App 是否是在看到 Apple Ads 广告后下载的。不会传输任何能识别你身份的信息——没有姓名、没有电子邮件地址、没有广告标识符。“购买与订阅”一节详细说明了那里会收到什么。</p>
-    <p>没有广告，不在其他公司的 App 和网站之间跟踪，也不向数据经纪商提供数据。</p>
+    <p>没有第三方广告，不在其他公司的 App 和网站之间跟踪，也不向数据经纪商提供数据。</p>
     <h2>麦克风</h2>
     <p>Ruhe 使用麦克风仅为了测定房间当前的音量。音频信号在内存中被短暂换算成一个音量值，随即丢弃。</p>
     <p>不会录音，不会分析对话，也不会保存或传输任何音频数据。你可以随时在“设置”→“隐私与安全性”→“麦克风”中撤销麦克风权限。</p>
@@ -114,7 +114,7 @@
     <p>付款完全通过 Apple 和 App Store 进行；crabucate 无法访问你的付款信息。为了让 App 知道购买是否有效、订阅是否仍在进行，我们使用 <strong>RevenueCat</strong> 服务（RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA）。它向 Apple 核验收据，并告诉 App“Ruhe Pro”是否已解锁。</p>
     <p>处理的信息包括：</p>
     <ul><li>一个<strong>crabucate 通用标识符</strong>（一串随机字符），不与你的姓名、电子邮件地址或广告标识符关联；详见下文“crabucate 通用标识符”</li><li>使用该标识符的<strong>crabucate App 列表</strong>（属性“crabucate_apps”，例如“platzwahl,ruhe”）</li><li><strong>Apple 收据</strong>，包含产品、购买时间、交易标识符、商店所在国家/地区和订阅状态</li><li><strong>设备和系统信息</strong>，如设备型号、操作系统版本、App 版本、语言和时区</li><li>请求的 <strong>IP 地址</strong>，RevenueCat 用它判断国家/地区并防止滥用</li><li>来自 Apple 的<strong>归因令牌</strong>（AdServices）；详见下文“Apple Ads 归因”</li></ul>
-    <p><strong>没有广告，不在其他公司的 App 之间跟踪。</strong> RevenueCat 不会收到广告标识符（IDFA），数据也不会转交给广告网络。麦克风数据绝不会被传输。</p>
+    <p><strong>没有第三方广告，不在其他公司的 App 之间跟踪。</strong> RevenueCat 不会收到广告标识符（IDFA），数据也不会转交给广告网络。麦克风数据绝不会被传输。</p>
     <p><strong>crabucate 通用标识符（自 Ruhe 1.4.3 起）：</strong> App 启动时会从 iOS 钥匙串中一个只有 crabucate 的 App 才能访问的共享区域读取该标识符，若不存在则在那里创建。该条目允许同步：如果开启了 iCloud 钥匙串，Apple 会在你使用同一 Apple 账户的设备之间同步它。App 还会在那里记录哪些 crabucate App 使用该标识符。App 用这个标识符登录 RevenueCat；之前的匿名标识符会与之关联，购买记录得以保留。App 列表以属性“crabucate_apps”的形式传输。这样，RevenueCat 会把所有使用该标识符的 crabucate App，以及你所有共享同一钥匙串的设备的数据，归到同一个标识符之下。如果无法访问钥匙串，App 会像以前一样使用自己的匿名标识符。</p>
     <p><strong>Apple Ads 归因：</strong> App 会把 iOS 通过 Apple 的 AdServices 接口生成的归因令牌交给 RevenueCat。RevenueCat 用它向 Apple 查询 App 是否是在 App Store 中看到 Apple Ads 广告后下载的，如果是，则将广告系列、广告组和关键词等信息与标识符一起保存。该令牌不含广告标识符（IDFA）。</p>
     <p>核验购买的<strong>法律依据</strong>是 GDPR 第 6 条第 1 款 (b) 项：没有这项核验，就无法交付购买内容，也无法解锁订阅。</p>

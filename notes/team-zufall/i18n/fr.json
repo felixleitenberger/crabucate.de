@@ -8,13 +8,15 @@
   "icon_alt": "Icône de l’app {n}",
   "hero_alt": "{n} en direct sur un téléviseur : équipes tirées au sort, l’iPhone devant",
   "tagline": "Des équipes justes. En un instant.",
+  "intro": "{n} répartit classes, groupes et clubs en équipes au hasard sur iPhone et iPad, pour les enseignants, entraîneurs, animateurs d’ateliers et tous ceux qui forment régulièrement des groupes. Téléchargement gratuit, Pro facultatif.",
+  "offer": "Téléchargement gratuit, Pro facultatif",
   "new_label": "NOUVEAU",
   "new_text": "En direct sur grand écran",
   "badge_alt": "Télécharger dans l’App Store",
   "meta": [
     "Premier tirage gratuit",
     "Sans compte",
-    "Les données restent sur l’appareil"
+    "Les groupes restent sur l’appareil"
   ],
   "shots": [
     "Des équipes justes. En un instant.",
@@ -91,7 +93,7 @@
     ],
     [
       "Mes données sont-elles enregistrées ou transmises ?",
-      "Tous les groupes et tous les noms restent uniquement sur votre appareil. Aucune donnée n’est envoyée à un serveur."
+      "Les groupes et les noms des participants restent sur votre appareil et ne sont jamais transmis. L’app communique uniquement avec le prestataire RevenueCat, pour les achats et pour savoir si un téléchargement provient d’une campagne Apple Ads. La politique de confidentialité indique précisément ce qui est envoyé."
     ],
     [
       "Puis-je importer des listes de noms depuis Excel ?",
@@ -103,7 +105,7 @@
     ],
     [
       "Combien coûte {n} ?",
-      "Le téléchargement et le premier tirage sont gratuits. Pour les tirages suivants, il faut l’abonnement Pro, mensuel ou annuel, que vous pouvez d’abord essayer gratuitement. {n} fonctionne sur iPhone et iPad à partir d’iOS 17."
+      "Le téléchargement et le premier tirage sont gratuits, Pro est facultatif. Pour les tirages suivants, il faut Pro ; l’app vous montre les options et les prix disponibles avant l’achat. {n} fonctionne sur iPhone et iPad à partir d’iOS 17."
     ]
   ],
   "final_title": "Votre prochaine répartition en équipes prend une seconde.",

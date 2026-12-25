@@ -1,17 +1,17 @@
 # crabucate
 
-> crabucate is a small independent developer in Germany (Felix Leitenberger, Furth) making iPhone and iPad apps, mostly for teachers. The apps need no account and contain no advertising. Pages are available in German and English; some apps have further languages.
+> crabucate is a small independent developer in Germany (Felix Leitenberger, Furth) making iPhone and iPad apps, mostly for teachers. The apps need no account and contain no third-party advertising; some show short notes about other crabucate apps. Pages are available in German and English; some apps have further languages.
 
 Contact: info@crabucate.de. Legal notice: https://crabucate.de/en/impressum.html. Website privacy policy: https://crabucate.de/en/datenschutz.html
 
 ## Apps
 
 - [Team Zufall / Team Draw](https://crabucate.de/en/team-zufall.html): Splits classes, groups and squads into random teams on iPhone and iPad, with Excel/CSV import, PDF export and a projector view; free to download, Pro optional. German page: https://crabucate.de/team-zufall.html
-- [Platzwahl](https://crabucate.de/en/platzwahl.html): Seating chart app for teachers on iPhone and iPad that seats a class automatically according to rules per student, lists every conflict and exports the chart as a PDF; free to download, Platzwahl Pro optional. German page: https://crabucate.de/platzwahl.html
+- [Platzwahl](https://crabucate.de/en/platzwahl.html): Seating chart app for teachers on iPhone, iPad and Mac that seats a class automatically according to rules per student, lists every conflict and exports the chart as a PDF; free to download, Platzwahl Pro optional. German page: https://crabucate.de/platzwahl.html
 - [Ruhe](https://crabucate.de/en/ruhe.html): Classroom noise light and timer for iPad and iPhone that shows how loud the class is and rewards quiet stretches with flames, without recording anything; the timer is always free, the noise light is free for 3 lessons, then Ruhe Pro. German page: https://crabucate.de/ruhe.html
-- [Abfrage](https://crabucate.de/abfrage.html): German-language app for teachers in Germany, Austria and Switzerland to prepare, score and grade oral exams on iPhone and iPad, with KMK grading scales and a projector view that never shows grades; free to download, Pro with a one-week free trial.
+- [Abfrage](https://crabucate.de/abfrage.html): German-language app for teachers in Germany, Austria and Switzerland to prepare, score and grade oral exams on iPhone and iPad, with KMK grading scales and a projector view that never shows grades; free to download, Pro as a subscription with a free trial or as a one-time purchase.
 - [Lehrer Arbeitszeit Tracker](https://crabucate.de/lehrer-arbeitszeit.html): German-language working-time tracker for teachers in all 16 German states that records working hours from the timetable and compares target and actual hours for the school year; completely free.
-- [Daily Bestiary](https://crabucate.de/bestiary/): One new hand-drawn animal card every day for iPhone, with a photograph, three facts and a quiz on the back; free to download, the first three cards are free.
+- [Daily Bestiary](https://crabucate.de/bestiary/): One new hand-drawn animal card every day, with a photograph, three facts and a quiz on the back; free to download, the first three cards are free.
 
 ## Guides
 
