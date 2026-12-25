@@ -103,7 +103,7 @@
     <p class="meta">Ruhe · 最后更新：2026 年 12 月</p>
 
     <h2>概述</h2>
-    <p>Ruhe 不使用跟踪或分析工具，也无需账户。只有一处会有数据离开你的设备：服务商（RevenueCat）核验购买和订阅，并记录 App 是否是在看到 Apple Ads 广告后下载的。不会传输任何能识别你身份的信息——没有姓名、没有电子邮件地址、没有广告标识符。“购买与订阅”一节详细说明了那里会收到什么。</p>
+    <p>Ruhe 不使用跟踪或分析工具，也无需账户。只有一处会有数据离开你的设备：服务商（RevenueCat）核验购买和订阅，并记录 App 是否是在看到 Apple Ads 广告后下载的。不会传输任何能识别你身份的信息——没有姓名、没有电子邮件地址、没有广告标识符。“购买与订阅”一节详细说明了那里会收到什么。 自 Ruhe 1.4.4 起，用于判断你是否使用多款 crabucate App 的 crabucate 通用标识符，只有在你同意后才会使用。</p>
     <p>没有第三方广告，不在其他公司的 App 和网站之间跟踪，也不向数据经纪商提供数据。</p>
     <h2>麦克风</h2>
     <p>Ruhe 使用麦克风仅为了测定房间当前的音量。音频信号在内存中被短暂换算成一个音量值，随即丢弃。</p>
@@ -113,13 +113,17 @@
     <h2>购买与订阅（RevenueCat）</h2>
     <p>付款完全通过 Apple 和 App Store 进行；crabucate 无法访问你的付款信息。为了让 App 知道购买是否有效、订阅是否仍在进行，我们使用 <strong>RevenueCat</strong> 服务（RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA）。它向 Apple 核验收据，并告诉 App“Ruhe Pro”是否已解锁。</p>
     <p>处理的信息包括：</p>
-    <ul><li>一个<strong>crabucate 通用标识符</strong>（一串随机字符），不与你的姓名、电子邮件地址或广告标识符关联；详见下文“crabucate 通用标识符”</li><li>使用该标识符的<strong>crabucate App 列表</strong>（属性“crabucate_apps”，例如“platzwahl,ruhe”）</li><li><strong>Apple 收据</strong>，包含产品、购买时间、交易标识符、商店所在国家/地区和订阅状态</li><li><strong>设备和系统信息</strong>，如设备型号、操作系统版本、App 版本、语言和时区</li><li>请求的 <strong>IP 地址</strong>，RevenueCat 用它判断国家/地区并防止滥用</li><li>来自 Apple 的<strong>归因令牌</strong>（AdServices）；详见下文“Apple Ads 归因”</li></ul>
+    <ul><li>App 首次启动时为 RevenueCat 生成的一个<strong>随机标识符</strong>，不与你的姓名、电子邮件地址或广告标识符关联；只有在你同意后，才改用 <strong>crabucate 通用标识符</strong>（同样是一串随机字符）；详见下文“crabucate 通用标识符”</li><li>仅在你同意后：使用该标识符的<strong>crabucate App 列表</strong>（属性“crabucate_apps”，例如“platzwahl,ruhe”）</li><li><strong>Apple 收据</strong>，包含产品、购买时间、交易标识符、商店所在国家/地区和订阅状态</li><li><strong>设备和系统信息</strong>，如设备型号、操作系统版本、App 版本、语言和时区</li><li>请求的 <strong>IP 地址</strong>，RevenueCat 用它判断国家/地区并防止滥用</li><li>来自 Apple 的<strong>归因令牌</strong>（AdServices）；详见下文“Apple Ads 归因”</li></ul>
     <p><strong>没有第三方广告，不在其他公司的 App 之间跟踪。</strong> RevenueCat 不会收到广告标识符（IDFA），数据也不会转交给广告网络。麦克风数据绝不会被传输。</p>
-    <p><strong>crabucate 通用标识符（自 Ruhe 1.4.3 起）：</strong> App 启动时会从 iOS 钥匙串中一个只有 crabucate 的 App 才能访问的共享区域读取该标识符，若不存在则在那里创建。该条目允许同步：如果开启了 iCloud 钥匙串，Apple 会在你使用同一 Apple 账户的设备之间同步它。App 还会在那里记录哪些 crabucate App 使用该标识符。App 用这个标识符登录 RevenueCat；之前的匿名标识符会与之关联，购买记录得以保留。App 列表以属性“crabucate_apps”的形式传输。这样，RevenueCat 会把所有使用该标识符的 crabucate App，以及你所有共享同一钥匙串的设备的数据，归到同一个标识符之下。如果无法访问钥匙串，App 会像以前一样使用自己的匿名标识符。</p>
+    <p><strong>crabucate 通用标识符（自 Ruhe 1.4.4 起仅在同意后使用）：</strong> Ruhe 可以与其他 crabucate App 共用一个标识符。它能看出你是否使用其中多款 App，以便我们判断推出联合订阅是否值得。App 只会询问你一次，最早在第二次启动时，并选在不打扰的时刻。两个选项外观相同，均未预先选中；关闭该询问视为拒绝。无论如何选择，App 的功能都一样。你的选择只保存在设备上，并附有日期和文本版本；每款 crabucate App 各自询问。</p>
+    <p>如果你同意，App 会从 iOS 钥匙串中一个只有 crabucate 的 App 才能访问的共享区域读取该标识符，或在那里创建它。该条目允许同步：如果开启了 iCloud 钥匙串，Apple 会在你使用同一 Apple 账户的设备之间同步它。App 还会在那里记录哪些 crabucate App 使用该标识符。App 用该标识符登录 RevenueCat，此前的匿名标识符会随之与它关联，并把 App 列表作为属性“crabucate_apps”发送。这样，RevenueCat 会把使用该标识符的 crabucate App 和设备的数据归到同一个标识符下。如果你已在 App 中购买过内容，而该标识符来自另一台设备或另一款 App，为免购买丢失，App 不会用它登录。法律依据是你根据 GDPR 第 6 条第 1 款 (a) 项作出的同意；在你的设备上存储和读取该标识符，则依据德国 TDDDG 第 25 条第 1 款。</p>
+    <p><strong>拒绝与撤回：</strong> 你可以随时在 App 的 设置 → 隐私 → “共享标识符” 中撤回同意，撤回对今后生效。拒绝或撤回后，App 将停止使用通用标识符，删除属性“crabucate_apps”，并重新用自己的匿名标识符登录 RevenueCat；你的购买会保留。RevenueCat 已建立的关联会继续保存在那里，因为 RevenueCat 无法将其拆开；如你提出要求，我们会将其删除（联系方式见下文）。标识符本身会留在钥匙串中，以便你已同意的其他 crabucate App 继续使用；Ruhe 会把自己从 App 列表中移除。从 Ruhe 1.4.3 更新后，在你同意之前，App 的表现与你选择拒绝时相同。</p>
+    <p><strong>Ruhe 1.4.3：</strong> 该版本未经询问就使用了通用标识符。每次启动时，它都会用该标识符登录 RevenueCat，把此前的匿名标识符与之关联，并发送 App 列表。只要你仍在使用 1.4.3，这一点就适用；更新到 1.4.4 或更高版本即可结束。</p>
+    <p><strong>在设备上核验购买：</strong> 自 1.4.4 版起，App 还会通过 Apple 的 StoreKit 在本地核验你的购买。如果在那里找到有效的 Ruhe Pro 购买，即使 RevenueCat 没有报告，Pro 也会解锁。为此，App 使用 Apple 保存在你设备上的购买数据，不会向 RevenueCat 或 crabucate 发送任何内容。</p>
     <p><strong>Apple Ads 归因：</strong> App 会把 iOS 通过 Apple 的 AdServices 接口生成的归因令牌交给 RevenueCat。RevenueCat 用它向 Apple 查询 App 是否是在 App Store 中看到 Apple Ads 广告后下载的，如果是，则将广告系列、广告组和关键词等信息与标识符一起保存。该令牌不含广告标识符（IDFA）。</p>
     <p>核验购买的<strong>法律依据</strong>是 GDPR 第 6 条第 1 款 (b) 项：没有这项核验，就无法交付购买内容，也无法解锁订阅。</p>
     <p><strong>向美国传输：</strong> RevenueCat 在美国处理这些数据。我们已与 RevenueCat 签订数据处理协议，其中包含欧盟委员会的标准合同条款。详情见 <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat 隐私政策</a>。</p>
-    <p><strong>保存期限：</strong> 购买记录会在解锁你的购买内容所需的期间内保存。即使你删除 App，通用标识符也会保留在钥匙串中。</p>
+    <p><strong>保存期限：</strong> 购买记录会在解锁你的购买内容所需的期间内保存。如果已创建通用标识符，即使你删除 App，它也会保留在钥匙串中。</p>
     <h2>设备上保存的内容</h2>
     <p>Ruhe 只在你的设备本地保存你的设置（如灵敏度、计时器时长、结束提示音），以及一个记录课堂成功结束次数的计数器，以便 App 只是偶尔请求评分。此外，App 会记住首次启动时的介绍是否已显示，以及你已看过哪些使用提示（通过 Apple 的 TipKit，同样只在设备上）。</p>
     <p>收集到的火焰和计时器状态不会长期保存。不会收集学生的姓名或其他数据。</p>
@@ -132,7 +136,7 @@
     <h2>设备存储与备份</h2>
     <p>根据设备设置，本地保存的设置可能会包含在 iCloud 或“访达”备份中。届时该备份由 Apple 按照其隐私政策处理。</p>
     <h2>你的权利</h2>
-    <p>你的设置只保存在你的设备上；卸载 App 即可将其完全删除。RevenueCat 只在 crabucate 通用标识符下保存上述数据，该标识符不与任何姓名或电子邮件地址关联。如果你想根据 GDPR 第 15–17 条申请查阅或删除，请写信到下方地址，我们会帮你找到相应的标识符。你还有权向数据保护监管机构投诉。</p>
+    <p>你的设置只保存在你的设备上；卸载 App 即可将其完全删除。RevenueCat 只保存上述数据，存放在 App 的匿名标识符下，或在你同意后存放在 crabucate 通用标识符下；两者都不与任何姓名或电子邮件地址关联。如果你想根据 GDPR 第 15–17 条申请查阅或删除，请写信到下方地址，我们会帮你找到相应的标识符。你还有权向数据保护监管机构投诉。</p>
     <h2>变更</h2>
     <p>如果发生影响本政策的重要变化，我们会更新本政策。上方日期显示最后一次修改的时间。</p>
 
