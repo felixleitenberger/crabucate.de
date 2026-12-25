@@ -275,6 +275,22 @@
     <priority>0.2</priority>
   </url>
   <url>
+    <loc>https://crabucate.de/datenschutz.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://crabucate.de/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://crabucate.de/en/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://crabucate.de/datenschutz.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://crabucate.de/en/datenschutz.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://crabucate.de/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://crabucate.de/en/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://crabucate.de/datenschutz.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
     <loc>https://crabucate.de/privacy.html</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://crabucate.de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://crabucate.de/en/privacy.html"/>

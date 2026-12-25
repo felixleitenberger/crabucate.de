@@ -381,6 +381,7 @@ def render_privacy(d: dict, code: str, hl: str, name: str) -> str:
 {sections}
 
     <h2>{e(p["contact_title"])}</h2>
+    <p>{e(p["controller"])}</p>
     <p>{e(p["contact"])} <a id="priv-mail" href="#">info(at)crabucate.de</a></p>
   </main>
 

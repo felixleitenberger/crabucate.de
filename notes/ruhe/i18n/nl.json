@@ -46,11 +46,11 @@
     "title": "Privacyverklaring Ruhe — crabucate",
     "label": "Juridisch",
     "h1": "Privacyverklaring",
-    "meta": "Ruhe · Laatst bijgewerkt: oktober 2026",
+    "meta": "Ruhe · Laatst bijgewerkt: december 2026",
     "sections": [
       ["Overzicht", [
-        "Ruhe verzamelt geen persoonsgegevens en gebruikt geen tracking of analytics. Er is maar één plek waar iets je apparaat verlaat: aankopen en abonnementen worden via een dienstverlener gecontroleerd (RevenueCat). Daarbij wordt **geen** gegeven verstuurd dat jou identificeert – geen naam, geen e-mailadres, geen advertentie-ID. In het onderdeel ‘Aankopen en abonnementen’ staat precies wat daar aankomt.",
-        "Er zijn geen advertenties, geen tracking over apps heen en geen doorgifte aan databrokers."
+        "Ruhe gebruikt geen tracking of analysediensten en heeft geen account nodig. Maar op één plek verlaat iets je apparaat: een dienstverlener (RevenueCat) controleert aankopen en abonnementen en legt vast of de app is gedownload na een advertentie van Apple Ads. Er wordt niets doorgegeven dat jou identificeert: geen naam, geen e-mailadres, geen advertentie-ID. Het onderdeel ‘Aankopen en abonnementen’ beschrijft precies wat daar aankomt.",
+        "Er is geen reclame, geen tracking via apps en websites van andere bedrijven en geen doorgifte aan datahandelaren."
       ]],
       ["Microfoon", [
         "Ruhe gebruikt de microfoon uitsluitend om het huidige geluidsniveau in de ruimte te bepalen. Het audiosignaal wordt kort in het werkgeheugen omgerekend naar één geluidswaarde en direct weggegooid.",
@@ -60,18 +60,18 @@
         "Als je de bediening vergrendelt, kun je die ontgrendelen met Face ID of de toegangscode van je apparaat. iOS voert de controle uit – Ruhe hoort alleen of het ontgrendelen gelukt is en heeft geen toegang tot biometrische gegevens."
       ]],
       ["Aankopen en abonnementen (RevenueCat)", [
-        "Betalen gaat uitsluitend via Apple en de App Store; crabucate heeft geen toegang tot je betaalgegevens. Zodat de app weet of een aankoop geldig is en of een abonnement nog loopt, wordt de dienst **RevenueCat** gebruikt (RevenueCat, Inc., 300 Delaware Ave, Suite 210 #4453, Wilmington, DE 19801, VS). Die controleert het aankoopbewijs bij Apple en laat de app weten of ‘Ruhe Pro’ ontgrendeld is.",
+        "Betalen gaat uitsluitend via Apple en de App Store; crabucate heeft geen toegang tot je betaalgegevens. Zodat de app weet of een aankoop geldig is en of een abonnement nog loopt, wordt de dienst **RevenueCat** gebruikt (RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, VS). Die controleert het aankoopbewijs bij Apple en laat de app weten of ‘Ruhe Pro’ ontgrendeld is.",
         "Daarbij worden verwerkt:",
         [
-          "een **willekeurig gegenereerde ID** die de app bij de eerste start aanmaakt en die aan geen enkel gegeven over jou gekoppeld is (anonieme app-gebruikers-ID)",
+          "een **gemeenschappelijke crabucate-ID** (een willekeurige tekenreeks) die niet gekoppeld is aan je naam, je e-mailadres of een advertentie-ID; zie ‘Gemeenschappelijke crabucate-ID’ hieronder", "de **lijst van crabucate-apps** die deze ID gebruiken (attribuut ‘crabucate_apps’, bijv. ‘platzwahl,ruhe’)",
           "het **aankoopbewijs van Apple** met product, aankoopmoment, transactie-ID, land van de store en status van een abonnement",
           "**apparaat- en systeemgegevens** zoals apparaattype, versie van het besturingssysteem, appversie, taal en tijdzone",
-          "het **IP-adres** van het verzoek, dat RevenueCat gebruikt om het land te bepalen en misbruik te voorkomen"
+          "het **IP-adres** van het verzoek, dat RevenueCat gebruikt om het land te bepalen en misbruik te voorkomen", "een **attributietoken van Apple** (AdServices); zie ‘Apple Ads-attributie’ hieronder"
         ],
-        "**Geen tracking, geen advertenties.** RevenueCat ontvangt geen advertentie-ID (IDFA), er worden geen gegevens over apparaten heen gekoppeld en niets gaat naar advertentienetwerken. Microfoongegevens worden nooit verstuurd.",
-        "**Rechtsgrond** is art. 6 lid 1 sub b AVG: zonder deze controle kan een aankoop niet worden geleverd en een abonnement niet worden ontgrendeld.",
+        "**Geen reclame, geen tracking via apps van andere bedrijven.** RevenueCat ontvangt geen advertentie-ID (IDFA) en de gegevens gaan niet naar advertentienetwerken. Microfoongegevens worden nooit verzonden.", "**Gemeenschappelijke crabucate-ID (sinds Ruhe 1.4.3):** bij het starten leest de app de ID uit een gedeeld deel van de iOS-sleutelhanger waar alleen apps van crabucate bij kunnen, of maakt hem daar aan. Het item is vrijgegeven voor synchronisatie: als de iCloud-sleutelhanger aanstaat, synchroniseert Apple het tussen je apparaten met dezelfde Apple ID. Daarnaast bewaart de app daar welke crabucate-apps de ID gebruiken. Met deze ID meldt de app zich aan bij RevenueCat; de eerdere anonieme ID wordt eraan gekoppeld en aankopen blijven behouden. De lijst met apps wordt verzonden als attribuut ‘crabucate_apps’. Zo brengt RevenueCat de gegevens van alle crabucate-apps die deze ID gebruiken, en van al je apparaten met dezelfde sleutelhanger, onder één ID samen. Is de sleutelhanger niet beschikbaar, dan gebruikt de app zoals voorheen een eigen anonieme ID.", "**Apple Ads-attributie:** de app geeft RevenueCat een attributietoken dat iOS aanmaakt via de AdServices-interface van Apple. Daarmee vraagt RevenueCat bij Apple na of de app is gedownload na een advertentie van Apple Ads in de App Store, en slaat in dat geval gegevens zoals campagne, advertentiegroep en zoekwoord bij de ID op. Het token bevat geen advertentie-ID (IDFA).",
+        "**Rechtsgrond** voor het controleren van aankopen is art. 6, lid 1, onder b AVG: zonder deze controle kan een aankoop niet worden geleverd en een abonnement niet worden ontgrendeld.",
         "**Doorgifte naar de VS:** RevenueCat verwerkt de gegevens in de Verenigde Staten. Met RevenueCat is een verwerkersovereenkomst gesloten die de standaardcontractbepalingen van de Europese Commissie omvat. Meer staat in de [[revenuecat:privacyverklaring van RevenueCat]].",
-        "**Bewaartermijn:** de aankoopgeschiedenis blijft bewaard zolang die nodig is om je aankopen te ontgrendelen. Verwijder je de app, dan blijft de anonieme ID zonder apparaat achter; die is aan geen persoon te koppelen."
+        "**Bewaartermijn:** de aankoopgeschiedenis blijft bewaard zolang die nodig is om je aankopen te ontgrendelen. De gemeenschappelijke ID blijft in de sleutelhanger staan, ook als je de app verwijdert."
       ]],
       ["Wat er op het apparaat wordt opgeslagen", [
         "Ruhe slaat lokaal op je apparaat alleen je instellingen op (bijv. gevoeligheid, timerduur, eindgeluid) en een teller die bijhoudt hoe vaak een les geslaagd is afgerond, zodat de app maar zelden om een beoordeling vraagt. Daarnaast onthoudt de app of de introductie bij de eerste start al getoond is en welke gebruikstips je al gezien hebt (via TipKit van Apple, eveneens alleen op het apparaat).",
@@ -81,7 +81,7 @@
         "Af en toe toont Ruhe het beoordelingsvenster van iOS. Of en hoe je beoordeelt, wordt uitsluitend door Apple verwerkt. Het [[apple:privacybeleid van Apple]] is van toepassing."
       ]],
       ["Derden", [
-        "Behalve RevenueCat voor het controleren van aankopen bevat de app geen SDK’s van derden, advertentienetwerken of analysediensten. Er vindt geen tracking plaats."
+        "Behalve RevenueCat voor het controleren van aankopen en de Apple Ads-attributie bevat de app geen SDK’s van derden, advertentienetwerken of analysediensten. Er vindt geen tracking plaats."
       ]],
       ["Kinderen", [
         "Ruhe is een hulpmiddel voor leraren. Ook als kinderen het scherm zien of in de buurt van het apparaat praten, worden er geen gegevens over hen verzameld – de microfoon geeft de app alleen een geluidswaarde."
@@ -90,13 +90,14 @@
         "Afhankelijk van je apparaatinstellingen kunnen de lokaal opgeslagen instellingen deel uitmaken van een iCloud- of Finder-back-up. Die back-up wordt dan door Apple verwerkt volgens het eigen privacybeleid."
       ]],
       ["Je rechten", [
-        "Je instellingen staan alleen op je apparaat; je verwijdert ze volledig door de app te verwijderen. Bij RevenueCat staan alleen de hierboven genoemde aankoopgegevens, onder een anonieme ID die crabucate aan geen persoon kan koppelen. Wil je inzage of verwijdering vragen op grond van art. 15–17 AVG, mail dan naar het adres hieronder – we helpen je de betreffende ID te vinden. Je hebt ook het recht een klacht in te dienen bij een toezichthoudende autoriteit voor gegevensbescherming."
+        "Je instellingen staan alleen op je apparaat; je verwijdert ze volledig door de app te verwijderen. RevenueCat bewaart alleen de hierboven genoemde gegevens, onder de gemeenschappelijke crabucate-ID, die aan geen naam of e-mailadres gekoppeld is. Wil je inzage of verwijdering vragen op grond van art. 15–17 AVG, schrijf ons dan op het adres hieronder; we helpen je de betreffende ID te vinden. Je hebt ook het recht een klacht in te dienen bij een toezichthoudende autoriteit voor gegevensbescherming."
       ]],
       ["Wijzigingen", [
         "Verandert er iets wezenlijks dat deze verklaring raakt, dan werken we haar bij. De datum bovenaan laat zien wanneer ze voor het laatst is gewijzigd."
       ]]
     ],
-    "contact_title": "Contact",
+    "contact_title": "Verwerkingsverantwoordelijke en contact",
+    "controller": "Verwerkingsverantwoordelijke in de zin van de AVG is Felix Leitenberger, Kreuzenstr. 32, 82041 Furth, Duitsland.",
     "contact": "Vragen:"
   },
   "guide": {

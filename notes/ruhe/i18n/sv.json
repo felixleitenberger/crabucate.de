@@ -46,11 +46,11 @@
     "title": "Integritetspolicy för Ruhe — crabucate",
     "label": "Juridiskt",
     "h1": "Integritetspolicy",
-    "meta": "Ruhe · Senast uppdaterad: oktober 2026",
+    "meta": "Ruhe · Senast uppdaterad: december 2026",
     "sections": [
       ["Översikt", [
-        "Ruhe samlar inte in några personuppgifter och använder varken spårning eller analysverktyg. Bara på ett ställe lämnar något din enhet: köp och prenumerationer kontrolleras via en tjänsteleverantör (RevenueCat). **Inga** uppgifter som identifierar dig överförs – inget namn, ingen e-postadress, inget annons-id. Avsnittet ”Köp och prenumerationer” beskriver exakt vad som kommer fram dit.",
-        "Det finns ingen reklam, ingen spårning mellan appar och inget utlämnande till datamäklare."
+        "Ruhe använder ingen spårning eller analys och kräver inget konto. Bara på ett ställe lämnar något din enhet: en tjänsteleverantör (RevenueCat) kontrollerar köp och prenumerationer och registrerar om appen laddades ned efter en annons från Apple Ads. Inget som identifierar dig överförs – inget namn, ingen e-postadress, inget annons-id. Avsnittet ”Köp och prenumerationer” beskriver exakt vad som kommer fram dit.",
+        "Det finns ingen reklam, ingen spårning via andra företags appar och webbplatser och ingen vidarebefordran till datamäklare."
       ]],
       ["Mikrofon", [
         "Ruhe använder mikrofonen enbart för att avgöra den aktuella ljudnivån i rummet. Ljudsignalen omvandlas kort i arbetsminnet till ett enda ljudvärde och kasseras direkt.",
@@ -60,18 +60,18 @@
         "Om du låser reglagen kan du låsa upp dem med Face ID eller enhetens lösenkod. Kontrollen görs av iOS – Ruhe får bara veta om upplåsningen lyckades och har ingen åtkomst till biometriska data."
       ]],
       ["Köp och prenumerationer (RevenueCat)", [
-        "Betalning sker uteslutande via Apple och App Store; crabucate har ingen åtkomst till dina betalningsuppgifter. För att appen ska veta om ett köp är giltigt och om en prenumeration fortfarande löper används tjänsten **RevenueCat** (RevenueCat, Inc., 300 Delaware Ave, Suite 210 #4453, Wilmington, DE 19801, USA). Den kontrollerar kvittot mot Apple och meddelar appen om ”Ruhe Pro” är upplåst.",
+        "Betalning sker uteslutande via Apple och App Store; crabucate har ingen åtkomst till dina betalningsuppgifter. För att appen ska veta om ett köp är giltigt och om en prenumeration fortfarande löper används tjänsten **RevenueCat** (RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA). Den kontrollerar kvittot mot Apple och meddelar appen om ”Ruhe Pro” är upplåst.",
         "Följande behandlas:",
         [
-          "ett **slumpmässigt genererat id** som appen skapar vid första start och som inte är kopplat till några uppgifter om dig (anonymt app-användar-id)",
+          "ett **gemensamt crabucate-id** (en slumpmässig teckensträng) som inte är kopplat till ditt namn, din e-postadress eller ett annons-id; se ”Gemensamt crabucate-id” nedan", "**listan över crabucate-appar** som använder detta id (attributet ”crabucate_apps”, t.ex. ”platzwahl,ruhe”)",
           "**kvittot från Apple** med produkt, köptidpunkt, transaktions-id, butikens land och status för en prenumeration",
           "**enhets- och systemuppgifter** som enhetstyp, operativsystemversion, appversion, språk och tidszon",
-          "**IP-adressen** för anropet, som RevenueCat använder för att avgöra landet och förhindra missbruk"
+          "**IP-adressen** för anropet, som RevenueCat använder för att avgöra landet och förhindra missbruk", "en **attributionstoken från Apple** (AdServices); se ”Attribution via Apple Ads” nedan"
         ],
-        "**Ingen spårning, ingen reklam.** RevenueCat får inget annons-id (IDFA), ingen sammankoppling sker mellan enheter och inget lämnas ut till annonsnätverk. Mikrofondata överförs aldrig.",
-        "**Rättslig grund** är artikel 6.1 b i dataskyddsförordningen (GDPR): utan denna kontroll skulle ett köp inte kunna levereras och en prenumeration inte låsas upp.",
+        "**Ingen reklam, ingen spårning via andra företags appar.** RevenueCat får inget annons-id (IDFA) och uppgifterna lämnas inte vidare till annonsnätverk. Mikrofondata överförs aldrig.", "**Gemensamt crabucate-id (sedan Ruhe 1.4.3):** vid start läser appen id:t från ett delat område i iOS-nyckelringen som bara crabucates appar har åtkomst till, eller skapar det där. Posten är markerad för synkronisering: om iCloud-nyckelringen är på synkar Apple den mellan dina enheter med samma Apple-ID. Där sparar appen också vilka crabucate-appar som använder id:t. Appen loggar in hos RevenueCat med detta id; det tidigare anonyma id:t kopplas till det och köp behålls. Applistan överförs som attributet ”crabucate_apps”. På så sätt samlar RevenueCat uppgifterna från alla crabucate-appar som använder id:t, och från alla dina enheter med samma nyckelring, under ett id. Om nyckelringen inte är tillgänglig använder appen som tidigare ett eget anonymt id.", "**Attribution via Apple Ads:** appen ger RevenueCat en attributionstoken som iOS skapar via Apples AdServices-gränssnitt. Med den frågar RevenueCat Apple om appen laddades ned efter en annons från Apple Ads i App Store och sparar i så fall uppgifter som kampanj, annonsgrupp och sökord tillsammans med id:t. Token innehåller inget annons-id (IDFA).",
+        "**Rättslig grund** för kontrollen av köp är art. 6.1 b GDPR: utan denna kontroll skulle ett köp inte kunna levereras och en prenumeration inte låsas upp.",
         "**Överföring till USA:** RevenueCat behandlar uppgifterna i USA. Med RevenueCat finns ett personuppgiftsbiträdesavtal som omfattar Europeiska kommissionens standardavtalsklausuler. Mer finns i [[revenuecat:RevenueCats integritetspolicy]].",
-        "**Lagringstid:** köphistoriken sparas så länge den behövs för att låsa upp dina köp. Om du raderar appen blir det anonyma id:t kvar utan enhet; det kan inte kopplas till någon person."
+        "**Lagringstid:** köphistoriken sparas så länge den behövs för att låsa upp dina köp. Det gemensamma id:t finns kvar i nyckelringen även om du raderar appen."
       ]],
       ["Vad som sparas på enheten", [
         "Ruhe sparar lokalt på din enhet bara dina inställningar (t.ex. känslighet, timerlängd, slutljud) samt en räknare över hur ofta en lektion avslutats framgångsrikt, så att appen bara sällan ber om ett betyg. Dessutom minns appen om introduktionen vid första start redan har visats och vilka användningstips du redan har sett (via Apples TipKit, likaså bara på enheten).",
@@ -81,7 +81,7 @@
         "Ibland visar Ruhe betygsdialogen i iOS. Om och hur du betygsätter hanteras uteslutande av Apple. [[apple:Apples integritetspolicy]] gäller."
       ]],
       ["Tredje parter", [
-        "Utöver RevenueCat för kontroll av köp innehåller appen inga SDK:er från tredje part, annonsnätverk eller analystjänster. Ingen spårning förekommer."
+        "Utöver RevenueCat för kontroll av köp och attribution via Apple Ads innehåller appen inga tredjeparts-SDK:er, annonsnätverk eller analystjänster. Ingen spårning sker."
       ]],
       ["Barn", [
         "Ruhe är ett verktyg för lärare. Även om barn ser skärmen eller pratar nära enheten samlas inga uppgifter om dem in – mikrofonen ger appen bara ett ljudvärde."
@@ -90,13 +90,14 @@
         "Beroende på enhetens inställningar kan de lokalt sparade inställningarna ingå i en säkerhetskopia i iCloud eller Finder. Den behandlas då av Apple enligt Apples integritetspolicy."
       ]],
       ["Dina rättigheter", [
-        "Dina inställningar finns bara på din enhet; du raderar dem helt genom att avinstallera appen. Hos RevenueCat finns bara de köpuppgifter som nämns ovan, under ett anonymt id som crabucate inte kan koppla till någon person. Vill du begära tillgång eller radering enligt artikel 15–17 i GDPR, skriv till adressen nedan – vi hjälper dig att hitta det aktuella id:t. Du har också rätt att lämna klagomål till en dataskyddsmyndighet."
+        "Dina inställningar finns bara på din enhet; du raderar dem helt genom att avinstallera appen. Hos RevenueCat finns bara de uppgifter som beskrivs ovan, under det gemensamma crabucate-id:t, som inte är kopplat till något namn eller någon e-postadress. Om du vill begära tillgång eller radering enligt art. 15–17 GDPR, skriv till adressen nedan så hjälper vi dig att hitta det aktuella id:t. Du har också rätt att lämna in ett klagomål till en tillsynsmyndighet för dataskydd."
       ]],
       ["Ändringar", [
         "Om något väsentligt ändras som påverkar denna policy uppdaterar vi den. Datumet ovan visar när den senast ändrades."
       ]]
     ],
-    "contact_title": "Kontakt",
+    "contact_title": "Personuppgiftsansvarig och kontakt",
+    "controller": "Personuppgiftsansvarig enligt GDPR är Felix Leitenberger, Kreuzenstr. 32, 82041 Furth, Tyskland.",
     "contact": "Frågor:"
   },
   "guide": {

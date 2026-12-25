@@ -165,15 +165,15 @@
   <main>
     <p class="page-label">Rechtliches</p>
     <h1>Datenschutzerklärung</h1>
-    <p class="meta">Platzwahl · Zuletzt aktualisiert: November 2026</p>
+    <p class="meta">Platzwahl · Zuletzt aktualisiert: Dezember 2026</p>
 
     <h2>Überblick</h2>
     <p>Platzwahl verwendet kein Tracking und keine Analysedienste und braucht kein Konto. Alles, was du in der App einträgst, liegt auf deinem Gerät. Es verlässt das Gerät nur in zwei Fällen:</p>
     <ul>
       <li>wenn du die <strong>iCloud-Synchronisierung</strong> einschaltest: Dann liegen deine Daten zusätzlich in deiner privaten iCloud, Namen und Eigenschaften der Schülerinnen und Schüler Ende-zu-Ende-verschlüsselt (Abschnitt „iCloud-Synchronisierung“);</li>
-      <li>bei <strong>Käufen</strong>: Ein Dienstleister (RevenueCat) prüft, ob Platzwahl Pro freigeschaltet ist. Dabei werden keine Schülerdaten und keine Angaben übertragen, die dich benennen (Abschnitt „Käufe und Abos“).</li>
+      <li>für <strong>Käufe und Abos</strong>: Ein Dienstleister (RevenueCat) prüft beim Start, ob Platzwahl Pro freigeschaltet ist, und hält fest, ob die App über eine Anzeige von Apple Ads geladen wurde. Dabei werden keine Schülerdaten und keine Angaben übertragen, die dich benennen (Abschnitt „Käufe und Abos“).</li>
     </ul>
-    <p>Es gibt keine Werbung, kein Tracking über App-Grenzen hinweg und keine Weitergabe an Datenhändler.</p>
+    <p>Es gibt keine Werbung, kein Tracking über Apps und Websites anderer Anbieter und keine Weitergabe an Datenhändler.</p>
 
     <h2>Welche Daten werden verarbeitet?</h2>
     <p>Beim Verwenden der App kannst du folgende Informationen eingeben und speichern:</p>
@@ -191,19 +191,21 @@
     <p>Wir empfehlen, für die App Schülerinnen und Schüler mit Vornamen oder einem internen Kürzel einzutragen, sofern vollständige Namen nicht zwingend erforderlich sind.</p>
 
     <h2>Käufe und Abos (RevenueCat)</h2>
-    <p>Bezahlt wird ausschließlich über Apple und den App Store; crabucate hat keinen Zugriff auf deine Zahlungsdaten. Damit die App weiß, ob ein Kauf gültig ist und ob ein Abo noch läuft, wird der Dienst <strong>RevenueCat</strong> eingesetzt (RevenueCat, Inc., 300 Delaware Ave, Suite 210 #4453, Wilmington, DE 19801, USA). Er prüft den Kaufbeleg gegen Apple und teilt der App mit, ob „Platzwahl Pro“ freigeschaltet ist.</p>
+    <p>Bezahlt wird ausschließlich über Apple und den App Store; crabucate hat keinen Zugriff auf deine Zahlungsdaten. Damit die App weiß, ob ein Kauf gültig ist und ob ein Abo noch läuft, wird der Dienst <strong>RevenueCat</strong> eingesetzt (RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA). Er prüft den Kaufbeleg gegen Apple und teilt der App mit, ob „Platzwahl Pro“ freigeschaltet ist.</p>
     <p>Dabei werden verarbeitet:</p>
-    <ul><li>eine <strong>zufällig erzeugte Kennung</strong>, die die App beim ersten Start vergibt und die mit keiner Angabe zu deiner Person verknüpft ist (anonyme App-User-ID)</li><li>der <strong>Kaufbeleg von Apple</strong> mit Produkt, Kaufzeitpunkt, Transaktionskennung, Land des Stores und Status eines Abos</li><li><strong>Geräte- und Systemangaben</strong> wie Gerätetyp, Betriebssystemversion, App-Version, Sprache und Zeitzone</li><li>die <strong>IP-Adresse</strong> des Aufrufs, die RevenueCat zur Bestimmung des Landes und zur Abwehr von Missbrauch verwendet</li></ul>
-    <p><strong>Kein Tracking, keine Werbung.</strong> RevenueCat erhält keine Werbekennung (IDFA), es findet keine geräteübergreifende Zusammenführung statt und die Daten werden nicht an Werbenetzwerke weitergegeben. Räume, Klassen, Schülernamen und Sitzpläne werden nie an RevenueCat übertragen.</p>
-    <p><strong>Rechtsgrundlage</strong> ist Art. 6 Abs. 1 lit. b DSGVO: Ohne diese Prüfung ließe sich ein Kauf nicht ausliefern und ein Abo nicht freischalten.</p>
+    <ul><li>eine <strong>gemeinsame crabucate-Kennung</strong> (eine Zufallszeichenfolge), die nicht mit deinem Namen, deiner E-Mail-Adresse oder einer Werbekennung verknüpft ist; mehr dazu im Absatz „Gemeinsame crabucate-Kennung“</li><li>die <strong>Liste der crabucate-Apps</strong>, die diese Kennung nutzen (Attribut „crabucate_apps“, z. B. „platzwahl,ruhe“)</li><li>der <strong>Kaufbeleg von Apple</strong> mit Produkt, Kaufzeitpunkt, Transaktionskennung, Land des Stores und Status eines Abos</li><li><strong>Geräte- und Systemangaben</strong> wie Gerätetyp, Betriebssystemversion, App-Version, Sprache und Zeitzone</li><li>die <strong>IP-Adresse</strong> des Aufrufs, die RevenueCat zur Bestimmung des Landes und zur Abwehr von Missbrauch verwendet</li><li>ein <strong>Attributionstoken von Apple</strong> (AdServices); mehr dazu im Absatz „Apple-Ads-Attribution“</li></ul>
+    <p><strong>Keine Werbung, kein Tracking über Apps anderer Anbieter.</strong> RevenueCat erhält keine Werbekennung (IDFA), und die Daten werden nicht an Werbenetzwerke weitergegeben. Räume, Klassen, Schülernamen und Sitzpläne werden nie an RevenueCat übertragen.</p>
+    <p><strong>Gemeinsame crabucate-Kennung (seit Platzwahl 1.8.1):</strong> Beim Start liest die App die Kennung aus einem gemeinsamen Bereich des iOS-Schlüsselbunds, auf den nur Apps von crabucate zugreifen können, oder legt sie dort an. Der Eintrag ist für die Synchronisierung freigegeben: Ist der iCloud-Schlüsselbund eingeschaltet, gleicht Apple ihn zwischen deinen Geräten mit derselben Apple-ID ab. Daneben speichert die App dort, welche crabucate-Apps die Kennung nutzen. Mit dieser Kennung meldet sich die App bei RevenueCat an; die bisherige anonyme Kennung wird dabei mit ihr verknüpft, Käufe bleiben erhalten. Die App-Liste wird als Attribut „crabucate_apps“ übertragen. So führt RevenueCat die Daten aller crabucate-Apps, die diese Kennung nutzen, und aller deiner Geräte mit demselben Schlüsselbund unter einer Kennung zusammen. Ist der Schlüsselbund nicht erreichbar, nutzt die App wie zuvor eine anonyme Kennung nur für sich.</p>
+    <p><strong>Apple-Ads-Attribution:</strong> Die App übergibt RevenueCat ein Attributionstoken, das iOS über Apples AdServices-Schnittstelle erzeugt. RevenueCat fragt damit bei Apple ab, ob die App nach einer Anzeige von Apple Ads im App Store geladen wurde, und speichert gegebenenfalls Angaben wie Kampagne, Anzeigengruppe und Suchbegriff zur Kennung. Das Token enthält keine Werbekennung (IDFA).</p>
+    <p><strong>Rechtsgrundlage</strong> für die Prüfung der Käufe ist Art. 6 Abs. 1 lit. b DSGVO: Ohne diese Prüfung ließe sich ein Kauf nicht ausliefern und ein Abo nicht freischalten.</p>
     <p><strong>Übermittlung in die USA:</strong> RevenueCat verarbeitet die Daten in den Vereinigten Staaten. Mit RevenueCat besteht ein Auftragsverarbeitungsvertrag, der die Standardvertragsklauseln der Europäischen Kommission einschließt. Näheres steht in der <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">Datenschutzerklärung von RevenueCat</a>.</p>
-    <p><strong>Speicherdauer:</strong> Die Kaufhistorie bleibt gespeichert, solange sie zur Freischaltung deiner Käufe gebraucht wird. Löschst du die App, bleibt die anonyme Kennung ohne Gerät zurück; sie lässt sich keiner Person zuordnen.</p>
+    <p><strong>Speicherdauer:</strong> Die Kaufhistorie bleibt gespeichert, solange sie zur Freischaltung deiner Käufe gebraucht wird. Die gemeinsame Kennung bleibt im Schlüsselbund, auch wenn du die App löschst.</p>
 
     <h2>Bewertungen</h2>
     <p>Gelegentlich zeigt Platzwahl den Bewertungsdialog von iOS an. Ob und wie du bewertest, wird ausschließlich von Apple verarbeitet.</p>
 
     <h2>Drittanbieter</h2>
-    <p>Außer RevenueCat für die Prüfung von Käufen bindet die App keine Drittanbieter-SDKs, Werbenetzwerke oder Analysedienste ein. Es findet kein Tracking statt.</p>
+    <p>Außer RevenueCat für die Prüfung von Käufen und die Apple-Ads-Attribution bindet die App keine Drittanbieter-SDKs, Werbenetzwerke oder Analysedienste ein. Es findet kein Tracking statt.</p>
 
     <h2>Kinder</h2>
     <p>Platzwahl richtet sich als Werkzeug für Lehrkräfte an erwachsene Nutzerinnen und Nutzer. Die App selbst ist nicht für die direkte Nutzung durch Kinder konzipiert. Schülernamen, sofern eingegeben, erhält crabucate nie. Sie liegen auf dem Gerät der Lehrkraft und, bei eingeschalteter Synchronisierung, verschlüsselt in ihrer privaten iCloud.</p>
@@ -212,7 +214,7 @@
     <p>Die lokal gespeicherten App-Daten können, je nach Geräteeinstellungen, Teil eines iCloud- oder Finder-Backups sein. Das Backup wird dann von Apple gemäß deren Datenschutzrichtlinien verarbeitet. Du kannst App-Daten vom Backup ausschließen, indem du in den iOS-Einstellungen unter iCloud → Apps den Schalter für Platzwahl deaktivierst.</p>
 
     <h2>Deine Rechte</h2>
-    <p>Räume, Klassen und Sitzpläne liegen auf deinem Gerät und gegebenenfalls in deiner privaten iCloud; du löschst sie, indem du die App deinstallierst und, falls genutzt, die iCloud-Daten wie oben beschrieben entfernst. Bei RevenueCat liegen nur die oben genannten Kaufdaten unter einer anonymen Kennung, die crabucate keiner Person zuordnen kann. Möchtest du Auskunft oder Löschung nach Art. 15–17 DSGVO verlangen, schreib uns an die unten genannte Adresse, wir helfen dir, die betreffende Kennung zu finden. Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
+    <p>Räume, Klassen und Sitzpläne liegen auf deinem Gerät und gegebenenfalls in deiner privaten iCloud; du löschst sie, indem du die App deinstallierst und, falls genutzt, die iCloud-Daten wie oben beschrieben entfernst. Bei RevenueCat liegen nur die oben genannten Daten unter der gemeinsamen crabucate-Kennung, die mit keinem Namen und keiner E-Mail-Adresse verknüpft ist. Möchtest du Auskunft oder Löschung nach Art. 15–17 DSGVO verlangen, schreib uns an die unten genannte Adresse, wir helfen dir, die betreffende Kennung zu finden. Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
 
     <h2>Änderungen</h2>
     <p>Sollte sich etwas grundlegend ändern, das diese Erklärung betrifft, werden wir sie aktualisieren. Das Datum oben zeigt an, wann die Erklärung zuletzt geändert wurde.</p>

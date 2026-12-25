@@ -198,7 +198,7 @@
         "h": "5. RevenueCat: comprobación de las compras",
         "blocks": [
           {
-            "p": "Para que la app sepa si una compra es válida y si una suscripción sigue activa, se emplea el servicio <strong>RevenueCat</strong> (RevenueCat, Inc., 300 Delaware Ave, Suite 210 #4453, Wilmington, DE 19801, EE. UU.). Comprueba el recibo con Apple y responde a la app qué contenidos están desbloqueados."
+            "p": "Para que la app sepa si una compra es válida y si una suscripción sigue activa, se emplea el servicio <strong>RevenueCat</strong> (RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, EE. UU.). Comprueba el recibo con Apple y responde a la app qué contenidos están desbloqueados."
           },
           {
             "p": "En ese proceso se tratan:"

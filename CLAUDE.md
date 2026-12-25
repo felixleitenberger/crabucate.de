@@ -104,7 +104,9 @@ name in that language. Taglines and screenshot alt texts are the store
 screenshots' headlines (`ASO/screenshots-editor/pipeline/project.py` in the app
 repo). CSS and feature icons come **from `team-zufall.html`**. Privacy policy and
 terms exist only in DE/EN (`privacy.html`, `terms.html` are Team Zufall's); the
-generated pages link the English ones. Where Ruhe has the Classroom-Management
+generated pages link the English ones. The website's own privacy page is `datenschutz.html` /
+`en/datenschutz.html`; the start pages, the Impressum, the guides and `404.html` link it in
+their footer, app pages keep their app's own. Where Ruhe has the Classroom-Management
 guide in that language, the page links it. After re-running `notes/ruhe/build.py`
 nothing here changes, but after adding a Team Zufall language re-run the Ruhe
 script so its guides pick up the new name and link.

@@ -167,17 +167,18 @@
     <p class="meta">Team Draw · Last updated: December 2026</p>
 
     <h2>Overview</h2>
-    <p>Team Draw uses no tracking or analytics and needs no account. Groups and participant names are stored exclusively on your device and never leave it. Only one thing goes over the network: purchases and subscriptions are verified by a service provider (RevenueCat). Nothing that identifies you is transmitted. The section “Purchases and subscriptions” describes exactly what is sent.</p>
+    <p>Team Draw uses no tracking or analytics and needs no account. Groups and participant names are stored exclusively on your device and never leave it. Only one thing goes over the network: a service provider (RevenueCat) verifies purchases and subscriptions and records whether the app was downloaded after an Apple Ads ad. Nothing that identifies you is transmitted. The section “Purchases and subscriptions” describes exactly what is sent.</p>
 
     <h2>What data is stored?</h2>
     <p>The app stores your groups and participant names locally on your device — exclusively so you can find them again when you next open the app. This data is not transmitted to us or any third party.</p>
 
     <h2>Purchases and subscriptions (RevenueCat)</h2>
-    <p>All payments are processed exclusively by Apple and the App Store; crabucate has no access to your payment data. So that the app knows whether a purchase is valid and whether a subscription is still active, it uses <strong>RevenueCat</strong> (RevenueCat, Inc., 300 Delaware Ave, Suite 210 #4453, Wilmington, DE 19801, USA). RevenueCat checks the receipt with Apple and tells the app whether “Team Draw Pro” is unlocked.</p>
+    <p>All payments are processed exclusively by Apple and the App Store; crabucate has no access to your payment data. So that the app knows whether a purchase is valid and whether a subscription is still active, it uses <strong>RevenueCat</strong> (RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA). RevenueCat checks the receipt with Apple and tells the app whether “Team Draw Pro” is unlocked.</p>
     <p>The following is processed:</p>
-    <ul><li>a <strong>randomly generated identifier</strong> that the app creates on first launch and that is not linked to anything about you (anonymous app user ID)</li><li>Apple's <strong>receipt</strong> with product, purchase time, transaction ID, store country and subscription status</li><li><strong>device and system details</strong> such as device type, OS version, app version, language and time zone</li><li>the <strong>IP address</strong> of the request, which RevenueCat uses to determine the country and to prevent abuse</li></ul>
+    <ul><li>a <strong>randomly generated identifier</strong> that the app creates on first launch and that is not linked to anything about you (anonymous app user ID)</li><li>Apple's <strong>receipt</strong> with product, purchase time, transaction ID, store country and subscription status</li><li><strong>device and system details</strong> such as device type, OS version, app version, language and time zone</li><li>the <strong>IP address</strong> of the request, which RevenueCat uses to determine the country and to prevent abuse</li><li>an <strong>attribution token from Apple</strong> (AdServices); see “Apple Ads attribution” below</li></ul>
     <p><strong>No tracking, no advertising.</strong> RevenueCat receives no advertising identifier (IDFA), there is no cross-device linking, and the data is not passed on to ad networks. Groups and participant names are never sent to RevenueCat.</p>
-    <p><strong>Legal basis</strong> is Art. 6(1)(b) GDPR: without this check, a purchase could not be delivered and a subscription could not be unlocked.</p>
+    <p><strong>Apple Ads attribution:</strong> The app passes RevenueCat an attribution token that iOS generates through Apple’s AdServices interface. RevenueCat uses it to ask Apple whether the app was downloaded after an Apple Ads ad in the App Store and, if so, stores details such as campaign, ad group and keyword with the identifier. The token contains no advertising identifier (IDFA).</p>
+    <p><strong>Legal basis</strong> for verifying purchases is Art. 6(1)(b) GDPR: without this check, a purchase could not be delivered and a subscription could not be unlocked.</p>
     <p><strong>Transfer to the USA:</strong> RevenueCat processes the data in the United States. A data processing agreement including the European Commission's Standard Contractual Clauses is in place. See <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat's privacy policy</a> for details.</p>
     <p><strong>Retention:</strong> the purchase history is kept as long as it is needed to unlock your purchases. If you delete the app, the anonymous identifier remains without a device; it cannot be linked to any person.</p>
 
@@ -185,13 +186,13 @@
     <p>Team Draw occasionally shows the iOS rating prompt. Whether and how you rate is processed solely by Apple. Apple's <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Privacy Policy</a> applies.</p>
 
     <h2>Third parties</h2>
-    <p>Apart from RevenueCat for verifying purchases, the app includes no third-party SDKs, advertising networks or analytics services. There is no tracking.</p>
+    <p>Apart from RevenueCat for verifying purchases and Apple Ads attribution, the app includes no third-party SDKs, advertising networks or analytics services. There is no tracking.</p>
 
     <h2>Children</h2>
     <p>The app is not specifically directed at children under 13. No personal data from children is collected.</p>
 
     <h2>Your rights</h2>
-    <p>Groups and participant names live only on your device; you delete them completely by uninstalling the app. RevenueCat holds only the purchase data described above, under an anonymous ID that crabucate cannot link to a person. If you would like to request access or erasure under Art. 15–17 GDPR, write to the address below and we will help you find the ID concerned. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
+    <p>Groups and participant names live only on your device; you delete them completely by uninstalling the app. RevenueCat holds only the data described above, under an anonymous ID that crabucate cannot link to a person. If you would like to request access or erasure under Art. 15–17 GDPR, write to the address below and we will help you find the ID concerned. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
 
     <h2>Changes</h2>
     <p>If something fundamental changes that affects this policy, we will update it. The date above indicates when the policy was last changed.</p>

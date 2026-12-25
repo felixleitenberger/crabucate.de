@@ -99,37 +99,39 @@
   <main>
     <p class="page-label">Legal</p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Ruhe · Last updated: October 2026</p>
+    <p class="meta">Ruhe · Last updated: December 2026</p>
 
     <h2>Overview</h2>
-    <p>Ruhe collects no personal data and uses no tracking or analytics. Only in one place does anything leave your device: purchases and subscriptions are verified through a service provider (RevenueCat). Nothing that names you is transmitted – no name, no email address, no advertising identifier. The section “Purchases and subscriptions” sets out exactly what arrives there.</p>
-    <p>There is no advertising, no tracking across apps and no sharing with data brokers.</p>
+    <p>Ruhe uses no tracking or analytics and needs no account. Only in one place does anything leave your device: a service provider (RevenueCat) verifies purchases and subscriptions and records whether the app was downloaded after an Apple Ads ad. Nothing that names you is transmitted – no name, no email address, no advertising identifier. The section “Purchases and subscriptions” sets out exactly what arrives there.</p>
+    <p>There is no advertising, no tracking across other companies’ apps and websites, and no sharing with data brokers.</p>
     <h2>Microphone</h2>
     <p>Ruhe uses the microphone only to determine the current volume in the room. The audio signal is briefly turned into a single volume value in memory and discarded immediately.</p>
     <p>No recordings are made, no conversations are analysed and no audio is stored or transmitted. You can revoke microphone access at any time in iOS Settings under Privacy &amp; Security → Microphone.</p>
     <h2>Face ID</h2>
     <p>If you lock the controls, you can unlock them with Face ID or your device passcode. iOS performs the check – Ruhe only learns whether unlocking succeeded and has no access to biometric data.</p>
     <h2>Purchases and subscriptions (RevenueCat)</h2>
-    <p>Payment is handled entirely by Apple and the App Store; crabucate has no access to your payment details. So the app can tell whether a purchase is valid and whether a subscription is still running, it uses <strong>RevenueCat</strong> (RevenueCat, Inc., 300 Delaware Ave, Suite 210 #4453, Wilmington, DE 19801, USA). RevenueCat checks the receipt against Apple and tells the app whether “Ruhe Pro” is unlocked.</p>
+    <p>Payment is handled entirely by Apple and the App Store; crabucate has no access to your payment details. So the app can tell whether a purchase is valid and whether a subscription is still running, it uses <strong>RevenueCat</strong> (RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA). RevenueCat checks the receipt against Apple and tells the app whether “Ruhe Pro” is unlocked.</p>
     <p>The following is processed:</p>
-    <ul><li>a <strong>randomly generated identifier</strong> that the app creates on first launch and that is linked to nothing about you (anonymous app user ID)</li><li>the <strong>receipt from Apple</strong>, with the product, the time of purchase, the transaction identifier, the storefront country and the status of a subscription</li><li><strong>device and system details</strong> such as device model, operating system version, app version, language and time zone</li><li>the <strong>IP address</strong> of the request, which RevenueCat uses to determine the country and to prevent abuse</li></ul>
-    <p><strong>No tracking, no advertising.</strong> RevenueCat receives no advertising identifier (IDFA), nothing is joined across devices, and none of it goes to advertising networks. Microphone data is never transmitted.</p>
-    <p><strong>The legal basis</strong> is Art. 6(1)(b) GDPR: without this check a purchase could not be delivered and a subscription could not be unlocked.</p>
+    <ul><li>a <strong>shared crabucate identifier</strong> (a random string) that is not linked to your name, your email address or an advertising identifier; see “Shared crabucate identifier” below</li><li>the <strong>list of crabucate apps</strong> that use this identifier (attribute “crabucate_apps”, e.g. “platzwahl,ruhe”)</li><li>the <strong>receipt from Apple</strong>, with the product, the time of purchase, the transaction identifier, the storefront country and the status of a subscription</li><li><strong>device and system details</strong> such as device model, operating system version, app version, language and time zone</li><li>the <strong>IP address</strong> of the request, which RevenueCat uses to determine the country and to prevent abuse</li><li>an <strong>attribution token from Apple</strong> (AdServices); see “Apple Ads attribution” below</li></ul>
+    <p><strong>No advertising, no tracking across other companies’ apps.</strong> RevenueCat receives no advertising identifier (IDFA), and the data is not passed on to advertising networks. Microphone data is never transmitted.</p>
+    <p><strong>Shared crabucate identifier (since Ruhe 1.4.3):</strong> On launch, the app reads the identifier from a shared area of the iOS keychain that only crabucate apps can access, or creates it there. The entry is marked for syncing: if iCloud Keychain is on, Apple syncs it between your devices signed in with the same Apple ID. The app also stores there which crabucate apps use the identifier. The app signs in to RevenueCat with this identifier; the previous anonymous identifier is linked to it and purchases are kept. The app list is sent as the attribute “crabucate_apps”. As a result, RevenueCat holds the data of all crabucate apps that use this identifier, and of all your devices sharing the same keychain, under one identifier. If the keychain is unavailable, the app keeps using an anonymous identifier of its own, as before.</p>
+    <p><strong>Apple Ads attribution:</strong> The app passes RevenueCat an attribution token that iOS generates through Apple’s AdServices interface. RevenueCat uses it to ask Apple whether the app was downloaded after an Apple Ads ad in the App Store and, if so, stores details such as campaign, ad group and keyword with the identifier. The token contains no advertising identifier (IDFA).</p>
+    <p><strong>The legal basis</strong> for verifying purchases is Art. 6(1)(b) GDPR: without this check a purchase could not be delivered and a subscription could not be unlocked.</p>
     <p><strong>Transfer to the USA:</strong> RevenueCat processes this data in the United States. A data processing agreement is in place that incorporates the European Commission's Standard Contractual Clauses. Further detail is in <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat's privacy policy</a>.</p>
-    <p><strong>Retention:</strong> purchase history is kept for as long as it is needed to unlock what you bought. If you delete the app, the anonymous identifier remains behind without a device; it cannot be attributed to a person.</p>
+    <p><strong>Retention:</strong> purchase history is kept for as long as it is needed to unlock what you bought. The shared identifier stays in the keychain even if you delete the app.</p>
     <h2>What is stored on the device</h2>
     <p>Ruhe stores only your settings locally on your device (e.g. sensitivity, timer length, end sound) plus a counter of how often a lesson ended successfully, so the app asks for a rating only rarely. It also remembers whether the first-launch introduction has been shown and which usage tips you have already seen (via Apple’s TipKit, likewise only on the device).</p>
     <p>Collected flames and timer states are not stored permanently. No names or other data about students are collected.</p>
     <h2>Ratings</h2>
     <p>Occasionally Ruhe shows the iOS rating prompt. Whether and how you rate is handled entirely by Apple. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple’s privacy policy</a> applies.</p>
     <h2>Third parties</h2>
-    <p>Apart from RevenueCat for verifying purchases, the app includes no third-party SDKs, ad networks or analytics services. There is no tracking.</p>
+    <p>Apart from RevenueCat for verifying purchases and Apple Ads attribution, the app includes no third-party SDKs, ad networks or analytics services. There is no tracking.</p>
     <h2>Children</h2>
     <p>Ruhe is a tool for teachers. Even when children see the screen or speak near the device, no data about them is collected – the microphone only gives the app a volume value.</p>
     <h2>Device storage and backups</h2>
     <p>Depending on your device settings, the locally stored settings may be part of an iCloud or Finder backup. Apple then processes that backup according to its privacy policy.</p>
     <h2>Your rights</h2>
-    <p>Your settings live only on your device; you delete them completely by uninstalling the app. RevenueCat holds only the purchase data described above, under an anonymous ID that crabucate cannot link to a person. If you would like to request access or erasure under Art. 15–17 GDPR, write to the address below and we will help you find the ID concerned. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
+    <p>Your settings live only on your device; you delete them completely by uninstalling the app. RevenueCat holds only the data described above, under the shared crabucate identifier, which is not linked to any name or email address. If you would like to request access or erasure under Art. 15–17 GDPR, write to the address below and we will help you find the ID concerned. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
     <h2>Changes</h2>
     <p>If anything fundamental changes that affects this policy, we will update it. The date above shows when it was last changed.</p>
 

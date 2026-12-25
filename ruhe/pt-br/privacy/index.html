@@ -100,41 +100,44 @@
   <main>
     <p class="page-label">Informações legais</p>
     <h1>Política de privacidade</h1>
-    <p class="meta">Ruhe · Última atualização: outubro de 2026</p>
+    <p class="meta">Ruhe · Última atualização: dezembro de 2026</p>
 
     <h2>Visão geral</h2>
-    <p>O Ruhe não coleta dados pessoais e não usa rastreamento nem ferramentas de análise. Só em um ponto algo sai do seu dispositivo: compras e assinaturas são verificadas por um prestador de serviços (RevenueCat). <strong>Nenhum</strong> dado que identifique você é transmitido – nem nome, nem e-mail, nem identificador de publicidade. A seção “Compras e assinaturas” descreve exatamente o que chega lá.</p>
-    <p>Não há anúncios, nem rastreamento entre apps, nem repasse a corretores de dados.</p>
+    <p>O Ruhe não usa rastreamento nem ferramentas de análise e não exige conta. Só em um ponto algo sai do seu dispositivo: um prestador de serviços (RevenueCat) verifica compras e assinaturas e registra se o app foi baixado depois de um anúncio do Apple Ads. Nada que identifique você é transmitido: nem nome, nem e-mail, nem identificador de publicidade. A seção “Compras e assinaturas” descreve exatamente o que chega lá.</p>
+    <p>Não há publicidade, rastreamento em apps e sites de outras empresas nem repasse a corretores de dados.</p>
     <h2>Microfone</h2>
     <p>O Ruhe usa o microfone exclusivamente para determinar o volume atual da sala. O sinal de áudio é convertido rapidamente na memória em um único valor de volume e descartado na hora.</p>
     <p>Nenhuma gravação é feita, nenhuma conversa é analisada e nenhum dado de áudio é armazenado ou transmitido. Você pode revogar o acesso ao microfone a qualquer momento em Ajustes → Privacidade e Segurança → Microfone.</p>
     <h2>Face ID</h2>
     <p>Se você bloquear os controles, pode desbloqueá-los com Face ID ou com o código do dispositivo. Quem faz a verificação é o iOS – o Ruhe só recebe a informação de que o desbloqueio deu certo e não tem acesso a dados biométricos.</p>
     <h2>Compras e assinaturas (RevenueCat)</h2>
-    <p>O pagamento é feito exclusivamente pela Apple e pela App Store; a crabucate não tem acesso aos seus dados de pagamento. Para que o app saiba se uma compra é válida e se uma assinatura continua ativa, é usado o serviço <strong>RevenueCat</strong> (RevenueCat, Inc., 300 Delaware Ave, Suite 210 #4453, Wilmington, DE 19801, EUA). Ele confere o recibo com a Apple e informa ao app se o “Ruhe Pro” está liberado.</p>
+    <p>O pagamento é feito exclusivamente pela Apple e pela App Store; a crabucate não tem acesso aos seus dados de pagamento. Para que o app saiba se uma compra é válida e se uma assinatura continua ativa, é usado o serviço <strong>RevenueCat</strong> (RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, EUA). Ele confere o recibo com a Apple e informa ao app se o “Ruhe Pro” está liberado.</p>
     <p>São tratados:</p>
-    <ul><li>um <strong>identificador gerado aleatoriamente</strong>, criado pelo app na primeira abertura e não vinculado a nenhuma informação sobre você (ID de usuário anônimo)</li><li>o <strong>recibo da Apple</strong> com produto, data da compra, identificador da transação, país da loja e status de uma assinatura</li><li><strong>dados do dispositivo e do sistema</strong>, como modelo, versão do sistema operacional, versão do app, idioma e fuso horário</li><li>o <strong>endereço IP</strong> da requisição, que o RevenueCat usa para determinar o país e evitar abusos</li></ul>
-    <p><strong>Sem rastreamento, sem anúncios.</strong> O RevenueCat não recebe identificador de publicidade (IDFA), não há cruzamento de dados entre dispositivos e nada é repassado a redes de anúncios. Os dados do microfone nunca são transmitidos.</p>
-    <p><strong>Base legal:</strong> art. 6.º, n.º 1, alínea b) do Regulamento Geral sobre a Proteção de Dados (RGPD) da UE – sem essa verificação, uma compra não poderia ser entregue nem uma assinatura liberada.</p>
+    <ul><li>um <strong>identificador comum da crabucate</strong> (uma sequência aleatória), não vinculado ao seu nome, ao seu e-mail nem a um identificador de publicidade; veja “Identificador comum da crabucate” abaixo</li><li>a <strong>lista de apps da crabucate</strong> que usam esse identificador (atributo “crabucate_apps”, por exemplo “platzwahl,ruhe”)</li><li>o <strong>recibo da Apple</strong> com produto, data da compra, identificador da transação, país da loja e status de uma assinatura</li><li><strong>dados do dispositivo e do sistema</strong>, como modelo, versão do sistema operacional, versão do app, idioma e fuso horário</li><li>o <strong>endereço IP</strong> da requisição, que o RevenueCat usa para determinar o país e evitar abusos</li><li>um <strong>token de atribuição da Apple</strong> (AdServices); veja “Atribuição do Apple Ads” abaixo</li></ul>
+    <p><strong>Sem publicidade, sem rastreamento em apps de outras empresas.</strong> O RevenueCat não recebe identificador de publicidade (IDFA) e os dados não são repassados a redes de anúncios. Os dados do microfone nunca são transmitidos.</p>
+    <p><strong>Identificador comum da crabucate (desde o Ruhe 1.4.3):</strong> ao abrir, o app lê o identificador de uma área compartilhada das Chaves do iOS, acessível apenas a apps da crabucate, ou o cria ali. O item está liberado para sincronização: se as Chaves do iCloud estiverem ativadas, a Apple o sincroniza entre seus dispositivos com o mesmo ID Apple. O app também guarda ali quais apps da crabucate usam o identificador. O app entra no RevenueCat com esse identificador; o identificador anônimo anterior é vinculado a ele e as compras são mantidas. A lista de apps é enviada como atributo “crabucate_apps”. Assim, o RevenueCat reúne sob um único identificador os dados de todos os apps da crabucate que o usam e de todos os seus dispositivos com as mesmas Chaves. Se as Chaves não estiverem disponíveis, o app continua usando, como antes, um identificador anônimo próprio.</p>
+    <p><strong>Atribuição do Apple Ads:</strong> o app entrega ao RevenueCat um token de atribuição que o iOS gera pela interface AdServices da Apple. Com ele, o RevenueCat pergunta à Apple se o app foi baixado depois de um anúncio do Apple Ads na App Store e, se for o caso, guarda com o identificador dados como campanha, grupo de anúncios e palavra-chave. O token não contém identificador de publicidade (IDFA).</p>
+    <p><strong>Base legal</strong> da verificação de compras: art. 6, n.º 1, alínea b do RGPD; sem essa verificação, uma compra não poderia ser entregue nem uma assinatura liberada.</p>
     <p><strong>Transferência para os EUA:</strong> o RevenueCat trata os dados nos Estados Unidos. Existe com o RevenueCat um contrato de tratamento de dados que inclui as cláusulas contratuais-padrão da Comissão Europeia. Mais detalhes na <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">política de privacidade do RevenueCat</a>.</p>
-    <p><strong>Prazo de armazenamento:</strong> o histórico de compras é mantido enquanto for necessário para liberar suas compras. Se você apagar o app, o identificador anônimo fica sem dispositivo; ele não pode ser atribuído a nenhuma pessoa.</p>
+    <p><strong>Prazo de armazenamento:</strong> o histórico de compras fica guardado enquanto for necessário para liberar suas compras. O identificador comum permanece nas Chaves mesmo que você apague o app.</p>
     <h2>O que fica salvo no dispositivo</h2>
     <p>O Ruhe salva localmente no seu dispositivo apenas seus ajustes (por exemplo, sensibilidade, duração do timer, som final) e um contador de quantas aulas terminaram com sucesso, para que o app peça uma avaliação só raramente. O app também lembra se a introdução da primeira abertura já foi mostrada e quais dicas de uso você já viu (via TipKit da Apple, também só no dispositivo).</p>
     <p>As chamas acumuladas e o estado do timer não são salvos de forma permanente. Não são coletados nomes nem outros dados de alunos.</p>
     <h2>Avaliações</h2>
     <p>De vez em quando o Ruhe mostra a janela de avaliação do iOS. Se e como você avalia é tratado exclusivamente pela Apple. Vale a <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">política de privacidade da Apple</a>.</p>
     <h2>Terceiros</h2>
-    <p>Além do RevenueCat para verificar compras, o app não inclui SDKs de terceiros, redes de anúncios nem serviços de análise. Não há rastreamento.</p>
+    <p>Além do RevenueCat para verificar compras e para a atribuição do Apple Ads, o app não integra SDKs de terceiros, redes de anúncios nem serviços de análise. Não há rastreamento.</p>
     <h2>Crianças</h2>
     <p>O Ruhe é uma ferramenta para professores. Mesmo que crianças vejam a tela ou falem perto do dispositivo, nenhum dado sobre elas é coletado – o microfone só fornece ao app um valor de volume.</p>
     <h2>Armazenamento e backups</h2>
     <p>Dependendo das configurações do dispositivo, os ajustes salvos localmente podem fazer parte de um backup do iCloud ou do Finder. Esse backup é então tratado pela Apple conforme a política de privacidade dela.</p>
     <h2>Seus direitos</h2>
-    <p>Seus ajustes ficam apenas no seu dispositivo; você os apaga por completo ao desinstalar o app. O RevenueCat guarda somente os dados de compra descritos acima, sob um identificador anônimo que a crabucate não consegue associar a nenhuma pessoa. Se quiser pedir acesso ou exclusão nos termos dos artigos 15 a 17 do RGPD, escreva para o endereço abaixo – ajudaremos você a encontrar o identificador em questão. Você também tem o direito de apresentar uma reclamação a uma autoridade de proteção de dados.</p>
+    <p>Seus ajustes ficam apenas no seu dispositivo; você os apaga por completo desinstalando o app. O RevenueCat guarda apenas os dados descritos acima, sob o identificador comum da crabucate, que não está vinculado a nenhum nome nem e-mail. Se quiser solicitar acesso ou exclusão nos termos dos arts. 15 a 17 do RGPD, escreva para o endereço abaixo e ajudaremos você a encontrar o identificador em questão. Você também tem o direito de apresentar reclamação a uma autoridade de proteção de dados.</p>
     <h2>Alterações</h2>
     <p>Se algo essencial mudar e afetar esta política, vamos atualizá-la. A data acima mostra quando ela foi alterada pela última vez.</p>
 
-    <h2>Contato</h2>
+    <h2>Controlador e contato</h2>
+    <p>O controlador nos termos do RGPD é Felix Leitenberger, Kreuzenstr. 32, 82041 Furth, Alemanha.</p>
     <p>Dúvidas: <a id="priv-mail" href="#">info(at)crabucate.de</a></p>
   </main>
 

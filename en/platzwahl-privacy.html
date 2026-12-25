@@ -165,15 +165,15 @@
   <main>
     <p class="page-label">Legal</p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Platzwahl · Last updated: November 2026</p>
+    <p class="meta">Platzwahl · Last updated: December 2026</p>
 
     <h2>Overview</h2>
     <p>Platzwahl uses no tracking and no analytics, and it needs no account. Everything you enter in the app is stored on your device. It only leaves the device in two cases:</p>
     <ul>
       <li>if you turn on <strong>iCloud Sync</strong>: your data is then also stored in your private iCloud, with student names and traits end-to-end encrypted (see “iCloud Sync”);</li>
-      <li>for <strong>purchases</strong>: a service provider (RevenueCat) checks whether Platzwahl Pro is unlocked. No student data and nothing that identifies you is sent (see “Purchases and subscriptions”).</li>
+      <li>for <strong>purchases and subscriptions</strong>: a service provider (RevenueCat) checks on launch whether Platzwahl Pro is unlocked and records whether the app was downloaded after an Apple Ads ad. No student data and nothing that identifies you is sent (see “Purchases and subscriptions”).</li>
     </ul>
-    <p>There is no advertising, no tracking across apps and no sharing with data brokers.</p>
+    <p>There is no advertising, no tracking across other companies’ apps and websites, and no sharing with data brokers.</p>
 
     <h2>What data is processed?</h2>
     <p>When using the app you can enter and save the following information:</p>
@@ -191,19 +191,21 @@
     <p>We recommend entering students by first name or an internal abbreviation where full names are not strictly necessary.</p>
 
     <h2>Purchases and subscriptions (RevenueCat)</h2>
-    <p>All payments are processed exclusively by Apple and the App Store; crabucate has no access to your payment data. So that the app knows whether a purchase is valid and whether a subscription is still active, it uses <strong>RevenueCat</strong> (RevenueCat, Inc., 300 Delaware Ave, Suite 210 #4453, Wilmington, DE 19801, USA). RevenueCat checks the receipt with Apple and tells the app whether “Platzwahl Pro” is unlocked.</p>
+    <p>All payments are processed exclusively by Apple and the App Store; crabucate has no access to your payment data. So that the app knows whether a purchase is valid and whether a subscription is still active, it uses <strong>RevenueCat</strong> (RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA). RevenueCat checks the receipt with Apple and tells the app whether “Platzwahl Pro” is unlocked.</p>
     <p>The following is processed:</p>
-    <ul><li>a <strong>randomly generated identifier</strong> that the app creates on first launch and that is not linked to anything about you (anonymous app user ID)</li><li>Apple's <strong>receipt</strong> with product, purchase time, transaction ID, store country and subscription status</li><li><strong>device and system details</strong> such as device type, OS version, app version, language and time zone</li><li>the <strong>IP address</strong> of the request, which RevenueCat uses to determine the country and to prevent abuse</li></ul>
-    <p><strong>No tracking, no advertising.</strong> RevenueCat receives no advertising identifier (IDFA), there is no cross-device linking, and the data is not passed on to ad networks. Rooms, classes, student names and seating plans are never sent to RevenueCat.</p>
-    <p><strong>Legal basis</strong> is Art. 6(1)(b) GDPR: without this check, a purchase could not be delivered and a subscription could not be unlocked.</p>
+    <ul><li>a <strong>shared crabucate identifier</strong> (a random string) that is not linked to your name, your email address or an advertising identifier; see “Shared crabucate identifier” below</li><li>the <strong>list of crabucate apps</strong> that use this identifier (attribute “crabucate_apps”, e.g. “platzwahl,ruhe”)</li><li>Apple's <strong>receipt</strong> with product, purchase time, transaction ID, store country and subscription status</li><li><strong>device and system details</strong> such as device type, OS version, app version, language and time zone</li><li>the <strong>IP address</strong> of the request, which RevenueCat uses to determine the country and to prevent abuse</li><li>an <strong>attribution token from Apple</strong> (AdServices); see “Apple Ads attribution” below</li></ul>
+    <p><strong>No advertising, no tracking across other companies’ apps.</strong> RevenueCat receives no advertising identifier (IDFA), and the data is not passed on to advertising networks. Rooms, classes, student names and seating plans are never sent to RevenueCat.</p>
+    <p><strong>Shared crabucate identifier (since Platzwahl 1.8.1):</strong> On launch, the app reads the identifier from a shared area of the iOS keychain that only crabucate apps can access, or creates it there. The entry is marked for syncing: if iCloud Keychain is on, Apple syncs it between your devices signed in with the same Apple ID. The app also stores there which crabucate apps use the identifier. The app signs in to RevenueCat with this identifier; the previous anonymous identifier is linked to it and purchases are kept. The app list is sent as the attribute “crabucate_apps”. As a result, RevenueCat holds the data of all crabucate apps that use this identifier, and of all your devices sharing the same keychain, under one identifier. If the keychain is unavailable, the app keeps using an anonymous identifier of its own, as before.</p>
+    <p><strong>Apple Ads attribution:</strong> The app passes RevenueCat an attribution token that iOS generates through Apple’s AdServices interface. RevenueCat uses it to ask Apple whether the app was downloaded after an Apple Ads ad in the App Store and, if so, stores details such as campaign, ad group and keyword with the identifier. The token contains no advertising identifier (IDFA).</p>
+    <p><strong>Legal basis</strong> for checking purchases is Art. 6(1)(b) GDPR: without this check, a purchase could not be delivered and a subscription could not be unlocked.</p>
     <p><strong>Transfer to the USA:</strong> RevenueCat processes the data in the United States. A data processing agreement including the European Commission's Standard Contractual Clauses is in place. See <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat's privacy policy</a> for details.</p>
-    <p><strong>Retention:</strong> the purchase history is kept as long as it is needed to unlock your purchases. If you delete the app, the anonymous identifier remains without a device; it cannot be linked to any person.</p>
+    <p><strong>Retention:</strong> the purchase history is kept as long as it is needed to unlock your purchases. The shared identifier stays in the keychain even if you delete the app.</p>
 
     <h2>Ratings</h2>
     <p>Platzwahl occasionally shows the iOS rating prompt. Whether and how you rate is processed solely by Apple.</p>
 
     <h2>Third parties</h2>
-    <p>Apart from RevenueCat for checking purchases, the app includes no third-party SDKs, advertising networks or analytics services. No tracking takes place.</p>
+    <p>Apart from RevenueCat for checking purchases and Apple Ads attribution, the app includes no third-party SDKs, advertising networks or analytics services. No tracking takes place.</p>
 
     <h2>Children</h2>
     <p>Platzwahl is designed as a tool for teachers — adult users. The app itself is not intended for direct use by children. crabucate never receives student names, if entered. They are stored on the teacher's device and, with sync turned on, encrypted in the teacher's private iCloud.</p>
@@ -212,7 +214,7 @@
     <p>The locally stored app data may, depending on device settings, be included in an iCloud or Finder backup. That backup is then processed by Apple in accordance with their privacy policy. You can exclude app data from backups by going to iOS Settings → iCloud → Apps and disabling the toggle for Platzwahl.</p>
 
     <h2>Your rights</h2>
-    <p>Rooms, classes and seating plans are stored on your device and, if you use sync, in your private iCloud; you delete them by uninstalling the app and, if used, removing the iCloud data as described above. RevenueCat only holds the purchase data listed above under an anonymous identifier that crabucate cannot link to any person. To request access or deletion under Art. 15–17 GDPR, write to the address below and we will help you find the identifier concerned. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
+    <p>Rooms, classes and seating plans are stored on your device and, if you use sync, in your private iCloud; you delete them by uninstalling the app and, if used, removing the iCloud data as described above. RevenueCat only holds the data listed above under the shared crabucate identifier, which is not linked to any name or email address. To request access or deletion under Art. 15–17 GDPR, write to the address below and we will help you find the identifier concerned. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
 
     <h2>Changes</h2>
     <p>If something fundamental changes that affects this policy, we will update it. The date above indicates when the policy was last changed.</p>
